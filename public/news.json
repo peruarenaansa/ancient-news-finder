@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:25:32.849Z",
+  "generatedAt": "2026-12-06T09:05:27.704Z",
   "count": 500,
   "sources": [
     {
@@ -10,7 +10,7 @@
       "kind": "news",
       "ok": false,
       "error": "Status code 406",
-      "elapsedMs": 5608
+      "elapsedMs": 5294
     },
     {
       "id": "naiz",
@@ -23,7 +23,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 799
+      "elapsedMs": 590
     },
     {
       "id": "argia-kultura",
@@ -36,7 +36,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 1141
+      "elapsedMs": 754
     },
     {
       "id": "eitb-kultura",
@@ -49,7 +49,7 @@
       "kept": 0,
       "droppedOffTopic": 19,
       "droppedModern": 0,
-      "elapsedMs": 852
+      "elapsedMs": 614
     },
     {
       "id": "berria-bsky",
@@ -62,7 +62,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 2852
+      "elapsedMs": 2451
     },
     {
       "id": "aranzadi-bsky",
@@ -75,7 +75,7 @@
       "kept": 7,
       "droppedOffTopic": 23,
       "droppedModern": 0,
-      "elapsedMs": 2831
+      "elapsedMs": 2481
     },
     {
       "id": "vianako-printzea",
@@ -88,7 +88,7 @@
       "kept": 2,
       "droppedOffTopic": 3,
       "droppedModern": 5,
-      "elapsedMs": 1128
+      "elapsedMs": 869
     },
     {
       "id": "labrujulaverde",
@@ -101,7 +101,7 @@
       "kept": 12,
       "droppedOffTopic": 3,
       "droppedModern": 5,
-      "elapsedMs": 967
+      "elapsedMs": 1160
     },
     {
       "id": "desperta-ferro",
@@ -114,7 +114,7 @@
       "kept": 4,
       "droppedOffTopic": 3,
       "droppedModern": 5,
-      "elapsedMs": 1411
+      "elapsedMs": 781
     },
     {
       "id": "elpais-cultura",
@@ -127,7 +127,7 @@
       "kept": 1,
       "droppedOffTopic": 29,
       "droppedModern": 0,
-      "elapsedMs": 1913
+      "elapsedMs": 770
     },
     {
       "id": "lemonde-sciences",
@@ -137,10 +137,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 20,
-      "kept": 1,
-      "droppedOffTopic": 19,
+      "kept": 2,
+      "droppedOffTopic": 18,
       "droppedModern": 0,
-      "elapsedMs": 728
+      "elapsedMs": 626
     },
     {
       "id": "lemonde-archeo",
@@ -150,10 +150,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 20,
-      "kept": 9,
-      "droppedOffTopic": 7,
+      "kept": 10,
+      "droppedOffTopic": 6,
       "droppedModern": 4,
-      "elapsedMs": 1268
+      "elapsedMs": 692
     },
     {
       "id": "sciencesetavenir-archeo",
@@ -162,11 +162,11 @@
       "region": "europe",
       "kind": "news",
       "ok": true,
-      "fetched": 13,
-      "kept": 5,
+      "fetched": 14,
+      "kept": 6,
       "droppedOffTopic": 8,
       "droppedModern": 0,
-      "elapsedMs": 1186
+      "elapsedMs": 2279
     },
     {
       "id": "inrap-bsky",
@@ -179,7 +179,7 @@
       "kept": 6,
       "droppedOffTopic": 16,
       "droppedModern": 2,
-      "elapsedMs": 2909
+      "elapsedMs": 2449
     },
     {
       "id": "sudouest-culture",
@@ -192,7 +192,7 @@
       "kept": 0,
       "droppedOffTopic": 20,
       "droppedModern": 0,
-      "elapsedMs": 1897
+      "elapsedMs": 1300
     },
     {
       "id": "corriere-cultura",
@@ -205,7 +205,7 @@
       "kept": 1,
       "droppedOffTopic": 29,
       "droppedModern": 0,
-      "elapsedMs": 2093
+      "elapsedMs": 1177
     },
     {
       "id": "archeologiaviva",
@@ -218,7 +218,7 @@
       "kept": 2,
       "droppedOffTopic": 0,
       "droppedModern": 8,
-      "elapsedMs": 2254
+      "elapsedMs": 1654
     },
     {
       "id": "stilearte",
@@ -228,10 +228,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 10,
-      "kept": 8,
+      "kept": 9,
       "droppedOffTopic": 0,
-      "droppedModern": 2,
-      "elapsedMs": 2297
+      "droppedModern": 1,
+      "elapsedMs": 1935
     },
     {
       "id": "live-science-arch",
@@ -241,10 +241,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 30,
-      "kept": 6,
-      "droppedOffTopic": 24,
+      "kept": 7,
+      "droppedOffTopic": 23,
       "droppedModern": 0,
-      "elapsedMs": 2607
+      "elapsedMs": 2313
     },
     {
       "id": "bbc-history",
@@ -257,7 +257,7 @@
       "kept": 0,
       "droppedOffTopic": 10,
       "droppedModern": 0,
-      "elapsedMs": 1548
+      "elapsedMs": 1202
     },
     {
       "id": "sciencedaily-arch",
@@ -267,10 +267,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 30,
-      "kept": 16,
+      "kept": 15,
       "droppedOffTopic": 14,
-      "droppedModern": 0,
-      "elapsedMs": 1824
+      "droppedModern": 1,
+      "elapsedMs": 1407
     },
     {
       "id": "ancient-origins",
@@ -283,7 +283,7 @@
       "kept": 3,
       "droppedOffTopic": 5,
       "droppedModern": 2,
-      "elapsedMs": 1679
+      "elapsedMs": 1332
     },
     {
       "id": "guardian-arch",
@@ -296,7 +296,7 @@
       "kept": 6,
       "droppedOffTopic": 9,
       "droppedModern": 5,
-      "elapsedMs": 2073
+      "elapsedMs": 1588
     },
     {
       "id": "current-archaeology",
@@ -309,7 +309,7 @@
       "kept": 14,
       "droppedOffTopic": 9,
       "droppedModern": 7,
-      "elapsedMs": 1655
+      "elapsedMs": 1323
     },
     {
       "id": "jas-reports",
@@ -319,10 +319,10 @@
       "kind": "research",
       "ok": true,
       "fetched": 30,
-      "kept": 10,
+      "kept": 11,
       "droppedOffTopic": 2,
-      "droppedModern": 18,
-      "elapsedMs": 1702
+      "droppedModern": 17,
+      "elapsedMs": 1346
     },
     {
       "id": "plos-one-arch",
@@ -335,7 +335,7 @@
       "kept": 1,
       "droppedOffTopic": 29,
       "droppedModern": 0,
-      "elapsedMs": 1890
+      "elapsedMs": 1505
     },
     {
       "id": "pnas-arch",
@@ -348,7 +348,7 @@
       "kept": 17,
       "droppedOffTopic": 7,
       "droppedModern": 6,
-      "elapsedMs": 2634
+      "elapsedMs": 1886
     },
     {
       "id": "sciencedirect-jas",
@@ -361,7 +361,7 @@
       "kept": 6,
       "droppedOffTopic": 1,
       "droppedModern": 14,
-      "elapsedMs": 1893
+      "elapsedMs": 1330
     },
     {
       "id": "spal-us",
@@ -374,7 +374,7 @@
       "kept": 8,
       "droppedOffTopic": 1,
       "droppedModern": 5,
-      "elapsedMs": 2846
+      "elapsedMs": 2568
     },
     {
       "id": "complutum-ucm",
@@ -387,7 +387,7 @@
       "kept": 19,
       "droppedOffTopic": 1,
       "droppedModern": 10,
-      "elapsedMs": 8022
+      "elapsedMs": 3432
     },
     {
       "id": "archeoarte",
@@ -400,7 +400,7 @@
       "kept": 3,
       "droppedOffTopic": 0,
       "droppedModern": 6,
-      "elapsedMs": 2859
+      "elapsedMs": 2308
     },
     {
       "id": "cypsela",
@@ -410,7 +410,7 @@
       "kind": "research",
       "ok": false,
       "error": "Status code 403",
-      "elapsedMs": 7894
+      "elapsedMs": 6851
     },
     {
       "id": "cambridge-antiquity",
@@ -420,10 +420,10 @@
       "kind": "openalex",
       "ok": true,
       "fetched": 30,
-      "kept": 21,
+      "kept": 20,
       "droppedOffTopic": 3,
-      "droppedModern": 6,
-      "elapsedMs": 2750
+      "droppedModern": 7,
+      "elapsedMs": 2220
     },
     {
       "id": "cambridge-caj",
@@ -436,7 +436,7 @@
       "kept": 17,
       "droppedOffTopic": 7,
       "droppedModern": 6,
-      "elapsedMs": 2830
+      "elapsedMs": 2121
     },
     {
       "id": "cambridge-ejarc",
@@ -449,7 +449,7 @@
       "kept": 14,
       "droppedOffTopic": 6,
       "droppedModern": 10,
-      "elapsedMs": 2705
+      "elapsedMs": 2089
     },
     {
       "id": "aquitania-persee",
@@ -457,9 +457,12 @@
       "lang": "fr",
       "region": "basque",
       "kind": "research",
-      "ok": false,
-      "error": "Status code 503",
-      "elapsedMs": 8754
+      "ok": true,
+      "fetched": 10,
+      "kept": 10,
+      "droppedOffTopic": 0,
+      "droppedModern": 0,
+      "elapsedMs": 3015
     },
     {
       "id": "cuadernos-arq-unav",
@@ -472,7 +475,7 @@
       "kept": 22,
       "droppedOffTopic": 0,
       "droppedModern": 8,
-      "elapsedMs": 4240
+      "elapsedMs": 3556
     },
     {
       "id": "veleia-ehu",
@@ -485,7 +488,7 @@
       "kept": 25,
       "droppedOffTopic": 2,
       "droppedModern": 2,
-      "elapsedMs": 3779
+      "elapsedMs": 3472
     },
     {
       "id": "flv-navarra",
@@ -498,7 +501,7 @@
       "kept": 18,
       "droppedOffTopic": 2,
       "droppedModern": 10,
-      "elapsedMs": 2935
+      "elapsedMs": 2421
     },
     {
       "id": "munibe-aa",
@@ -511,7 +514,7 @@
       "kept": 18,
       "droppedOffTopic": 4,
       "droppedModern": 8,
-      "elapsedMs": 3004
+      "elapsedMs": 2366
     },
     {
       "id": "trabajos-prehistoria",
@@ -524,7 +527,7 @@
       "kept": 23,
       "droppedOffTopic": 3,
       "droppedModern": 4,
-      "elapsedMs": 2955
+      "elapsedMs": 2392
     },
     {
       "id": "openalex-archaeology",
@@ -535,9 +538,9 @@
       "ok": true,
       "fetched": 30,
       "kept": 17,
-      "droppedOffTopic": 6,
-      "droppedModern": 7,
-      "elapsedMs": 2890
+      "droppedOffTopic": 7,
+      "droppedModern": 6,
+      "elapsedMs": 2348
     }
   ],
   "items": [
@@ -8479,6 +8482,195 @@
       "topics": []
     },
     {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006528?dgcid=rss_sd_all",
+      "title": "New insights into subsistence strategies in the middle reaches of the Yangtze River during the late Neolithic period: Pottery residue analysis from Chenghe and Gaozhai sites in Hubei Province, China",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Xiatong Xu, Lyuting Wang, Yang Tao, Simin Zhao, Yimin Yang, Bin Han",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006528?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-06T09:05:22.164Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria",
+        "asia"
+      ]
+    },
+    {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006280?dgcid=rss_sd_all",
+      "title": "An archaeometric study of plastered skulls from Neolithic Tepecik-Çiftlik, Türkiye",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Özden Ormancı, Burak Falay, Yasin Gökhan Çakan, Fabio Cavalli, Halit S. Canol, Ali Metin Büyükkarakaya",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006280?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-06T09:05:22.164Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006309?dgcid=rss_sd_all",
+      "title": "Luminescence chronology of the Houshou shell midden site: Implications for late Neolithic human-environment interactions in subtropical South China",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Hanle Su, Jianhui Jin, Changfu Wei, Xinxin Zuo, Yiling Chen, Luchun Zhang, Junjie Wei",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006309?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-06T09:05:22.164Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria",
+        "asia"
+      ]
+    },
+    {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006127?dgcid=rss_sd_all",
+      "title": "Quantitative analysis and functional reassessment of Neolithic bone harpoon points from the Yeoseodo Site, Korea",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Daehoon Jang",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006127?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-06T09:05:22.164Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria",
+        "asia"
+      ]
+    },
+    {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006656?dgcid=rss_sd_all",
+      "title": "Human frequentation of the Vía Seca site in Cueva Palomera, Ojo Guareña (Burgos, Spain) during Late Prehistory",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Ana Isabel Ortega-Martínez, Miguel Ángel Martín-Merino, Marco Vidal-Cordasco, Ethel Allué, Alberto San Miguel-Uriarte, Ignacio Ruiz-Vélez",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006656?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-06T09:05:22.163Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "iberia",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "live-science-arch:https://www.livescience.com/space/astronomy/the-faintest-supernova-ever-discovered-may-be-hiding-a-dead-stars-ghost-new-study-suggests",
+      "title": "Astronomers discover what may be the faintest supernova ever — and it's hiding a dead star's ghost",
+      "summary": "One of the dimmest supernovas ever observed was too weak to destroy its star, new research finds. Astronomers think the blast must have left behind a ghost that they cannot yet see.",
+      "url": "https://www.livescience.com/space/astronomy/the-faintest-supernova-ever-discovered-may-be-hiding-a-dead-stars-ghost-new-study-suggests",
+      "image": "https://cdn.mos.cms.futurecdn.net/2A4N5NDfLZe3X7ZLoMaoDE-1920-80.jpg",
+      "publishedAt": "2026-12-05T16:30:00.000Z",
+      "source": {
+        "id": "live-science-arch",
+        "name": "Live Science"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "aurkikuntza"
+      ]
+    },
+    {
+      "id": "lemonde-sciences:https://www.lemonde.fr/sciences/article/2026/12/05/pierre-tallet-l-egyptologue-qui-affectionne-les-chemins-de-traverse_6818574_1650684.html",
+      "title": "Pierre Tallet, l’égyptologue qui affectionne les chemins de traverse",
+      "summary": "Le chercheur discret et amoureux des déserts est à l’origine de la découverte de papyrus riches d’enseignements sur la construction de la pyramide de Khéops.",
+      "url": "https://www.lemonde.fr/sciences/article/2026/12/05/pierre-tallet-l-egyptologue-qui-affectionne-les-chemins-de-traverse_6818574_1650684.html",
+      "image": "https://img.lemde.fr/2026/12/04/502/0/5976/2988/644/322/60/0/9a107fc_upload-1-bxwj0mzb8aep-gettyimages-541966832.jpg",
+      "publishedAt": "2026-12-05T16:00:12.000Z",
+      "source": {
+        "id": "lemonde-sciences",
+        "name": "Le Monde — Sciences"
+      },
+      "lang": "fr",
+      "region": "europe",
+      "topics": [
+        "egiptoarrak",
+        "aurkikuntza"
+      ]
+    },
+    {
+      "id": "sciencesetavenir-archeo:https://www.sciencesetavenir.fr/archeo-paleo/sepultures-quand-les-morts-effrayaient-les-vivants_196286?xtor=RSS-4",
+      "title": "Sépultures : quand les morts effrayaient les vivants",
+      "summary": "Pour se protéger des morts jugés dangereux, les vivants ont imaginé une multitude de rites : faucilles, cadenas, corps entravés ou retournés... En croisant les indices recueillis, les archéologues tentent d'en retrouver le sens, entre peur, exclusion ou au contraire marque de…",
+      "url": "https://www.sciencesetavenir.fr/archeo-paleo/sepultures-quand-les-morts-effrayaient-les-vivants_196286?xtor=RSS-4",
+      "image": "https://www.sciencesetavenir.fr/assets/img/2026/11/19/cover-r4x3w1200-6aff081f53af4-ar-1790899-tf-70236115-1-notext-jpg.jpg",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "source": {
+        "id": "sciencesetavenir-archeo",
+        "name": "Sciences et Avenir — Archéo & Paléo"
+      },
+      "lang": "fr",
+      "region": "europe",
+      "topics": []
+    },
+    {
+      "id": "live-science-arch:https://www.livescience.com/archaeology/americas/hes-almost-remedying-a-past-evil-archaeologist-uses-tunnels-made-by-looters-to-find-royal-maya-tombs-in-guatemala",
+      "title": "'He's almost remedying a past evil': Archaeologist uses tunnels made by looters to find royal Maya tombs in Guatemala",
+      "summary": "Two Maya royal tombs and a cremation shaft filled with human remains have been found in Guatemala.",
+      "url": "https://www.livescience.com/archaeology/americas/hes-almost-remedying-a-past-evil-archaeologist-uses-tunnels-made-by-looters-to-find-royal-maya-tombs-in-guatemala",
+      "image": "https://cdn.mos.cms.futurecdn.net/iKWzpuj4vmHVBUfPz7U8aT-1920-80.jpg",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "source": {
+        "id": "live-science-arch",
+        "name": "Live Science"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "amerika"
+      ]
+    },
+    {
+      "id": "stilearte:https://www.stilearte.it/villa-romana-alpheton-impronta-scarpa-romana/",
+      "title": "Duemila anni fa qualcuno camminò sul pavimento ancora fresco: nella villa romana riaffiora la sua impronta",
+      "summary": "C’è qualcosa di straordinariamente umano in questa scoperta. Un uomo cammina su una superficie ancora in lavorazione, forse senza accorgersi di lasciare un segno. Non immagina che quell’impronta sopravvivrà per quasi duemila anni, attraversando secoli di abbandono,…",
+      "url": "https://www.stilearte.it/villa-romana-alpheton-impronta-scarpa-romana/",
+      "image": null,
+      "publishedAt": "2026-12-05T11:50:01.000Z",
+      "source": {
+        "id": "stilearte",
+        "name": "Stile Arte — Archeologia"
+      },
+      "lang": "it",
+      "region": "europe",
+      "topics": [
+        "erromatarrak"
+      ]
+    },
+    {
+      "id": "stilearte:https://www.stilearte.it/necropoli-romana-auxerre-dna-bambini-vasi-funerari/",
+      "title": "Nuove analisi | Non c’erano ossa nei recipienti romani, ma gli archeologi hanno trovato qualcosa di sorprendente. 260 testimonianze funerarie di bambini morti intorno alla nascita, tra il II e il III secolo. Dove sono finiti i resti dei neonati?",
+      "summary": "Ne avevamo già parlato qualche settimana fa, quando le analisi del DNA antico avevano rivelato la presenza di microrganismi associati a possibili complicazioni della gravidanza. Ora la necropoli romana di Auxerre, in Francia, torna a offrire nuovi spunti di riflessione sulle…",
+      "url": "https://www.stilearte.it/necropoli-romana-auxerre-dna-bambini-vasi-funerari/",
+      "image": null,
+      "publishedAt": "2026-12-05T11:25:48.000Z",
+      "source": {
+        "id": "stilearte",
+        "name": "Stile Arte — Archeologia"
+      },
+      "lang": "it",
+      "region": "europe",
+      "topics": [
+        "erromatarrak"
+      ]
+    },
+    {
       "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26005973?dgcid=rss_sd_all",
       "title": "Damyanitsa in the Struma Valley (Southwestern Bulgaria): Cultural interaction and transformation between the Vinča and Topolnica–Akropotamos traditions at the end of the sixth millennium BCE",
       "summary": "Publication date: December 2026 Source: Journal of Archaeological Science: Reports, Volume 76, Part B Author(s): Ivan Vajsov, Małgorzata Grębska-Kulow, Galya Vandeva",
@@ -8731,191 +8923,6 @@
       "topics": [
         "prehistoria"
       ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/hallan-en-la-armorica-el-puerto-de-la-capital-romana-de-bretana",
-      "title": "Hallan en la Armórica el puerto de la capital romana de Bretaña",
-      "summary": "Durante mucho tiempo, el puerto romano de Taden fue una de esas cosas que los especialistas daban por seguras sin haberlas visto nunca. Había caminos que convergían allí, villas en los alrededores y hallazgos de superficie que apuntaban al río, pero ningún muelle que se pudiera…",
-      "url": "https://www.labrujulaverde.com/2026/12/hallan-en-la-armorica-el-puerto-de-la-capital-romana-de-bretana",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/f161964_011_uav_result.webp",
-      "publishedAt": "2026-12-03T17:27:18.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "world",
-      "topics": [
-        "erromatarrak"
-      ]
-    },
-    {
-      "id": "berria-bsky:https://bsky.app/profile/berria.eus/post/3n3rpeffitj2s",
-      "title": "",
-      "summary": "Ipar Euskal Herriko hautetsiak eta prefeta heldu den astean elkartuko dira euskararen aitortza aipatzeko. Ziburuko eta Donibane Lohizuneko herriko etxeek iragarri dute euskara aitortzeko deliberoak hartuko dituztela. Mintegia egin du Euskal Elkargoak hizkuntzen lekuaz…",
-      "url": "https://bsky.app/profile/berria.eus/post/3n3rpeffitj2s",
-      "image": null,
-      "publishedAt": "2026-12-03T16:34:00.000Z",
-      "source": {
-        "id": "berria-bsky",
-        "name": "Berria (Bluesky)"
-      },
-      "lang": "eu",
-      "region": "basque",
-      "topics": [
-        "iberiarrak"
-      ]
-    },
-    {
-      "id": "plos-one-arch:https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364132",
-      "title": "Acoustic distances of 300 core words imply Indo-European phylogeny and chronology",
-      "summary": "by Tianheng Wang, Jun Ding, Ke Xu, Aleksandr Mitkov, Lining Wang, Gang Peng, Qibin Ran Language offers crucial clues to human history; yet can these clues be directly gleaned from speech sounds? Unlike previous investigations into language chronology and phylogeny that primarily…",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364132",
-      "image": null,
-      "publishedAt": "2026-12-03T14:00:00.000Z",
-      "source": {
-        "id": "plos-one-arch",
-        "name": "PLOS ONE — Archaeology"
-      },
-      "lang": "en",
-      "region": "europe",
-      "topics": [
-        "prehistoria"
-      ]
-    },
-    {
-      "id": "archeologiaviva:https://www.archeologiaviva.it/26231/iraq-meridionale-notizie-dallo-scavo-di-nigin/",
-      "title": "Iraq meridionale: notizie dallo scavo di Nigin",
-      "summary": "3 dicembre 2027 Testo di Davide Nadali (Sapienza Università di Roma) Licia De Vito (Sapienza Università di Roma) Luca Volpi (Universidad Autónoma de Madrid) Si è conclusa la nuova campagna di scavo di Sapienza Università di Roma nel sito sumerico dell’antica città di Nigin…",
-      "url": "https://www.archeologiaviva.it/26231/iraq-meridionale-notizie-dallo-scavo-di-nigin/",
-      "image": "https://www.archeologiaviva.it/wp-content/uploads/2026/12/Fig_02.jpg",
-      "publishedAt": "2026-12-03T10:36:31.000Z",
-      "source": {
-        "id": "archeologiaviva",
-        "name": "Archeologia Viva"
-      },
-      "lang": "it",
-      "region": "europe",
-      "topics": [
-        "erromatarrak",
-        "ekialde-hurbila"
-      ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/una-mujer-enterrada-en-el-sur-de-francia-hace-23000-anos-es-la-primera-evidencia-de-adn-siberiano-en-la-europa-de-la-edad-de-hielo-como-llego-hasta-alli",
-      "title": "Una mujer enterrada en el sur de Francia hace 23.000 años es la primera evidencia de ADN siberiano en la Europa de la Edad de Hielo, ¿cómo llegó hasta allí?",
-      "summary": "Hace unos 23.000 años, en pleno invierno de la última glaciación, una mujer murió en un abrigo rocoso a orillas del río Lot, en el suroeste de Francia. Su ADN, secuenciado ahora, contiene algo que nadie esperaba encontrar allí: una parte de su herencia procede de poblaciones de…",
-      "url": "https://www.labrujulaverde.com/2026/12/una-mujer-enterrada-en-el-sur-de-francia-hace-23000-anos-es-la-primera-evidencia-de-adn-siberiano-en-la-europa-de-la-edad-de-hielo-como-llego-hasta-alli",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/Low-Res_80342-ohuw16_0018.webp",
-      "publishedAt": "2026-12-03T10:28:27.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "iberia",
-      "topics": [
-        "iberiarrak"
-      ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/focion-el-insobornable-ateniense-que-fue-nombrado-estratego-45-veces-pese-a-su-pacifismo-y-aconsejo-a-alejandro-invadir-persia",
-      "title": "Foción, el insobornable ateniense que fue nombrado estratego 45 veces pese a su pacifismo y aconsejó a Alejandro invadir Persia",
-      "summary": "Personajes de la Antigüedad como el filósofo ateniense Sócrates, su homólogo romano Séneca, el político Filopemén y el tirano Terámenes tuvieron una cosa en común: murieron ingiriendo cicuta, una forma «digna» de hacer efectiva la pena capital. A ellos se les podría sumar otro…",
-      "url": "https://www.labrujulaverde.com/2026/12/focion-el-insobornable-ateniense-que-fue-nombrado-estratego-45-veces-pese-a-su-pacifismo-y-aconsejo-a-alejandro-invadir-persia",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/Odevaere_La_mort_de_Phocion.webp",
-      "publishedAt": "2026-12-03T09:23:28.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "world",
-      "topics": [
-        "erromatarrak",
-        "ekialde-hurbila"
-      ]
-    },
-    {
-      "id": "stilearte:https://www.stilearte.it/come-si-restaurano-mosaici-romani-tecnica-pseudo-tessere-pompei/",
-      "title": "Pompei, anche i Romani riparavano i mosaici, come? Oggi i restauratori ricreano le tessere perdute con una tecnica ingegnosa",
-      "summary": "Non erano decorazioni destinate a rimanere immutate per sempre: i pavimenti delle case romane venivano riparati e talvolta modificati. Duemila anni dopo, a Pompei, una nuova metodologia permette di ricostruire le parti mancanti senza confondere le integrazioni moderne con gli…",
-      "url": "https://www.stilearte.it/come-si-restaurano-mosaici-romani-tecnica-pseudo-tessere-pompei/",
-      "image": null,
-      "publishedAt": "2026-12-03T08:34:55.000Z",
-      "source": {
-        "id": "stilearte",
-        "name": "Stile Arte — Archeologia"
-      },
-      "lang": "it",
-      "region": "europe",
-      "topics": [
-        "erromatarrak"
-      ]
-    },
-    {
-      "id": "stilearte:https://www.stilearte.it/cerchi-pietra-vulcanica-hali-arabia-saudita/",
-      "title": "Cerchi di pietra si intrecciano nel deserto: le immagini dall’alto rivelano strutture di funzione sconosciuta. Le ipotesi in campo",
-      "summary": "Nella valle di Hali, lungo la costa del Mar Rosso, fotografie aeree mostrano una successione di anelli costruiti con pietre vulcaniche, alcuni dei quali si intersecano formando geometrie insolite. Le strutture sono difficilmente riconoscibili dal terreno e acquistano una…",
-      "url": "https://www.stilearte.it/cerchi-pietra-vulcanica-hali-arabia-saudita/",
-      "image": null,
-      "publishedAt": "2026-12-03T08:27:58.000Z",
-      "source": {
-        "id": "stilearte",
-        "name": "Stile Arte — Archeologia"
-      },
-      "lang": "it",
-      "region": "europe",
-      "topics": []
-    },
-    {
-      "id": "stilearte:https://www.stilearte.it/abellinum-monumento-romano-necropoli-atripalda/",
-      "title": "Alle porte della città romana, dove i morti continuavano a parlare ai vivi: torna alla luce un monumento di 2.000 anni fa",
-      "summary": "Immaginiamo di arrivare ad Abellinum quasi duemila anni fa. Ci stiamo avvicinando alla città, percorriamo una strada che conduce alle sue porte e, prima ancora di raggiungere le case e gli edifici pubblici, incontriamo un paesaggio particolare: tombe, monumenti e costruzioni che…",
-      "url": "https://www.stilearte.it/abellinum-monumento-romano-necropoli-atripalda/",
-      "image": null,
-      "publishedAt": "2026-12-03T08:10:54.000Z",
-      "source": {
-        "id": "stilearte",
-        "name": "Stile Arte — Archeologia"
-      },
-      "lang": "it",
-      "region": "europe",
-      "topics": [
-        "erromatarrak"
-      ]
-    },
-    {
-      "id": "stilearte:https://www.stilearte.it/390-crani-anfiteatro-romano-cartagena/",
-      "title": "Sotto l’anfiteatro romano di Cartagena riaffiorano 390 crani umani e 22 teste di cavallo. Fu l’assalto di Scipione l’Africano? Ma perché prevalgono i macabri trofei?",
-      "summary": "Un deposito di resti umani e animali, disposto in almeno tre livelli, emerge dalla roccia del Cerro de la Concepción, nel cuore dell’antica Qart Hadasht. Gli archeologi indagano su una possibile relazione con le violenze della conquista romana del 209 a.C., mentre le analisi…",
-      "url": "https://www.stilearte.it/390-crani-anfiteatro-romano-cartagena/",
-      "image": null,
-      "publishedAt": "2026-12-03T07:36:24.000Z",
-      "source": {
-        "id": "stilearte",
-        "name": "Stile Arte — Archeologia"
-      },
-      "lang": "it",
-      "region": "europe",
-      "topics": [
-        "erromatarrak"
-      ]
-    },
-    {
-      "id": "lemonde-sciences:https://www.lemonde.fr/sciences/article/2026/12/03/le-destin-tragique-et-triomphal-d-une-fleur-minuscule-vieille-de-100-millions-d-annees_6817840_1650684.html",
-      "title": "Le destin tragique et triomphal d’une fleur minuscule, vieille de 100 millions d’années",
-      "summary": "Ses formes ont été révélées par hasard grâce à l’analyse d’une autre fleur fossile plus grosse, dans un morceau de roche qui dormait dans les collections de la Smithsonian Institution, à Washington. Ce vestige ressuscite une part de l’histoire évolutive des plantes à fleurs.",
-      "url": "https://www.lemonde.fr/sciences/article/2026/12/03/le-destin-tragique-et-triomphal-d-une-fleur-minuscule-vieille-de-100-millions-d-annees_6817840_1650684.html",
-      "image": "https://img.lemde.fr/2026/12/02/246/0/801/400/644/322/60/0/253f0fb_upload-1-ldhdetjhoxik-tomlinsoniella-pedicellata-credit-steven-manchester-florida-museum-of-natural-history-01-scalebar.jpg",
-      "publishedAt": "2026-12-03T07:30:08.000Z",
-      "source": {
-        "id": "lemonde-sciences",
-        "name": "Le Monde — Sciences"
-      },
-      "lang": "fr",
-      "region": "europe",
-      "topics": []
     }
   ]
 }
