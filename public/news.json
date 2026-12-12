@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T16:45:19.953Z",
+  "generatedAt": "2026-12-12T15:46:37.812Z",
   "count": 500,
   "sources": [
     {
@@ -10,7 +10,7 @@
       "kind": "news",
       "ok": false,
       "error": "Status code 406",
-      "elapsedMs": 5794
+      "elapsedMs": 5533
     },
     {
       "id": "naiz",
@@ -20,10 +20,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 30,
-      "kept": 1,
-      "droppedOffTopic": 29,
+      "kept": 0,
+      "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 1081
+      "elapsedMs": 627
     },
     {
       "id": "argia-kultura",
@@ -36,7 +36,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 1191
+      "elapsedMs": 921
     },
     {
       "id": "eitb-kultura",
@@ -49,7 +49,7 @@
       "kept": 0,
       "droppedOffTopic": 19,
       "droppedModern": 0,
-      "elapsedMs": 1250
+      "elapsedMs": 835
     },
     {
       "id": "berria-bsky",
@@ -62,7 +62,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 3044
+      "elapsedMs": 2578
     },
     {
       "id": "aranzadi-bsky",
@@ -75,7 +75,7 @@
       "kept": 7,
       "droppedOffTopic": 23,
       "droppedModern": 0,
-      "elapsedMs": 3092
+      "elapsedMs": 2534
     },
     {
       "id": "vianako-printzea",
@@ -88,7 +88,7 @@
       "kept": 2,
       "droppedOffTopic": 3,
       "droppedModern": 5,
-      "elapsedMs": 1420
+      "elapsedMs": 1067
     },
     {
       "id": "labrujulaverde",
@@ -101,7 +101,7 @@
       "kept": 16,
       "droppedOffTopic": 1,
       "droppedModern": 3,
-      "elapsedMs": 1096
+      "elapsedMs": 992
     },
     {
       "id": "desperta-ferro",
@@ -114,7 +114,7 @@
       "kept": 4,
       "droppedOffTopic": 3,
       "droppedModern": 5,
-      "elapsedMs": 1195
+      "elapsedMs": 1085
     },
     {
       "id": "elpais-cultura",
@@ -127,7 +127,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 652
+      "elapsedMs": 2199
     },
     {
       "id": "lemonde-sciences",
@@ -137,10 +137,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 20,
-      "kept": 1,
-      "droppedOffTopic": 19,
+      "kept": 0,
+      "droppedOffTopic": 20,
       "droppedModern": 0,
-      "elapsedMs": 832
+      "elapsedMs": 825
     },
     {
       "id": "lemonde-archeo",
@@ -153,7 +153,7 @@
       "kept": 10,
       "droppedOffTopic": 6,
       "droppedModern": 4,
-      "elapsedMs": 1125
+      "elapsedMs": 1202
     },
     {
       "id": "sciencesetavenir-archeo",
@@ -162,11 +162,11 @@
       "region": "europe",
       "kind": "news",
       "ok": true,
-      "fetched": 17,
+      "fetched": 16,
       "kept": 7,
-      "droppedOffTopic": 10,
+      "droppedOffTopic": 9,
       "droppedModern": 0,
-      "elapsedMs": 1272
+      "elapsedMs": 992
     },
     {
       "id": "inrap-bsky",
@@ -179,7 +179,7 @@
       "kept": 6,
       "droppedOffTopic": 17,
       "droppedModern": 2,
-      "elapsedMs": 3134
+      "elapsedMs": 2621
     },
     {
       "id": "sudouest-culture",
@@ -192,7 +192,7 @@
       "kept": 0,
       "droppedOffTopic": 20,
       "droppedModern": 0,
-      "elapsedMs": 1705
+      "elapsedMs": 1112
     },
     {
       "id": "corriere-cultura",
@@ -205,7 +205,7 @@
       "kept": 1,
       "droppedOffTopic": 29,
       "droppedModern": 0,
-      "elapsedMs": 1687
+      "elapsedMs": 1782
     },
     {
       "id": "archeologiaviva",
@@ -218,7 +218,7 @@
       "kept": 2,
       "droppedOffTopic": 0,
       "droppedModern": 8,
-      "elapsedMs": 2291
+      "elapsedMs": 1948
     },
     {
       "id": "stilearte",
@@ -231,7 +231,7 @@
       "kept": 10,
       "droppedOffTopic": 0,
       "droppedModern": 0,
-      "elapsedMs": 2186
+      "elapsedMs": 2008
     },
     {
       "id": "live-science-arch",
@@ -241,10 +241,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 30,
-      "kept": 3,
-      "droppedOffTopic": 27,
+      "kept": 5,
+      "droppedOffTopic": 25,
       "droppedModern": 0,
-      "elapsedMs": 2851
+      "elapsedMs": 2500
     },
     {
       "id": "bbc-history",
@@ -257,7 +257,7 @@
       "kept": 0,
       "droppedOffTopic": 10,
       "droppedModern": 0,
-      "elapsedMs": 1461
+      "elapsedMs": 1535
     },
     {
       "id": "sciencedaily-arch",
@@ -270,7 +270,7 @@
       "kept": 15,
       "droppedOffTopic": 14,
       "droppedModern": 1,
-      "elapsedMs": 1724
+      "elapsedMs": 1644
     },
     {
       "id": "ancient-origins",
@@ -283,7 +283,7 @@
       "kept": 3,
       "droppedOffTopic": 5,
       "droppedModern": 2,
-      "elapsedMs": 1831
+      "elapsedMs": 1726
     },
     {
       "id": "guardian-arch",
@@ -294,9 +294,9 @@
       "ok": true,
       "fetched": 20,
       "kept": 6,
-      "droppedOffTopic": 9,
-      "droppedModern": 5,
-      "elapsedMs": 1912
+      "droppedOffTopic": 8,
+      "droppedModern": 6,
+      "elapsedMs": 1938
     },
     {
       "id": "current-archaeology",
@@ -307,9 +307,9 @@
       "ok": true,
       "fetched": 30,
       "kept": 14,
-      "droppedOffTopic": 9,
-      "droppedModern": 7,
-      "elapsedMs": 1749
+      "droppedOffTopic": 11,
+      "droppedModern": 5,
+      "elapsedMs": 1701
     },
     {
       "id": "jas-reports",
@@ -319,10 +319,10 @@
       "kind": "research",
       "ok": true,
       "fetched": 30,
-      "kept": 9,
+      "kept": 10,
       "droppedOffTopic": 1,
-      "droppedModern": 20,
-      "elapsedMs": 1807
+      "droppedModern": 19,
+      "elapsedMs": 1653
     },
     {
       "id": "plos-one-arch",
@@ -332,10 +332,10 @@
       "kind": "research",
       "ok": true,
       "fetched": 30,
-      "kept": 1,
-      "droppedOffTopic": 29,
+      "kept": 0,
+      "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 1739
+      "elapsedMs": 1804
     },
     {
       "id": "pnas-arch",
@@ -348,7 +348,7 @@
       "kept": 17,
       "droppedOffTopic": 7,
       "droppedModern": 6,
-      "elapsedMs": 2650
+      "elapsedMs": 2399
     },
     {
       "id": "sciencedirect-jas",
@@ -357,11 +357,11 @@
       "region": "world",
       "kind": "research",
       "ok": true,
-      "fetched": 21,
+      "fetched": 22,
       "kept": 6,
-      "droppedOffTopic": 1,
+      "droppedOffTopic": 2,
       "droppedModern": 14,
-      "elapsedMs": 1728
+      "elapsedMs": 1735
     },
     {
       "id": "spal-us",
@@ -374,7 +374,7 @@
       "kept": 8,
       "droppedOffTopic": 1,
       "droppedModern": 5,
-      "elapsedMs": 2893
+      "elapsedMs": 2627
     },
     {
       "id": "complutum-ucm",
@@ -387,7 +387,7 @@
       "kept": 19,
       "droppedOffTopic": 1,
       "droppedModern": 10,
-      "elapsedMs": 4082
+      "elapsedMs": 6711
     },
     {
       "id": "archeoarte",
@@ -400,7 +400,7 @@
       "kept": 3,
       "droppedOffTopic": 0,
       "droppedModern": 6,
-      "elapsedMs": 2781
+      "elapsedMs": 2502
     },
     {
       "id": "cypsela",
@@ -410,7 +410,7 @@
       "kind": "research",
       "ok": false,
       "error": "Status code 403",
-      "elapsedMs": 7344
+      "elapsedMs": 7153
     },
     {
       "id": "cambridge-antiquity",
@@ -420,10 +420,10 @@
       "kind": "openalex",
       "ok": true,
       "fetched": 30,
-      "kept": 22,
-      "droppedOffTopic": 3,
+      "kept": 23,
+      "droppedOffTopic": 2,
       "droppedModern": 5,
-      "elapsedMs": 2593
+      "elapsedMs": 2526
     },
     {
       "id": "cambridge-caj",
@@ -436,7 +436,7 @@
       "kept": 17,
       "droppedOffTopic": 7,
       "droppedModern": 6,
-      "elapsedMs": 2725
+      "elapsedMs": 2452
     },
     {
       "id": "cambridge-ejarc",
@@ -449,7 +449,7 @@
       "kept": 14,
       "droppedOffTopic": 6,
       "droppedModern": 10,
-      "elapsedMs": 2613
+      "elapsedMs": 2334
     },
     {
       "id": "aquitania-persee",
@@ -462,7 +462,7 @@
       "kept": 10,
       "droppedOffTopic": 0,
       "droppedModern": 0,
-      "elapsedMs": 3613
+      "elapsedMs": 3050
     },
     {
       "id": "cuadernos-arq-unav",
@@ -475,7 +475,7 @@
       "kept": 22,
       "droppedOffTopic": 0,
       "droppedModern": 8,
-      "elapsedMs": 4115
+      "elapsedMs": 3918
     },
     {
       "id": "veleia-ehu",
@@ -488,7 +488,7 @@
       "kept": 25,
       "droppedOffTopic": 2,
       "droppedModern": 2,
-      "elapsedMs": 4239
+      "elapsedMs": 7129
     },
     {
       "id": "flv-navarra",
@@ -501,7 +501,7 @@
       "kept": 18,
       "droppedOffTopic": 2,
       "droppedModern": 10,
-      "elapsedMs": 3239
+      "elapsedMs": 2576
     },
     {
       "id": "munibe-aa",
@@ -514,7 +514,7 @@
       "kept": 18,
       "droppedOffTopic": 4,
       "droppedModern": 8,
-      "elapsedMs": 3158
+      "elapsedMs": 2512
     },
     {
       "id": "trabajos-prehistoria",
@@ -524,10 +524,10 @@
       "kind": "openalex",
       "ok": true,
       "fetched": 30,
-      "kept": 21,
-      "droppedOffTopic": 3,
-      "droppedModern": 6,
-      "elapsedMs": 3278
+      "kept": 22,
+      "droppedOffTopic": 4,
+      "droppedModern": 4,
+      "elapsedMs": 2492
     },
     {
       "id": "openalex-archaeology",
@@ -540,7 +540,7 @@
       "kept": 17,
       "droppedOffTopic": 7,
       "droppedModern": 6,
-      "elapsedMs": 2936
+      "elapsedMs": 2615
     }
   ],
   "items": [
@@ -8498,6 +8498,313 @@
       "topics": []
     },
     {
+      "id": "sciencedirect-jas:https://www.sciencedirect.com/science/article/pii/S0305440326002682?dgcid=rss_sd_all",
+      "title": "Waste or tool? Combined use-wear analysis of Mesolithic knapped stone and shell tools in Asturias (northern Iberia)",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science, Volume 197 Author(s): Jorge Calvo-Gómez, David Cuenca-Solana, Diego Herrero-Alonso, Natividad Fuertes-Prieto, Igor Gutiérrez-Zugasti",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305440326002682?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-12T15:46:32.385Z",
+      "source": {
+        "id": "sciencedirect-jas",
+        "name": "Journal of Archaeological Science (ScienceDirect)"
+      },
+      "lang": "en",
+      "region": "iberia",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006292?dgcid=rss_sd_all",
+      "title": "Female mobility and the earliest evidence of millet consumption in the Bronze Age Kazakh steppe: a multiproxy case study",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Giedre Motuzaite Matuzeviciute, Margaux L.C. Depaermentier, Christophe Snoeck, Aidyn Zhuniskhanov, Paula Doumani Dupuy",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006292?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-12T15:46:32.285Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006668?dgcid=rss_sd_all",
+      "title": "Interpersonal violence and cranial manipulation among Late Mesolithic foragers at Drigge, northeastern Germany",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Francesc Marginedas, Antonio Rodríguez-Hidalgo, Palmira Saladié, Cosimo Posth, Thomas Terberger",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006668?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-12T15:46:32.284Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "europe",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "current-archaeology:https://the-past.com/ancient-egypt/158/the-picture-desk/the-shoshenq-iii-gate-recycling-on-a-monumental-scale/",
+      "title": "The Shoshenq III Gate: Recycling on a monumental scale",
+      "summary": "The ruins of Tanis – the seat of power for the Third Intermediate Period pharaohs (c.1069-747 BC) – lie in the eastern Nile Delta. Today the site is known locally as San el-Hagar; Tanis is the Greek name for the city, but in dynastic times it was called Dja’net, and once…",
+      "url": "https://the-past.com/ancient-egypt/158/the-picture-desk/the-shoshenq-iii-gate-recycling-on-a-monumental-scale/",
+      "image": null,
+      "publishedAt": "2026-12-12T15:00:00.000Z",
+      "source": {
+        "id": "current-archaeology",
+        "name": "Current Archaeology (UK)"
+      },
+      "lang": "en",
+      "region": "europe",
+      "topics": [
+        "egiptoarrak",
+        "greziarrak"
+      ]
+    },
+    {
+      "id": "stilearte:https://www.stilearte.it/tomba-tetinefer-luxor-xvii-dinastia-mobili-suppellettili-water/",
+      "title": "Straordinaria scoperta a Luxor. Aprono la tomba intatta di 3500 anni fa. Il governatore fu sepolto con la sedia, il letto, il suo sedile da toilette e altri mobili. Tutti gli oggetti meravigliosi portati alla luce",
+      "summary": "Una tomba di 3.500 anni, un corredo funerario rimasto nella sua collocazione originaria e un personaggio di alto rango vissuto nell’Egitto diviso dalla dominazione degli Hyksos. A Deir el-Bahari, sulla riva occidentale del Nilo, gli archeologi hanno individuato la sepoltura di…",
+      "url": "https://www.stilearte.it/tomba-tetinefer-luxor-xvii-dinastia-mobili-suppellettili-water/",
+      "image": null,
+      "publishedAt": "2026-12-12T14:22:34.000Z",
+      "source": {
+        "id": "stilearte",
+        "name": "Stile Arte — Archeologia"
+      },
+      "lang": "it",
+      "region": "europe",
+      "topics": [
+        "egiptoarrak"
+      ]
+    },
+    {
+      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/la-tumba-de-un-gobernador-de-la-guerra-contra-los-hicsos-aparece-en-luxor-con-su-mobiliario-completo-silla-mesa-de-ofrendas-y-asiento-de-aseo",
+      "title": "La tumba de un gobernador de la guerra contra los hicsos aparece en Luxor con su mobiliario completo: silla, mesa de ofrendas y asiento de aseo",
+      "summary": "Una misión egipcia dirigida por Zahi Hawass ha descubierto cerca del templo de Hatshepsut, en Luxor, la tumba de un gobernador local llamado Tetinefer. Pertenece a la dinastía XVII y conserva su ajuar funerario completo, con muebles de madera de más de 3.500 años.",
+      "url": "https://www.labrujulaverde.com/2026/12/la-tumba-de-un-gobernador-de-la-guerra-contra-los-hicsos-aparece-en-luxor-con-su-mobiliario-completo-silla-mesa-de-ofrendas-y-asiento-de-aseo",
+      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/938434108_1592230572938483_9115493265998251221_n.webp",
+      "publishedAt": "2026-12-12T12:21:45.000Z",
+      "source": {
+        "id": "labrujulaverde",
+        "name": "La Brújula Verde"
+      },
+      "lang": "es",
+      "region": "world",
+      "topics": []
+    },
+    {
+      "id": "current-archaeology:https://the-past.com/ancient-egypt/158/ae/cruelty-to-cats/",
+      "title": "Cruelty to cats",
+      "summary": "The ancient Egyptians may be known for their love of cats, but a new scientific study of 131 ancient Egyptian cat skulls from Beni Hasan (now in the Natural History Museum Vienna) tells another story. More than half of the bones examined showed clear signs of malnutrition,…",
+      "url": "https://the-past.com/ancient-egypt/158/ae/cruelty-to-cats/",
+      "image": null,
+      "publishedAt": "2026-12-12T11:45:56.000Z",
+      "source": {
+        "id": "current-archaeology",
+        "name": "Current Archaeology (UK)"
+      },
+      "lang": "en",
+      "region": "europe",
+      "topics": [
+        "egiptoarrak",
+        "museoak"
+      ]
+    },
+    {
+      "id": "current-archaeology:https://the-past.com/ancient-egypt/158/ae/nubian-faience-workshop/",
+      "title": "Nubian faience workshop",
+      "summary": "Archaeologists from the Universities of New York (USA) and Durham (UK) have discovered the remains of a faience-production workshop, containing faience beads, shabtis and firing pits, in the royal temple complex of Sanam in northern Sudan. The workshop dates to the Middle…",
+      "url": "https://the-past.com/ancient-egypt/158/ae/nubian-faience-workshop/",
+      "image": null,
+      "publishedAt": "2026-12-12T10:45:29.000Z",
+      "source": {
+        "id": "current-archaeology",
+        "name": "Current Archaeology (UK)"
+      },
+      "lang": "en",
+      "region": "europe",
+      "topics": [
+        "egiptoarrak",
+        "aurkikuntza"
+      ]
+    },
+    {
+      "id": "current-archaeology:https://the-past.com/ancient-egypt/158/ae/unique-pharos-ring/",
+      "title": "Unique Pharos ring",
+      "summary": "A unique bronze signet-ring depicting Alexandria’s famous lighthouse has been discovered on the submerged Royal Island of Antirhodos – once part of the Royal Quarter of the city’s Portus Magnus (eastern harbour). The relief depiction of the Pharos tower on the face of the ring…",
+      "url": "https://the-past.com/ancient-egypt/158/ae/unique-pharos-ring/",
+      "image": null,
+      "publishedAt": "2026-12-12T10:30:44.000Z",
+      "source": {
+        "id": "current-archaeology",
+        "name": "Current Archaeology (UK)"
+      },
+      "lang": "en",
+      "region": "europe",
+      "topics": [
+        "prehistoria",
+        "aurkikuntza"
+      ]
+    },
+    {
+      "id": "current-archaeology:https://the-past.com/ancient-egypt/158/ae/a-dog-named-duaty/",
+      "title": "A dog named Duaty",
+      "summary": "An Eighteenth Dynasty dog depicted sitting beneath the chair of his owner in the Tomb of User (TT21) now has a name, following research by Chelsea Kaufman at Johns Hopkins University (USA), published in The Journal of Egyptian Archaeology. The faint hieroglyphs above the dog’s…",
+      "url": "https://the-past.com/ancient-egypt/158/ae/a-dog-named-duaty/",
+      "image": null,
+      "publishedAt": "2026-12-12T10:15:52.000Z",
+      "source": {
+        "id": "current-archaeology",
+        "name": "Current Archaeology (UK)"
+      },
+      "lang": "en",
+      "region": "europe",
+      "topics": [
+        "egiptoarrak"
+      ]
+    },
+    {
+      "id": "current-archaeology:https://the-past.com/ancient-egypt/158/ae/ancient-egypt-news-in-brief-22/",
+      "title": "Ancient Egypt news in brief",
+      "summary": "• A temporary shelter measuring 42m wide and 26m long (138ft by 85ft) has been erected over the Ramesseum Pylon as part of a joint conservation project between the Korea Heritage Service (KHS), Korea National University of Heritage (KNUH), and the Ministry of Tourism and…",
+      "url": "https://the-past.com/ancient-egypt/158/ae/ancient-egypt-news-in-brief-22/",
+      "image": null,
+      "publishedAt": "2026-12-12T10:00:02.000Z",
+      "source": {
+        "id": "current-archaeology",
+        "name": "Current Archaeology (UK)"
+      },
+      "lang": "en",
+      "region": "europe",
+      "topics": [
+        "egiptoarrak",
+        "asia"
+      ]
+    },
+    {
+      "id": "live-science-arch:https://www.livescience.com/archaeology/ancient-egyptians/what-happened-to-nefertiti",
+      "title": "What happened to Nefertiti?",
+      "summary": "The famous ancient Egyptian queen's life after her husband’s death is largely unknown",
+      "url": "https://www.livescience.com/archaeology/ancient-egyptians/what-happened-to-nefertiti",
+      "image": "https://cdn.mos.cms.futurecdn.net/ibwRH7yCkgWiiuNihqVVaP-1920-80.jpg",
+      "publishedAt": "2026-12-12T10:00:00.000Z",
+      "source": {
+        "id": "live-science-arch",
+        "name": "Live Science"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "egiptoarrak"
+      ]
+    },
+    {
+      "id": "current-archaeology:https://the-past.com/ancient-egypt/158/ae/middle-kingdom-soul-house/",
+      "title": "Middle Kingdom Soul House",
+      "summary": "Campbell Price describes a popular museum artefact from the Manchester Museum. Source",
+      "url": "https://the-past.com/ancient-egypt/158/ae/middle-kingdom-soul-house/",
+      "image": null,
+      "publishedAt": "2026-12-12T09:00:48.000Z",
+      "source": {
+        "id": "current-archaeology",
+        "name": "Current Archaeology (UK)"
+      },
+      "lang": "en",
+      "region": "europe",
+      "topics": [
+        "museoak"
+      ]
+    },
+    {
+      "id": "stilearte:https://www.stilearte.it/santuario-trace-sureget-brashten-bulgaria/",
+      "title": "Il dio guerriero nascosto nei boschi: 118 reperti svelano il santuario di Sureget, tra Bulgaria e Grecia. Chi era il bellicoso personaggio",
+      "summary": "Un santuario dedicato a una misteriosa divinità trace emerge in un territorio montuoso al confine tra Bulgaria e Grecia.Iscrizioni, rilievi votivi, armi e oggetti rituali restituiscono il nome di Sureget, il dio guerriero assimilato dagli antichi ad Ares. Un campanello di bronzo…",
+      "url": "https://www.stilearte.it/santuario-trace-sureget-brashten-bulgaria/",
+      "image": null,
+      "publishedAt": "2026-12-12T06:57:05.000Z",
+      "source": {
+        "id": "stilearte",
+        "name": "Stile Arte — Archeologia"
+      },
+      "lang": "it",
+      "region": "europe",
+      "topics": [
+        "greziarrak"
+      ]
+    },
+    {
+      "id": "stilearte:https://www.stilearte.it/pane-amazzonico-antico-pani-indigeni-sepolti/",
+      "title": "I pani giganteschi sepolti nella foresta amazzonica: 800 anni fa gli indigeni seppellivano gli impasti, dopo averli resi attivi con la saliva. Un blocco di 80 chili. I motivi. Il nuovo studio, l’approfondimento",
+      "summary": "Dall’Amazzonia spunta un’antica tecnologia alimentare in seguito all’analisi di 44 anomali reperti. Non erano funghi, come si era a lungo creduto, ma pani preparati con radici, frutti e semi, fermentati e conservati nel terreno per lunghi periodi. Per secoli sono rimasti…",
+      "url": "https://www.stilearte.it/pane-amazzonico-antico-pani-indigeni-sepolti/",
+      "image": null,
+      "publishedAt": "2026-12-12T06:36:36.000Z",
+      "source": {
+        "id": "stilearte",
+        "name": "Stile Arte — Archeologia"
+      },
+      "lang": "it",
+      "region": "europe",
+      "topics": []
+    },
+    {
+      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/aparece-un-nuevo-mosaico-en-las-termas-de-la-ciudad-romana-de-murgi-en-almeria-42-anos-despues-del-hallado-en-1984",
+      "title": "Aparece un nuevo mosaico en las termas de la ciudad romana de Murgi en Almería, 42 años después del hallado en 1984",
+      "summary": "Las excavaciones de la Universidad de Almería en Ciavieja (El Ejido) han destapado un mosaico romano en una sala de las termas de la antigua Murgi. Sigue en su lugar original y muestra, por ahora, motivos vegetales, recipientes, un rostro de mujer y una figura de hombre.",
+      "url": "https://www.labrujulaverde.com/2026/12/aparece-un-nuevo-mosaico-en-las-termas-de-la-ciudad-romana-de-murgi-en-almeria-42-anos-despues-del-hallado-en-1984",
+      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/938174720_2252521285679112_6975704805366389904_n.png.webp",
+      "publishedAt": "2026-12-11T17:31:35.000Z",
+      "source": {
+        "id": "labrujulaverde",
+        "name": "La Brújula Verde"
+      },
+      "lang": "es",
+      "region": "world",
+      "topics": [
+        "erromatarrak",
+        "aurkikuntza"
+      ]
+    },
+    {
+      "id": "live-science-arch:https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
+      "title": "China's oldest complete iron armor discovered near Terracotta Army — and it was in a lavish burial near the emperor's tomb",
+      "summary": "Archaeologists have uncovered what is likely China's oldest complete suit of iron armor, raising questions about how the first emperor's real soldiers were equipped for battle.",
+      "url": "https://www.livescience.com/archaeology/ancient-china/chinas-oldest-complete-iron-armor-discovered-near-terracotta-army-and-it-was-in-a-lavish-burial-near-the-emperors-tomb",
+      "image": "https://cdn.mos.cms.futurecdn.net/vfiZe5ENG97eRWTbL8mce-1920-80.jpg",
+      "publishedAt": "2026-12-11T17:07:15.000Z",
+      "source": {
+        "id": "live-science-arch",
+        "name": "Live Science"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "asia",
+        "aurkikuntza"
+      ]
+    },
+    {
+      "id": "desperta-ferro:https://www.despertaferro-ediciones.com/2026/alvaro-de-bazan-el-almirante-invicto-que-cambio-la-guerra-de-mar-500-anos/",
+      "title": "500 años de Álvaro de Bazán. El almirante invicto que cambió la “Guerra de Mar”",
+      "summary": "De desafiar la hegemonía naval otomana en Malta y Lepanto a revolucionar la guerra atlántica frente a San Miguel, alumbrar la doctrina anfibia moderna en Tercera y concebir el plan de la empresa de Inglaterra. En el V centenario del nacimiento de D. Álvaro de Bazán y Ramírez de…",
+      "url": "https://www.despertaferro-ediciones.com/2026/alvaro-de-bazan-el-almirante-invicto-que-cambio-la-guerra-de-mar-500-anos/",
+      "image": null,
+      "publishedAt": "2026-12-11T17:01:19.000Z",
+      "source": {
+        "id": "desperta-ferro",
+        "name": "Desperta Ferro Ediciones"
+      },
+      "lang": "es",
+      "region": "iberia",
+      "topics": []
+    },
+    {
       "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006012?dgcid=rss_sd_all",
       "title": "Changing functions of grinding stones across the Paleolithic–Neolithic transition in North China: a case study from Peiligang site",
       "summary": "Publication date: December 2026 Source: Journal of Archaeological Science: Reports, Volume 76, Part B Author(s): Ran Chen, Yongqiang Li, Xingcan Chen, Wanfa Gu",
@@ -8617,306 +8924,6 @@
       "region": "world",
       "topics": [
         "aurkikuntza"
-      ]
-    },
-    {
-      "id": "live-science-arch:https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians",
-      "title": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians",
-      "summary": "Egyptologists talk about a 4,300-year-old death chapel with a 5-ton false door that visitors can see at the newly remodeled Penn Museum galleries.",
-      "url": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians",
-      "image": "https://cdn.mos.cms.futurecdn.net/7xFcwgf9gJFkx4sJhfeT6L-1920-80.jpg",
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "source": {
-        "id": "live-science-arch",
-        "name": "Live Science"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "egiptoarrak",
-        "museoak"
-      ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/como-los-soldados-de-una-cohorte-auxiliar-germana-tuvieron-que-recurrir-al-canibalismo-para-sobrevivir-tras-desertar-en-barco-de-su-destino-en-britania",
-      "title": "Cómo los soldados de una cohorte auxiliar germana tuvieron que recurrir al canibalismo para sobrevivir tras desertar en barco de su destino en Britania",
-      "summary": "En el año 82 d.C., probablemente, una cohorte auxiliar de usípetes destinada en Britania se amotinó, mató a sus oficiales y robó tres liburnas para intentar volver a casa. La deriva por el mar del Norte, los saqueos fallidos, la esclavitud y el canibalismo quedaron recogidos por…",
-      "url": "https://www.labrujulaverde.com/2026/12/como-los-soldados-de-una-cohorte-auxiliar-germana-tuvieron-que-recurrir-al-canibalismo-para-sobrevivir-tras-desertar-en-barco-de-su-destino-en-britania",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/1280px-Freedom_secured_E._Henseler.webp",
-      "publishedAt": "2026-12-11T08:33:31.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "world",
-      "topics": []
-    },
-    {
-      "id": "cambridge-caj:https://openalex.org/W7250242234",
-      "title": "Assessing Violence in a Museum Collection of Human Remains – CORRIGENDUM",
-      "summary": "Assessing Violence in a Museum Collection of Human Remains – CORRIGENDUM",
-      "url": "https://doi.org/10.1017/s095977432610095x",
-      "image": null,
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "source": {
-        "id": "cambridge-caj",
-        "name": "Cambridge Archaeological Journal"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "museoak"
-      ]
-    },
-    {
-      "id": "live-science-arch:https://www.livescience.com/archaeology/rare-traces-of-charlemagnes-ninth-century-invasions-of-bohemia-discovered-in-czech-republic",
-      "title": "Rare traces of Charlemagne's ninth-century invasions of Bohemia discovered in Czech Republic",
-      "summary": "Archaeologists have unearthed traces of two military camps that may date to Charlemagne's early-ninth-century invasions to bring the pagan Bohemians under his Christian rule.",
-      "url": "https://www.livescience.com/archaeology/rare-traces-of-charlemagnes-ninth-century-invasions-of-bohemia-discovered-in-czech-republic",
-      "image": "https://cdn.mos.cms.futurecdn.net/p4Wd3R5wDJuqK5jXsgbf6T-1920-80.jpg",
-      "publishedAt": "2026-12-10T19:08:21.000Z",
-      "source": {
-        "id": "live-science-arch",
-        "name": "Live Science"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "aurkikuntza"
-      ]
-    },
-    {
-      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006127?dgcid=rss_sd_all",
-      "title": "Quantitative analysis and functional reassessment of Neolithic bone harpoon points from the Yeoseodo Site, Korea",
-      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Daehoon Jang",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006127?dgcid=rss_sd_all",
-      "image": null,
-      "publishedAt": "2026-12-10T15:36:23.354Z",
-      "source": {
-        "id": "jas-reports",
-        "name": "Journal of Archaeological Science: Reports"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "prehistoria",
-        "asia"
-      ]
-    },
-    {
-      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006656?dgcid=rss_sd_all",
-      "title": "Human frequentation of the Vía Seca site in Cueva Palomera, Ojo Guareña (Burgos, Spain) during Late Prehistory",
-      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Ana Isabel Ortega-Martínez, Miguel Ángel Martín-Merino, Marco Vidal-Cordasco, Ethel Allué, Alberto San Miguel-Uriarte, Ignacio Ruiz-Vélez",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006656?dgcid=rss_sd_all",
-      "image": null,
-      "publishedAt": "2026-12-10T15:36:23.353Z",
-      "source": {
-        "id": "jas-reports",
-        "name": "Journal of Archaeological Science: Reports"
-      },
-      "lang": "en",
-      "region": "iberia",
-      "topics": [
-        "prehistoria"
-      ]
-    },
-    {
-      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X2600653X?dgcid=rss_sd_all",
-      "title": "Beyond fragments: subsistence signals from Early Iron Age faunal remains in northeastern South Africa",
-      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Emanuele Grotto Maffiotti, Sarah Sandron, Cynthianne Spiteri, Beatrice Demarchi, Alex Schoeman",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X2600653X?dgcid=rss_sd_all",
-      "image": null,
-      "publishedAt": "2026-12-10T15:36:23.353Z",
-      "source": {
-        "id": "jas-reports",
-        "name": "Journal of Archaeological Science: Reports"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "prehistoria"
-      ]
-    },
-    {
-      "id": "plos-one-arch:https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364281",
-      "title": "What secondary flakes tells us about flake fracture and the prediction of flake mass",
-      "summary": "by Guillermo Bustos-Pérez, Shannon P. McPherron Flakes are the primary component of lithic assemblages. Understanding the relationship between variables controlled by past knappers and flake mass is fundamental for reduction studies, understanding aspects of skill, learning, and…",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364281",
-      "image": null,
-      "publishedAt": "2026-12-10T14:00:00.000Z",
-      "source": {
-        "id": "plos-one-arch",
-        "name": "PLOS ONE — Archaeology"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "aurkikuntza"
-      ]
-    },
-    {
-      "id": "stilearte:https://www.stilearte.it/fioccaglia-flumeri-citta-romana-anfiteatro/",
-      "title": "Fioccaglia di Flumeri, scoperta una città romana di 20 ettari: individuate anche le tracce di un possibile anfiteatro",
-      "summary": "Un foro monumentale, un teatro, strade ortogonali, abitazioni di prestigio e ora anche un possibile anfiteatro: le indagini archeologiche restituiscono la planimetria di un’intera città romana scomparsa nella valle dell’Ufita, in Irpinia. Una scoperta che potrebbe contribuire a…",
-      "url": "https://www.stilearte.it/fioccaglia-flumeri-citta-romana-anfiteatro/",
-      "image": null,
-      "publishedAt": "2026-12-10T12:39:19.000Z",
-      "source": {
-        "id": "stilearte",
-        "name": "Stile Arte — Archeologia"
-      },
-      "lang": "it",
-      "region": "europe",
-      "topics": [
-        "erromatarrak"
-      ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/hallan-en-alicante-dos-torres-y-52-metros-de-una-muralla-fenicia-de-hace-mas-de-2600-anos-que-se-conservaron-al-quedar-enterradas-bajo-una-duna",
-      "title": "Hallan en Alicante dos torres y 52 metros de una muralla fenicia de hace más de 2.600 años, que se conservaron al quedar enterradas bajo una duna",
-      "summary": "La Universidad de Alicante y el Ayuntamiento de Guardamar del Segura han recuperado un nuevo tramo de la muralla fenicia de La Fonteta, con dos torres cuadrangulares hasta ahora desconocidas. Las estructuras alcanzan los 2,68 metros de altura porque una duna las mantuvo…",
-      "url": "https://www.labrujulaverde.com/2026/12/hallan-en-alicante-dos-torres-y-52-metros-de-una-muralla-fenicia-de-hace-mas-de-2600-anos-que-se-conservaron-al-quedar-enterradas-bajo-una-duna",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/el-muro-del-yacimiento-de-la-fonteta.webp",
-      "publishedAt": "2026-12-10T09:47:53.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "world",
-      "topics": []
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/el-miracielo-el-pez-del-mediterraneo-que-los-romanos-usaban-para-curar-los-ojos-caza-con-un-senuelo-es-venenoso-y-da-descargas-electricas",
-      "title": "El miracielo, el pez del mediterráneo que los romanos usaban para curar los ojos, caza con un señuelo, es venenoso y da descargas eléctricas",
-      "summary": "Se llama miracielo en español, aunque en muchos puertos lo conocen como «rata», y vive medio enterrado en el fondo de Mediterráneo y Atlántico. Tiene espinas con veneno y, en algunas especies, un órgano que descarga electricidad. Los romanos ya lo usaban como medicina, pero la…",
-      "url": "https://www.labrujulaverde.com/2026/12/el-miracielo-el-pez-del-mediterraneo-que-los-romanos-usaban-para-curar-los-ojos-caza-con-un-senuelo-es-venenoso-y-da-descargas-electricas",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/Northern_Stargazer.webp",
-      "publishedAt": "2026-12-10T08:53:06.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "world",
-      "topics": [
-        "erromatarrak"
-      ]
-    },
-    {
-      "id": "stilearte:https://www.stilearte.it/capra-sepolta-con-scettro-tepe-chalow-iran/",
-      "title": "Ma chi era quella capra? Un dio? Studi sulla sepoltura di un animale con scettro e segni del potere. Un animale idolatrato. Perché. Gli indizi, la cultura del luogo",
-      "summary": "Nella necropoli di Tepe Chalow, nell’Iran nord-orientale, una giovane capra riceve una sepoltura degna di un personaggio eminente: gioielli, offerte, strumenti rituali e uno scettro di bronzo deposto sotto il muso. Una nuova ricerca scientifica riapre il problema del rapporto…",
-      "url": "https://www.stilearte.it/capra-sepolta-con-scettro-tepe-chalow-iran/",
-      "image": null,
-      "publishedAt": "2026-12-10T07:07:32.000Z",
-      "source": {
-        "id": "stilearte",
-        "name": "Stile Arte — Archeologia"
-      },
-      "lang": "it",
-      "region": "europe",
-      "topics": []
-    },
-    {
-      "id": "stilearte:https://www.stilearte.it/testa-cavallo-marmo-apollonia-libia/",
-      "title": "Passeggia sulla spiaggia dopo la tempesta. Le onde hanno causato l’erosione di un vecchio muro. Una sorpresa. Vede parte di una scultura equestre antica. Chiama l’archeologo. Cos’è",
-      "summary": "A Susa, sulla costa della Libia orientale, una mareggiata mette a nudo una scultura in marmo bianco nascosta nelle antiche mura di Apollonia. A segnalare il ritrovamento sono un abitante del luogo e un funzionario archeologico. La datazione è ancora da stabilire: potrebbe essere…",
-      "url": "https://www.stilearte.it/testa-cavallo-marmo-apollonia-libia/",
-      "image": null,
-      "publishedAt": "2026-12-10T06:14:42.000Z",
-      "source": {
-        "id": "stilearte",
-        "name": "Stile Arte — Archeologia"
-      },
-      "lang": "it",
-      "region": "europe",
-      "topics": []
-    },
-    {
-      "id": "live-science-arch:https://www.livescience.com/animals/dinosaurs/fierce-spinosaurus-dinosaurs-bit-each-others-faces-rare-jawbone-riddled-with-bite-marks-reveals",
-      "title": "Fierce Spinosaurus dinosaurs bit each other's faces, rare jawbone riddled with bite marks reveals",
-      "summary": "A fossilized jawbone riddled with healed bite marks provides the first direct evidence that Spinosaurus fought members of its own species.",
-      "url": "https://www.livescience.com/animals/dinosaurs/fierce-spinosaurus-dinosaurs-bit-each-others-faces-rare-jawbone-riddled-with-bite-marks-reveals",
-      "image": "https://cdn.mos.cms.futurecdn.net/WirNWpV4CVrwYBdL5pNJWQ-1920-80.png",
-      "publishedAt": "2026-12-10T00:05:00.000Z",
-      "source": {
-        "id": "live-science-arch",
-        "name": "Live Science"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": []
-    },
-    {
-      "id": "cambridge-caj:https://openalex.org/W7250203923",
-      "title": "An Archaeology of Endurance. Flood, Labour and Precarious Lives in Medieval England",
-      "summary": "Endurance, commonly understood as an ‘ability to suffer yet persist’, or to persist with change, is introduced as a critical concept for archaeological interpretation. Drawing on Deleuze’s concept of exhaustion, endurance is defined here as the process of resisting the…",
-      "url": "https://doi.org/10.1017/s0959774326100894",
-      "image": null,
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "source": {
-        "id": "cambridge-caj",
-        "name": "Cambridge Archaeological Journal"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "erdi-aroa"
-      ]
-    },
-    {
-      "id": "trabajos-prehistoria:https://openalex.org/W7250221517",
-      "title": "Some of the oldest evidence of gold production in the southwestern Iberian Peninsula: the findings at Perdigões Archaeological Complex",
-      "summary": "Archaeological excavations have unearthed the remains of ceramic crucibles with vitrified rims and a needle-shaped gold fragment in the infilling of negative structures of the Chalcolithic ditched enclosure complex of Perdigões (Reguengos de Monsaraz, Évora, Portugal). The study…",
-      "url": "https://doi.org/10.3989/tp.2026.1120",
-      "image": null,
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "source": {
-        "id": "trabajos-prehistoria",
-        "name": "Trabajos de Prehistoria (CSIC)"
-      },
-      "lang": "es",
-      "region": "iberia",
-      "topics": [
-        "prehistoria",
-        "iberiarrak",
-        "aurkikuntza"
-      ]
-    },
-    {
-      "id": "trabajos-prehistoria:https://openalex.org/W7250272870",
-      "title": "Los colgantes campaniformes de la vertiente mediterránea ibérica y sus paralelos europeos: tipología, distribución y significado",
-      "summary": "Este trabajo presenta tres piezas inéditas procedentes de contextos campaniformes de la vertiente mediterránea ibérica —una de la Rambla Castellarda (Llíria) y dos de la Cova de la Recambra (Gandia)— y somete a revisión tipológica el conjunto de ejemplares ibéricos conocidos…",
-      "url": "https://doi.org/10.3989/tp.2026.1122",
-      "image": null,
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "source": {
-        "id": "trabajos-prehistoria",
-        "name": "Trabajos de Prehistoria (CSIC)"
-      },
-      "lang": "es",
-      "region": "iberia",
-      "topics": [
-        "ekialde-hurbila"
-      ]
-    },
-    {
-      "id": "trabajos-prehistoria:https://openalex.org/W7250275841",
-      "title": "Pablo Arias Cabal, Esteban Álvarez-Fernández y Luis C. Teira Mayolini (eds.). Imágenes desde la Prehistoria. Estudios en homenaje al Prof. Alfonso Moure. Heri 16, Ediciones Universidad de Cantabria. Santander, 2026, 554 pp., 125 ils. a color, 40 en blanco y negro y 24 tabs. Textos en español, francés e inglés. ISBN: 978-84-19897-00-8 (rústica)",
-      "summary": "Pablo Arias Cabal, Esteban Álvarez-Fernández y Luis C. Teira Mayolini (eds.). Imágenes desde la Prehistoria. Estudios en homenaje al Prof. Alfonso Moure. Heri 16, Ediciones Universidad de Cantabria. Santander, 2026, 554 pp., 125 ils. a color, 40 en blanco y negro y 24 tabs.…",
-      "url": "https://doi.org/10.3989/tp.2026.1147",
-      "image": null,
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "source": {
-        "id": "trabajos-prehistoria",
-        "name": "Trabajos de Prehistoria (CSIC)"
-      },
-      "lang": "es",
-      "region": "iberia",
-      "topics": [
-        "prehistoria"
       ]
     }
   ]
