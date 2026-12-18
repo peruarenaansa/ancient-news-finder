@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:30:01.827Z",
+  "generatedAt": "2026-12-18T06:53:56.207Z",
   "count": 500,
   "sources": [
     {
@@ -10,7 +10,7 @@
       "kind": "news",
       "ok": false,
       "error": "Status code 406",
-      "elapsedMs": 5604
+      "elapsedMs": 5393
     },
     {
       "id": "naiz",
@@ -23,7 +23,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 687
+      "elapsedMs": 1000
     },
     {
       "id": "argia-kultura",
@@ -36,7 +36,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 1027
+      "elapsedMs": 2204
     },
     {
       "id": "eitb-kultura",
@@ -49,7 +49,7 @@
       "kept": 0,
       "droppedOffTopic": 19,
       "droppedModern": 0,
-      "elapsedMs": 724
+      "elapsedMs": 850
     },
     {
       "id": "berria-bsky",
@@ -62,7 +62,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 2741
+      "elapsedMs": 2742
     },
     {
       "id": "aranzadi-bsky",
@@ -75,7 +75,7 @@
       "kept": 6,
       "droppedOffTopic": 24,
       "droppedModern": 0,
-      "elapsedMs": 2801
+      "elapsedMs": 2763
     },
     {
       "id": "vianako-printzea",
@@ -88,7 +88,7 @@
       "kept": 2,
       "droppedOffTopic": 3,
       "droppedModern": 5,
-      "elapsedMs": 1174
+      "elapsedMs": 1074
     },
     {
       "id": "labrujulaverde",
@@ -99,9 +99,9 @@
       "ok": true,
       "fetched": 20,
       "kept": 16,
-      "droppedOffTopic": 1,
-      "droppedModern": 3,
-      "elapsedMs": 855
+      "droppedOffTopic": 2,
+      "droppedModern": 2,
+      "elapsedMs": 876
     },
     {
       "id": "desperta-ferro",
@@ -114,7 +114,7 @@
       "kept": 4,
       "droppedOffTopic": 3,
       "droppedModern": 5,
-      "elapsedMs": 1528
+      "elapsedMs": 1014
     },
     {
       "id": "elpais-cultura",
@@ -127,7 +127,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 912
+      "elapsedMs": 1502
     },
     {
       "id": "lemonde-sciences",
@@ -140,7 +140,7 @@
       "kept": 0,
       "droppedOffTopic": 20,
       "droppedModern": 0,
-      "elapsedMs": 810
+      "elapsedMs": 688
     },
     {
       "id": "lemonde-archeo",
@@ -153,7 +153,7 @@
       "kept": 9,
       "droppedOffTopic": 8,
       "droppedModern": 3,
-      "elapsedMs": 1078
+      "elapsedMs": 1148
     },
     {
       "id": "sciencesetavenir-archeo",
@@ -166,7 +166,7 @@
       "kept": 8,
       "droppedOffTopic": 7,
       "droppedModern": 0,
-      "elapsedMs": 804
+      "elapsedMs": 1109
     },
     {
       "id": "inrap-bsky",
@@ -179,7 +179,7 @@
       "kept": 4,
       "droppedOffTopic": 18,
       "droppedModern": 3,
-      "elapsedMs": 2808
+      "elapsedMs": 2754
     },
     {
       "id": "sudouest-culture",
@@ -192,7 +192,7 @@
       "kept": 0,
       "droppedOffTopic": 20,
       "droppedModern": 0,
-      "elapsedMs": 1265
+      "elapsedMs": 941
     },
     {
       "id": "corriere-cultura",
@@ -205,7 +205,7 @@
       "kept": 1,
       "droppedOffTopic": 29,
       "droppedModern": 0,
-      "elapsedMs": 2033
+      "elapsedMs": 1652
     },
     {
       "id": "archeologiaviva",
@@ -218,7 +218,7 @@
       "kept": 2,
       "droppedOffTopic": 0,
       "droppedModern": 8,
-      "elapsedMs": 2099
+      "elapsedMs": 1996
     },
     {
       "id": "stilearte",
@@ -231,7 +231,7 @@
       "kept": 10,
       "droppedOffTopic": 0,
       "droppedModern": 0,
-      "elapsedMs": 2160
+      "elapsedMs": 2016
     },
     {
       "id": "live-science-arch",
@@ -241,10 +241,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 30,
-      "kept": 6,
-      "droppedOffTopic": 24,
+      "kept": 7,
+      "droppedOffTopic": 23,
       "droppedModern": 0,
-      "elapsedMs": 2640
+      "elapsedMs": 2454
     },
     {
       "id": "bbc-history",
@@ -257,7 +257,7 @@
       "kept": 0,
       "droppedOffTopic": 10,
       "droppedModern": 0,
-      "elapsedMs": 1610
+      "elapsedMs": 1217
     },
     {
       "id": "sciencedaily-arch",
@@ -267,10 +267,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 30,
-      "kept": 15,
-      "droppedOffTopic": 14,
+      "kept": 16,
+      "droppedOffTopic": 13,
       "droppedModern": 1,
-      "elapsedMs": 1703
+      "elapsedMs": 1384
     },
     {
       "id": "ancient-origins",
@@ -283,7 +283,7 @@
       "kept": 3,
       "droppedOffTopic": 5,
       "droppedModern": 2,
-      "elapsedMs": 1725
+      "elapsedMs": 1374
     },
     {
       "id": "guardian-arch",
@@ -296,7 +296,7 @@
       "kept": 6,
       "droppedOffTopic": 8,
       "droppedModern": 6,
-      "elapsedMs": 1932
+      "elapsedMs": 1900
     },
     {
       "id": "current-archaeology",
@@ -309,7 +309,7 @@
       "kept": 20,
       "droppedOffTopic": 7,
       "droppedModern": 3,
-      "elapsedMs": 1792
+      "elapsedMs": 1355
     },
     {
       "id": "jas-reports",
@@ -320,9 +320,9 @@
       "ok": true,
       "fetched": 30,
       "kept": 9,
-      "droppedOffTopic": 1,
-      "droppedModern": 20,
-      "elapsedMs": 1715
+      "droppedOffTopic": 0,
+      "droppedModern": 21,
+      "elapsedMs": 1362
     },
     {
       "id": "plos-one-arch",
@@ -332,10 +332,10 @@
       "kind": "research",
       "ok": true,
       "fetched": 30,
-      "kept": 2,
-      "droppedOffTopic": 28,
+      "kept": 0,
+      "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 1860
+      "elapsedMs": 1638
     },
     {
       "id": "pnas-arch",
@@ -348,7 +348,7 @@
       "kept": 17,
       "droppedOffTopic": 7,
       "droppedModern": 6,
-      "elapsedMs": 2182
+      "elapsedMs": 2869
     },
     {
       "id": "sciencedirect-jas",
@@ -361,7 +361,7 @@
       "kept": 6,
       "droppedOffTopic": 2,
       "droppedModern": 15,
-      "elapsedMs": 1743
+      "elapsedMs": 1334
     },
     {
       "id": "spal-us",
@@ -374,7 +374,7 @@
       "kept": 8,
       "droppedOffTopic": 1,
       "droppedModern": 5,
-      "elapsedMs": 2996
+      "elapsedMs": 2497
     },
     {
       "id": "complutum-ucm",
@@ -384,10 +384,10 @@
       "kind": "research",
       "ok": true,
       "fetched": 30,
-      "kept": 19,
-      "droppedOffTopic": 1,
-      "droppedModern": 10,
-      "elapsedMs": 4038
+      "kept": 17,
+      "droppedOffTopic": 2,
+      "droppedModern": 11,
+      "elapsedMs": 3852
     },
     {
       "id": "archeoarte",
@@ -400,7 +400,7 @@
       "kept": 3,
       "droppedOffTopic": 0,
       "droppedModern": 6,
-      "elapsedMs": 2660
+      "elapsedMs": 2911
     },
     {
       "id": "cypsela",
@@ -410,7 +410,7 @@
       "kind": "research",
       "ok": false,
       "error": "Status code 403",
-      "elapsedMs": 7484
+      "elapsedMs": 7077
     },
     {
       "id": "cambridge-antiquity",
@@ -420,10 +420,10 @@
       "kind": "openalex",
       "ok": true,
       "fetched": 30,
-      "kept": 22,
-      "droppedOffTopic": 2,
+      "kept": 21,
+      "droppedOffTopic": 3,
       "droppedModern": 6,
-      "elapsedMs": 2628
+      "elapsedMs": 2672
     },
     {
       "id": "cambridge-caj",
@@ -436,7 +436,7 @@
       "kept": 17,
       "droppedOffTopic": 7,
       "droppedModern": 6,
-      "elapsedMs": 2422
+      "elapsedMs": 2725
     },
     {
       "id": "cambridge-ejarc",
@@ -449,7 +449,7 @@
       "kept": 14,
       "droppedOffTopic": 6,
       "droppedModern": 10,
-      "elapsedMs": 2509
+      "elapsedMs": 2522
     },
     {
       "id": "aquitania-persee",
@@ -462,7 +462,7 @@
       "kept": 10,
       "droppedOffTopic": 0,
       "droppedModern": 0,
-      "elapsedMs": 3268
+      "elapsedMs": 3438
     },
     {
       "id": "cuadernos-arq-unav",
@@ -475,7 +475,7 @@
       "kept": 20,
       "droppedOffTopic": 1,
       "droppedModern": 9,
-      "elapsedMs": 3832
+      "elapsedMs": 3964
     },
     {
       "id": "veleia-ehu",
@@ -488,7 +488,7 @@
       "kept": 25,
       "droppedOffTopic": 2,
       "droppedModern": 2,
-      "elapsedMs": 3838
+      "elapsedMs": 3994
     },
     {
       "id": "flv-navarra",
@@ -501,7 +501,7 @@
       "kept": 18,
       "droppedOffTopic": 2,
       "droppedModern": 10,
-      "elapsedMs": 2860
+      "elapsedMs": 2844
     },
     {
       "id": "munibe-aa",
@@ -514,7 +514,7 @@
       "kept": 18,
       "droppedOffTopic": 4,
       "droppedModern": 8,
-      "elapsedMs": 2867
+      "elapsedMs": 2903
     },
     {
       "id": "trabajos-prehistoria",
@@ -524,10 +524,10 @@
       "kind": "openalex",
       "ok": true,
       "fetched": 30,
-      "kept": 21,
+      "kept": 19,
       "droppedOffTopic": 4,
-      "droppedModern": 5,
-      "elapsedMs": 2824
+      "droppedModern": 7,
+      "elapsedMs": 2859
     },
     {
       "id": "openalex-archaeology",
@@ -540,7 +540,7 @@
       "kept": 17,
       "droppedOffTopic": 8,
       "droppedModern": 5,
-      "elapsedMs": 2789
+      "elapsedMs": 2887
     }
   ],
   "items": [
@@ -8497,6 +8497,119 @@
       "topics": []
     },
     {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006668?dgcid=rss_sd_all",
+      "title": "Interpersonal violence and cranial manipulation among Late Mesolithic foragers at Drigge, northeastern Germany",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Francesc Marginedas, Antonio Rodríguez-Hidalgo, Palmira Saladié, Cosimo Posth, Thomas Terberger",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006668?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-18T06:53:50.412Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "europe",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006711?dgcid=rss_sd_all",
+      "title": "Animal exploitation and subsistence strategies at Qale Bala: zooarchaeological insights into Bronze Age pastoral economies in the Eastern Zagros, Iran",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Saeedeh Ashari, Hamidreza Valipour, Siavash Samei",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006711?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-18T06:53:50.411Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "live-science-arch:https://www.livescience.com/space/biblical-star-of-bethlehem-couldnt-have-been-a-real-object-physicist-claims-but-not-everyone-is-convinced",
+      "title": "Astronomer searches for true source of biblical 'Star of Bethlehem' in study of 1.5 billion orbits",
+      "summary": "Simulations of more than 1.5 billion orbits and an analysis of ancient Greek texts suggest the biblical guiding star never moved across the first-century sky.",
+      "url": "https://www.livescience.com/space/biblical-star-of-bethlehem-couldnt-have-been-a-real-object-physicist-claims-but-not-everyone-is-convinced",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZhTyj8UwVHFofXbkUY7YCm-1920-80.jpg",
+      "publishedAt": "2026-12-17T21:11:41.000Z",
+      "source": {
+        "id": "live-science-arch",
+        "name": "Live Science"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "greziarrak"
+      ]
+    },
+    {
+      "id": "live-science-arch:https://www.livescience.com/archaeology/7-000-year-old-skull-reveals-man-was-beaten-and-scalped-in-stone-age-germany",
+      "title": "7,000-year-old skull reveals man was beaten and scalped in Stone Age Germany",
+      "summary": "A 7,000-year-old skull with evidence of scalping is giving archaeologists new information about violence in Stone Age Europe.",
+      "url": "https://www.livescience.com/archaeology/7-000-year-old-skull-reveals-man-was-beaten-and-scalped-in-stone-age-germany",
+      "image": "https://cdn.mos.cms.futurecdn.net/HGiZzMqnDwsPtCEpHLEvSN-1920-80.png",
+      "publishedAt": "2026-12-17T20:40:31.000Z",
+      "source": {
+        "id": "live-science-arch",
+        "name": "Live Science"
+      },
+      "lang": "en",
+      "region": "europe",
+      "topics": []
+    },
+    {
+      "id": "live-science-arch:https://www.livescience.com/archaeology/vikings/possible-viking-ship-buried-beneath-a-cuban-beach-could-rewrite-history",
+      "title": "Possible Viking ship buried beneath a Cuban beach could rewrite history",
+      "summary": "Radiocarbon dates from fragments of a centuries-old shipwreck suggest the Norse reached Cuba long before Columbus did — but Cuba's fuel shortage has halted the search for more data.",
+      "url": "https://www.livescience.com/archaeology/vikings/possible-viking-ship-buried-beneath-a-cuban-beach-could-rewrite-history",
+      "image": "https://cdn.mos.cms.futurecdn.net/YwoB7heMhGuLW99VNBEyoP-1920-80.jpg",
+      "publishedAt": "2026-12-17T11:00:00.000Z",
+      "source": {
+        "id": "live-science-arch",
+        "name": "Live Science"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "erdi-aroa"
+      ]
+    },
+    {
+      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/de-las-9-estrellas-que-los-cientificos-sospechaban-que-podian-ser-megaestructuras-artificiales-solo-quedan-2-cuyas-senales-infrarrojas-aun-no-tienen-explicacion",
+      "title": "De las 9 estrellas que los científicos sospechaban que podían ser megaestructuras artificiales, solo quedan 2 cuyas señales infrarrojas aun no tienen explicación",
+      "summary": "Un nuevo estudio revisa nueve estrellas que el proyecto sueco Hephaistos propuso como posibles megaestructuras alienígenas. Los datos apuntan a que, en varios casos, el calor extra no sale de la estrella, sino de galaxias lejanas que quedan alineadas por pura casualidad.",
+      "url": "https://www.labrujulaverde.com/2026/12/de-las-9-estrellas-que-los-cientificos-sospechaban-que-podian-ser-megaestructuras-artificiales-solo-quedan-2-cuyas-senales-infrarrojas-aun-no-tienen-explicacion",
+      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/1280px-Pokrovsky_shell.webp",
+      "publishedAt": "2026-12-17T10:49:59.000Z",
+      "source": {
+        "id": "labrujulaverde",
+        "name": "La Brújula Verde"
+      },
+      "lang": "es",
+      "region": "world",
+      "topics": []
+    },
+    {
+      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/como-el-accidente-mortal-del-rey-nino-enrique-i-cambio-la-linea-sucesoria-de-castilla-y-favorecio-su-union-con-leon",
+      "title": "Cómo el accidente mortal del rey niño Enrique I cambió la línea sucesoria de Castilla y favoreció su unión con León",
+      "summary": "Cuando una teja cayó sobre la cabeza del niño rey Enrique I de Castilla en Palencia, en 1217, la sucesión del trono cambió de rumbo. La corona pasó a su hermana Berenguela, cuyo hijo Fernando III acabaría uniendo Castilla y León.",
+      "url": "https://www.labrujulaverde.com/2026/12/como-el-accidente-mortal-del-rey-nino-enrique-i-cambio-la-linea-sucesoria-de-castilla-y-favorecio-su-union-con-leon",
+      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/enrique-I-castilla-labrujulaverde.com_.webp",
+      "publishedAt": "2026-12-17T08:31:11.000Z",
+      "source": {
+        "id": "labrujulaverde",
+        "name": "La Brújula Verde"
+      },
+      "lang": "es",
+      "region": "world",
+      "topics": []
+    },
+    {
       "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006280?dgcid=rss_sd_all",
       "title": "An archaeometric study of plastered skulls from Neolithic Tepecik-Çiftlik, Türkiye",
       "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Özden Ormancı, Burak Falay, Yasin Gökhan Çakan, Fabio Cavalli, Halit S. Canol, Ali Metin Büyükkarakaya",
@@ -8612,6 +8725,24 @@
       "lang": "en",
       "region": "europe",
       "topics": []
+    },
+    {
+      "id": "sciencedaily-arch:https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+      "title": "Ancient cave walls have been hiding human DNA for thousands of years",
+      "summary": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and potentially reveal the identities of the artists behind…",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+      "image": null,
+      "publishedAt": "2026-12-17T02:04:31.000Z",
+      "source": {
+        "id": "sciencedaily-arch",
+        "name": "ScienceDaily — Archaeology"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria",
+        "aurkikuntza"
+      ]
     },
     {
       "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/descubren-120-nuevos-versos-de-la-epopeya-de-erra-el-poema-mesopotamico-contemporaneo-de-la-iliada-y-cambian-por-completo-el-sentido-de-la-historia",
@@ -8786,141 +8917,6 @@
         "iberiarrak",
         "ekialde-hurbila",
         "amerika"
-      ]
-    },
-    {
-      "id": "sciencedaily-arch:https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
-      "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
-      "summary": "Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages reveals his conflicting loyalties and offers a fascinating glimpse into…",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
-      "image": null,
-      "publishedAt": "2026-12-16T11:41:05.000Z",
-      "source": {
-        "id": "sciencedaily-arch",
-        "name": "ScienceDaily — Archaeology"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "amerika",
-        "aurkikuntza"
-      ]
-    },
-    {
-      "id": "current-archaeology:https://the-past.com/ancient-egypt/158/feature/the-pharaoh-beyond-the-nile/",
-      "title": "The Pharaoh beyond the Nile",
-      "summary": "Mahmoud Marai explores Egypt’s forgotten desert empire during the reign of the Middle Kingdom king Mentuhotep II. Source",
-      "url": "https://the-past.com/ancient-egypt/158/feature/the-pharaoh-beyond-the-nile/",
-      "image": null,
-      "publishedAt": "2026-12-16T11:00:00.000Z",
-      "source": {
-        "id": "current-archaeology",
-        "name": "Current Archaeology (UK)"
-      },
-      "lang": "en",
-      "region": "europe",
-      "topics": [
-        "egiptoarrak"
-      ]
-    },
-    {
-      "id": "naiz:https://www.naiz.eus/info/noticia/20261216/la-excavacion-arqueologica-de-begona-saca-a-la-luz-los-primeros-vestigios-de-su-pasado",
-      "title": "La excavación arqueológica de Begoña saca a la luz los primeros vestigios de su pasado",
-      "summary": "",
-      "url": "https://www.naiz.eus/info/noticia/20261216/la-excavacion-arqueologica-de-begona-saca-a-la-luz-los-primeros-vestigios-de-su-pasado",
-      "image": null,
-      "publishedAt": "2026-12-16T10:38:00.000Z",
-      "source": {
-        "id": "naiz",
-        "name": "Naiz"
-      },
-      "lang": "eu",
-      "region": "basque",
-      "topics": [
-        "aurkikuntza"
-      ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/un-meteorito-del-tamano-de-un-carro-cayo-en-egospotamos-en-467-ac-al-paso-del-cometa-halley-y-los-griegos-lo-veneraron-durante-siglos-pero-hoy-nadie-sabe-donde-esta",
-      "title": "Un meteorito del tamaño de un carro cayó en Egospótamos en 467 a.C. al paso del cometa Halley y los griegos lo veneraron durante siglos, pero hoy nadie sabe donde está",
-      "summary": "Hacia el 467 a. C. cayó de día una roca enorme junto a un pueblo de la costa de los Dardanelos, mientras un cometa brillaba sobre Grecia y un filósofo, Anaxágoras, sostenía que el cielo estaba hecho de piedras. Cinco siglos después todavía se la enseñaban a los viajeros, y hoy…",
-      "url": "https://www.labrujulaverde.com/2026/12/un-meteorito-del-tamano-de-un-carro-cayo-en-egospotamos-en-467-ac-al-paso-del-cometa-halley-y-los-griegos-lo-veneraron-durante-siglos-pero-hoy-nadie-sabe-donde-esta",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/aegospotami-meteorite-labrujulaverde.com_.jpg",
-      "publishedAt": "2026-12-16T09:13:19.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "europe",
-      "topics": [
-        "greziarrak"
-      ]
-    },
-    {
-      "id": "stilearte:https://www.stilearte.it/cavallino-bronzo-despotiko-offerta-apollo/",
-      "title": "Scoperto tra i detriti un cavallino di bronzo di 2.700 anni fa che racconta il mondo classico. Divinità e attributi equestri",
-      "summary": "Quasi intatto, con il corpo slanciato e una piccola base traforata, il manufatto è riemerso in un antico deposito votivo delle Cicladi.Il cavallo era simbolo di ricchezza, prestigio e potere: la sua presenza in un santuario apre uno scorcio sulle offerte religiose e sulle…",
-      "url": "https://www.stilearte.it/cavallino-bronzo-despotiko-offerta-apollo/",
-      "image": null,
-      "publishedAt": "2026-12-16T08:54:28.000Z",
-      "source": {
-        "id": "stilearte",
-        "name": "Stile Arte — Archeologia"
-      },
-      "lang": "it",
-      "region": "europe",
-      "topics": [
-        "greziarrak"
-      ]
-    },
-    {
-      "id": "stilearte:https://www.stilearte.it/rame-alpi-vaso-bronzo-daszewo-pomerania/",
-      "title": "Il rame delle Alpi arrivava fino al Baltico: meraviglioso vaso di bronzo di 3.000 anni fa collega il Trentino alla Pomerania. La scoperta. Come si stabilisce la provenienza di un metallo.",
-      "summary": "Un recipiente eccezionale, recuperato a Daszewo, in Polonia, conserva una traccia geologica che conduce ai giacimenti metalliferi del Trentino.Le analisi del metallo aprono una finestra sulle connessioni fra le Alpi, l’Europa centrale e il mondo nordico durante la tarda età del…",
-      "url": "https://www.stilearte.it/rame-alpi-vaso-bronzo-daszewo-pomerania/",
-      "image": null,
-      "publishedAt": "2026-12-16T07:40:16.000Z",
-      "source": {
-        "id": "stilearte",
-        "name": "Stile Arte — Archeologia"
-      },
-      "lang": "it",
-      "region": "europe",
-      "topics": []
-    },
-    {
-      "id": "sciencedirect-jas:https://www.sciencedirect.com/science/article/pii/S0305440326002682?dgcid=rss_sd_all",
-      "title": "Waste or tool? Combined use-wear analysis of Mesolithic knapped stone and shell tools in Asturias (northern Iberia)",
-      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science, Volume 197 Author(s): Jorge Calvo-Gómez, David Cuenca-Solana, Diego Herrero-Alonso, Natividad Fuertes-Prieto, Igor Gutiérrez-Zugasti",
-      "url": "https://www.sciencedirect.com/science/article/pii/S0305440326002682?dgcid=rss_sd_all",
-      "image": null,
-      "publishedAt": "2026-12-15T20:35:12.458Z",
-      "source": {
-        "id": "sciencedirect-jas",
-        "name": "Journal of Archaeological Science (ScienceDirect)"
-      },
-      "lang": "en",
-      "region": "iberia",
-      "topics": [
-        "prehistoria"
-      ]
-    },
-    {
-      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006292?dgcid=rss_sd_all",
-      "title": "Female mobility and the earliest evidence of millet consumption in the Bronze Age Kazakh steppe: a multiproxy case study",
-      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Giedre Motuzaite Matuzeviciute, Margaux L.C. Depaermentier, Christophe Snoeck, Aidyn Zhuniskhanov, Paula Doumani Dupuy",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006292?dgcid=rss_sd_all",
-      "image": null,
-      "publishedAt": "2026-12-15T20:35:12.453Z",
-      "source": {
-        "id": "jas-reports",
-        "name": "Journal of Archaeological Science: Reports"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "prehistoria"
       ]
     }
   ]
