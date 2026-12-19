@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:53:56.207Z",
+  "generatedAt": "2026-12-19T06:38:33.689Z",
   "count": 500,
   "sources": [
     {
@@ -10,7 +10,7 @@
       "kind": "news",
       "ok": false,
       "error": "Status code 406",
-      "elapsedMs": 5393
+      "elapsedMs": 6188
     },
     {
       "id": "naiz",
@@ -23,7 +23,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 1000
+      "elapsedMs": 771
     },
     {
       "id": "argia-kultura",
@@ -36,7 +36,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 2204
+      "elapsedMs": 1109
     },
     {
       "id": "eitb-kultura",
@@ -49,7 +49,7 @@
       "kept": 0,
       "droppedOffTopic": 19,
       "droppedModern": 0,
-      "elapsedMs": 850
+      "elapsedMs": 928
     },
     {
       "id": "berria-bsky",
@@ -62,7 +62,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 2742
+      "elapsedMs": 3342
     },
     {
       "id": "aranzadi-bsky",
@@ -72,10 +72,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 30,
-      "kept": 6,
-      "droppedOffTopic": 24,
+      "kept": 5,
+      "droppedOffTopic": 25,
       "droppedModern": 0,
-      "elapsedMs": 2763
+      "elapsedMs": 3321
     },
     {
       "id": "vianako-printzea",
@@ -88,7 +88,7 @@
       "kept": 2,
       "droppedOffTopic": 3,
       "droppedModern": 5,
-      "elapsedMs": 1074
+      "elapsedMs": 1299
     },
     {
       "id": "labrujulaverde",
@@ -98,10 +98,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 20,
-      "kept": 16,
-      "droppedOffTopic": 2,
+      "kept": 17,
+      "droppedOffTopic": 1,
       "droppedModern": 2,
-      "elapsedMs": 876
+      "elapsedMs": 921
     },
     {
       "id": "desperta-ferro",
@@ -114,7 +114,7 @@
       "kept": 4,
       "droppedOffTopic": 3,
       "droppedModern": 5,
-      "elapsedMs": 1014
+      "elapsedMs": 1157
     },
     {
       "id": "elpais-cultura",
@@ -127,7 +127,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 1502
+      "elapsedMs": 2229
     },
     {
       "id": "lemonde-sciences",
@@ -140,7 +140,7 @@
       "kept": 0,
       "droppedOffTopic": 20,
       "droppedModern": 0,
-      "elapsedMs": 688
+      "elapsedMs": 967
     },
     {
       "id": "lemonde-archeo",
@@ -153,7 +153,7 @@
       "kept": 9,
       "droppedOffTopic": 8,
       "droppedModern": 3,
-      "elapsedMs": 1148
+      "elapsedMs": 1464
     },
     {
       "id": "sciencesetavenir-archeo",
@@ -163,10 +163,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 15,
-      "kept": 8,
-      "droppedOffTopic": 7,
+      "kept": 7,
+      "droppedOffTopic": 8,
       "droppedModern": 0,
-      "elapsedMs": 1109
+      "elapsedMs": 1139
     },
     {
       "id": "inrap-bsky",
@@ -179,7 +179,7 @@
       "kept": 4,
       "droppedOffTopic": 18,
       "droppedModern": 3,
-      "elapsedMs": 2754
+      "elapsedMs": 3364
     },
     {
       "id": "sudouest-culture",
@@ -192,7 +192,7 @@
       "kept": 0,
       "droppedOffTopic": 20,
       "droppedModern": 0,
-      "elapsedMs": 941
+      "elapsedMs": 1401
     },
     {
       "id": "corriere-cultura",
@@ -205,7 +205,7 @@
       "kept": 1,
       "droppedOffTopic": 29,
       "droppedModern": 0,
-      "elapsedMs": 1652
+      "elapsedMs": 1986
     },
     {
       "id": "archeologiaviva",
@@ -218,7 +218,7 @@
       "kept": 2,
       "droppedOffTopic": 0,
       "droppedModern": 8,
-      "elapsedMs": 1996
+      "elapsedMs": 2484
     },
     {
       "id": "stilearte",
@@ -231,7 +231,7 @@
       "kept": 10,
       "droppedOffTopic": 0,
       "droppedModern": 0,
-      "elapsedMs": 2016
+      "elapsedMs": 2378
     },
     {
       "id": "live-science-arch",
@@ -241,10 +241,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 30,
-      "kept": 7,
-      "droppedOffTopic": 23,
+      "kept": 5,
+      "droppedOffTopic": 25,
       "droppedModern": 0,
-      "elapsedMs": 2454
+      "elapsedMs": 3198
     },
     {
       "id": "bbc-history",
@@ -257,7 +257,7 @@
       "kept": 0,
       "droppedOffTopic": 10,
       "droppedModern": 0,
-      "elapsedMs": 1217
+      "elapsedMs": 1792
     },
     {
       "id": "sciencedaily-arch",
@@ -270,7 +270,7 @@
       "kept": 16,
       "droppedOffTopic": 13,
       "droppedModern": 1,
-      "elapsedMs": 1384
+      "elapsedMs": 1922
     },
     {
       "id": "ancient-origins",
@@ -278,12 +278,9 @@
       "lang": "en",
       "region": "world",
       "kind": "news",
-      "ok": true,
-      "fetched": 10,
-      "kept": 3,
-      "droppedOffTopic": 5,
-      "droppedModern": 2,
-      "elapsedMs": 1374
+      "ok": false,
+      "error": "Unable to parse XML.",
+      "elapsedMs": 6534
     },
     {
       "id": "guardian-arch",
@@ -296,7 +293,7 @@
       "kept": 6,
       "droppedOffTopic": 8,
       "droppedModern": 6,
-      "elapsedMs": 1900
+      "elapsedMs": 2147
     },
     {
       "id": "current-archaeology",
@@ -309,7 +306,7 @@
       "kept": 20,
       "droppedOffTopic": 7,
       "droppedModern": 3,
-      "elapsedMs": 1355
+      "elapsedMs": 1977
     },
     {
       "id": "jas-reports",
@@ -319,10 +316,10 @@
       "kind": "research",
       "ok": true,
       "fetched": 30,
-      "kept": 9,
+      "kept": 8,
       "droppedOffTopic": 0,
-      "droppedModern": 21,
-      "elapsedMs": 1362
+      "droppedModern": 22,
+      "elapsedMs": 1926
     },
     {
       "id": "plos-one-arch",
@@ -335,7 +332,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 1638
+      "elapsedMs": 2061
     },
     {
       "id": "pnas-arch",
@@ -348,7 +345,7 @@
       "kept": 17,
       "droppedOffTopic": 7,
       "droppedModern": 6,
-      "elapsedMs": 2869
+      "elapsedMs": 2476
     },
     {
       "id": "sciencedirect-jas",
@@ -361,7 +358,7 @@
       "kept": 6,
       "droppedOffTopic": 2,
       "droppedModern": 15,
-      "elapsedMs": 1334
+      "elapsedMs": 1961
     },
     {
       "id": "spal-us",
@@ -374,7 +371,7 @@
       "kept": 8,
       "droppedOffTopic": 1,
       "droppedModern": 5,
-      "elapsedMs": 2497
+      "elapsedMs": 2855
     },
     {
       "id": "complutum-ucm",
@@ -387,7 +384,7 @@
       "kept": 17,
       "droppedOffTopic": 2,
       "droppedModern": 11,
-      "elapsedMs": 3852
+      "elapsedMs": 4338
     },
     {
       "id": "archeoarte",
@@ -400,7 +397,7 @@
       "kept": 3,
       "droppedOffTopic": 0,
       "droppedModern": 6,
-      "elapsedMs": 2911
+      "elapsedMs": 2983
     },
     {
       "id": "cypsela",
@@ -410,7 +407,7 @@
       "kind": "research",
       "ok": false,
       "error": "Status code 403",
-      "elapsedMs": 7077
+      "elapsedMs": 8047
     },
     {
       "id": "cambridge-antiquity",
@@ -420,10 +417,10 @@
       "kind": "openalex",
       "ok": true,
       "fetched": 30,
-      "kept": 21,
-      "droppedOffTopic": 3,
+      "kept": 22,
+      "droppedOffTopic": 2,
       "droppedModern": 6,
-      "elapsedMs": 2672
+      "elapsedMs": 2824
     },
     {
       "id": "cambridge-caj",
@@ -436,7 +433,7 @@
       "kept": 17,
       "droppedOffTopic": 7,
       "droppedModern": 6,
-      "elapsedMs": 2725
+      "elapsedMs": 2849
     },
     {
       "id": "cambridge-ejarc",
@@ -449,7 +446,7 @@
       "kept": 14,
       "droppedOffTopic": 6,
       "droppedModern": 10,
-      "elapsedMs": 2522
+      "elapsedMs": 2754
     },
     {
       "id": "aquitania-persee",
@@ -462,7 +459,7 @@
       "kept": 10,
       "droppedOffTopic": 0,
       "droppedModern": 0,
-      "elapsedMs": 3438
+      "elapsedMs": 3818
     },
     {
       "id": "cuadernos-arq-unav",
@@ -475,7 +472,7 @@
       "kept": 20,
       "droppedOffTopic": 1,
       "droppedModern": 9,
-      "elapsedMs": 3964
+      "elapsedMs": 4108
     },
     {
       "id": "veleia-ehu",
@@ -488,7 +485,7 @@
       "kept": 25,
       "droppedOffTopic": 2,
       "droppedModern": 2,
-      "elapsedMs": 3994
+      "elapsedMs": 4606
     },
     {
       "id": "flv-navarra",
@@ -501,7 +498,7 @@
       "kept": 18,
       "droppedOffTopic": 2,
       "droppedModern": 10,
-      "elapsedMs": 2844
+      "elapsedMs": 3296
     },
     {
       "id": "munibe-aa",
@@ -514,7 +511,7 @@
       "kept": 18,
       "droppedOffTopic": 4,
       "droppedModern": 8,
-      "elapsedMs": 2903
+      "elapsedMs": 3253
     },
     {
       "id": "trabajos-prehistoria",
@@ -524,10 +521,10 @@
       "kind": "openalex",
       "ok": true,
       "fetched": 30,
-      "kept": 19,
-      "droppedOffTopic": 4,
-      "droppedModern": 7,
-      "elapsedMs": 2859
+      "kept": 18,
+      "droppedOffTopic": 3,
+      "droppedModern": 9,
+      "elapsedMs": 3323
     },
     {
       "id": "openalex-archaeology",
@@ -537,10 +534,10 @@
       "kind": "openalex",
       "ok": true,
       "fetched": 30,
-      "kept": 17,
-      "droppedOffTopic": 8,
+      "kept": 18,
+      "droppedOffTopic": 7,
       "droppedModern": 5,
-      "elapsedMs": 2887
+      "elapsedMs": 3347
     }
   ],
   "items": [
@@ -643,6 +640,23 @@
       "topics": []
     },
     {
+      "id": "openalex-archaeology:https://openalex.org/W7252693287",
+      "title": "Landscapes in Motion: A Multi-Proxy Approach to Bronze Age Southwestern Cyprus",
+      "summary": "For over a century, the Bronze Age of Cyprus has been famous primarily for one thing: copper. The island's wealth in metal earned it the reputation as a 'crossroads of civilisations', and generations of scholars have mapped its trade networks across the Mediterranean. But this…",
+      "url": "https://doi.org/10.59641/j3y8k9b2v6",
+      "image": null,
+      "publishedAt": "2027-05-20T00:00:00.000Z",
+      "source": {
+        "id": "openalex-archaeology",
+        "name": "OpenAlex — Arkeologia (mundua)"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
       "id": "openalex-archaeology:https://openalex.org/W7163548145",
       "title": "15th International Congress on the Archaeology on the Ancient Near East",
       "summary": "15th International Congress on the Archaeology on the Ancient Near East",
@@ -696,6 +710,21 @@
       "url": "https://doi.org/10.25798/t62k-4z94",
       "image": null,
       "publishedAt": "2027-04-15T00:00:00.000Z",
+      "source": {
+        "id": "openalex-archaeology",
+        "name": "OpenAlex — Arkeologia (mundua)"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": []
+    },
+    {
+      "id": "openalex-archaeology:https://openalex.org/W7252727532",
+      "title": "Wild Skye: An Island and its Wildlife",
+      "summary": "Few places on earth pack so much natural drama into so small a space as the Isle of Skye. Wild Skye is the first book to bring together the full natural history of this extraordinary Scottish island, from its volcanic origins and world-class dinosaur fossils to its golden…",
+      "url": "https://doi.org/10.53061/vucu2982",
+      "image": null,
+      "publishedAt": "2027-04-06T00:00:00.000Z",
       "source": {
         "id": "openalex-archaeology",
         "name": "OpenAlex — Arkeologia (mundua)"
@@ -8497,6 +8526,193 @@
       "topics": []
     },
     {
+      "id": "sciencedirect-jas:https://www.sciencedirect.com/science/article/pii/S0305440326002682?dgcid=rss_sd_all",
+      "title": "Waste or tool? Combined use-wear analysis of Mesolithic knapped stone and shell tools in Asturias (northern Iberia)",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science, Volume 197 Author(s): Jorge Calvo-Gómez, David Cuenca-Solana, Diego Herrero-Alonso, Natividad Fuertes-Prieto, Igor Gutiérrez-Zugasti",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305440326002682?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-19T06:38:27.594Z",
+      "source": {
+        "id": "sciencedirect-jas",
+        "name": "Journal of Archaeological Science (ScienceDirect)"
+      },
+      "lang": "en",
+      "region": "iberia",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006292?dgcid=rss_sd_all",
+      "title": "Female mobility and the earliest evidence of millet consumption in the Bronze Age Kazakh steppe: a multiproxy case study",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Giedre Motuzaite Matuzeviciute, Margaux L.C. Depaermentier, Christophe Snoeck, Aidyn Zhuniskhanov, Paula Doumani Dupuy",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006292?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-19T06:38:27.535Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "stilearte:https://www.stilearte.it/miniere-paleolitiche-selce-oronsko-polonia/",
+      "title": "La scoperta. 12.800 anni fa si scavavano miniere sotterranee di selce cioccolato: il fuoco serviva a spezzare la roccia e raggiungere la pietra. Usi, tagli ed efficacia. Le selci italiane",
+      "summary": "Ai piedi dei Monti Świętokrzyskie, gruppi di cacciatori-raccoglitori del Paleolitico superiore scendevano in pozzi profondi oltre quattro metri per estrarre una materia prima preziosa.Una ricerca pubblicata su Antiquity ricostruisce un sistema minerario organizzato, nel quale…",
+      "url": "https://www.stilearte.it/miniere-paleolitiche-selce-oronsko-polonia/",
+      "image": null,
+      "publishedAt": "2026-12-19T05:58:59.000Z",
+      "source": {
+        "id": "stilearte",
+        "name": "Stile Arte — Archeologia"
+      },
+      "lang": "it",
+      "region": "europe",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "sciencedaily-arch:https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+      "title": "How prehistoric poop may have changed life on Earth forever",
+      "summary": "One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, when most major…",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm",
+      "image": null,
+      "publishedAt": "2026-12-18T11:32:48.000Z",
+      "source": {
+        "id": "sciencedaily-arch",
+        "name": "ScienceDaily — Archaeology"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/63-tumbas-de-la-edad-del-hierro-excavadas-en-la-ceniza-del-vesubio-estan-rodeadas-de-un-extrano-circulo-en-forma-de-herradura-y-contenian-un-carrito-de-bronce-de-hace-3000-anos",
+      "title": "63 tumbas de la Edad del Hierro excavadas en la ceniza del Vesubio están rodeadas de un extraño círculo en forma de herradura y contenían un carrito de bronce de hace 3.000 años",
+      "summary": "Las excavaciones previas a la ampliación de una nave industrial en San Marzano sul Sarno, a menos de diez kilómetros de Pompeya, han sacado a la luz 63 tumbas fechadas entre la primera Edad del Hierro y mediados del siglo VI a.C. En ellas había armas de hierro, adornos de bronce…",
+      "url": "https://www.labrujulaverde.com/2026/12/63-tumbas-de-la-edad-del-hierro-excavadas-en-la-ceniza-del-vesubio-estan-rodeadas-de-un-extrano-circulo-en-forma-de-herradura-y-contenian-un-carrito-de-bronce-de-hace-3000-anos",
+      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/939708265_1654927153339916_8974913528599084119_n.webp",
+      "publishedAt": "2026-12-18T10:51:48.000Z",
+      "source": {
+        "id": "labrujulaverde",
+        "name": "La Brújula Verde"
+      },
+      "lang": "es",
+      "region": "world",
+      "topics": [
+        "greziarrak",
+        "asia",
+        "aurkikuntza"
+      ]
+    },
+    {
+      "id": "stilearte:https://www.stilearte.it/necropoli-protostorica-san-marzano-sul-sarno-63-tombe/",
+      "title": "Lavori a San Marzano sul Sarno, scoprono 63 tombe. Gioielli, armi, un piccolo carro di bronzo. Una necropoli racconta la Campania prima della nascita delle città. Chi erano queste persone?",
+      "summary": "Dalla prima età del Ferro al VI secolo a.C., sepolture a fossa, cerchi di pietre, ambra, bronzi, armi in ferro e ceramiche d’importazione restituiscono l’immagine di una comunità inserita in una rete di scambi con il mondo greco. Fra i reperti spicca un piccolo carro in bronzo,…",
+      "url": "https://www.stilearte.it/necropoli-protostorica-san-marzano-sul-sarno-63-tombe/",
+      "image": null,
+      "publishedAt": "2026-12-18T10:46:02.000Z",
+      "source": {
+        "id": "stilearte",
+        "name": "Stile Arte — Archeologia"
+      },
+      "lang": "it",
+      "region": "europe",
+      "topics": [
+        "greziarrak"
+      ]
+    },
+    {
+      "id": "stilearte:https://www.stilearte.it/tesoro-romano-prees-shropshire-denari-fibule/",
+      "title": "Impero romano, diciassette denari romani e tre fibule scoperti un campo: la Britannia imperiale fra strade, soldati e città scomparse",
+      "summary": "A Prees, nell’Inghilterra occidentale, un gruppo di cercatori con metal detector individua un deposito di monete d’argento e oggetti in bronzo, dichiarato treasure dal coroner nel dicembre 2026. Il ritrovamento riporta l’attenzione su un territorio attraversato dalle strade…",
+      "url": "https://www.stilearte.it/tesoro-romano-prees-shropshire-denari-fibule/",
+      "image": null,
+      "publishedAt": "2026-12-18T09:47:27.000Z",
+      "source": {
+        "id": "stilearte",
+        "name": "Stile Arte — Archeologia"
+      },
+      "lang": "it",
+      "region": "europe",
+      "topics": [
+        "erromatarrak"
+      ]
+    },
+    {
+      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/la-estrella-de-belen-no-se-comportaba-como-un-astro-un-estudio-la-situa-en-la-tradicion-de-las-luces-guia-de-la-antiguedad",
+      "title": "La estrella de Belén no se comportaba como un astro: un estudio la sitúa en la tradición de las luces guía de la Antigüedad",
+      "summary": "Un estudio ha simulado más de 529 millones de posibles trayectorias de cometas, planetas y otros cuerpos celestes, y ninguna reproduce lo que cuenta el Evangelio de Mateo: una estrella que avanza delante de los magos de Jerusalén a Belén y se detiene sobre una casa. El análisis…",
+      "url": "https://www.labrujulaverde.com/2026/12/la-estrella-de-belen-no-se-comportaba-como-un-astro-un-estudio-la-situa-en-la-tradicion-de-las-luces-guia-de-la-antiguedad",
+      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/Our_day_in_the_light_of_prophecy_and_providence_1921_14590752108.webp",
+      "publishedAt": "2026-12-18T09:38:02.000Z",
+      "source": {
+        "id": "labrujulaverde",
+        "name": "La Brújula Verde"
+      },
+      "lang": "es",
+      "region": "world",
+      "topics": [
+        "greziarrak"
+      ]
+    },
+    {
+      "id": "stilearte:https://www.stilearte.it/dna-antico-dacia-romana-apulum/",
+      "title": "Il Dna di 14 abitanti della Dacia romana racconta una popolazione composita. Un nuovo studio genetico ne individua le provenienze",
+      "summary": "Alba Iulia, nell’attuale Romania, conserva una delle più importanti necropoli della provincia conquistata da Traiano. L’analisi genetica di 34 individui, 14 dei quali hanno restituito dati sufficienti per uno studio genomico approfondito, fornisce preziosi elementi sulla…",
+      "url": "https://www.stilearte.it/dna-antico-dacia-romana-apulum/",
+      "image": null,
+      "publishedAt": "2026-12-18T08:54:38.000Z",
+      "source": {
+        "id": "stilearte",
+        "name": "Stile Arte — Archeologia"
+      },
+      "lang": "it",
+      "region": "europe",
+      "topics": [
+        "erromatarrak"
+      ]
+    },
+    {
+      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/un-grupo-de-humanos-salio-de-africa-30000-anos-antes-que-nuestros-antepasados-y-desaparecieron-en-arabia-sin-dejar-rastro-en-nuestro-adn",
+      "title": "Un grupo de humanos salió de África 30.000 años antes que nuestros antepasados y desaparecieron en Arabia sin dejar rastro en nuestro ADN",
+      "summary": "Hace unos 100.000 años, un grupo de Homo sapiens venido del valle del Nilo cruzó a Arabia y se instaló en las mesetas del sur de Omán. Un estudio publicado en Science fecha su estancia entre hace 109.000 y 95.000 años y concluye que desaparecieron cuando la región volvió a…",
+      "url": "https://www.labrujulaverde.com/2026/12/un-grupo-de-humanos-salio-de-africa-30000-anos-antes-que-nuestros-antepasados-y-desaparecieron-en-arabia-sin-dejar-rastro-en-nuestro-adn",
+      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/site_1735_0008.webp",
+      "publishedAt": "2026-12-18T08:40:27.000Z",
+      "source": {
+        "id": "labrujulaverde",
+        "name": "La Brújula Verde"
+      },
+      "lang": "es",
+      "region": "world",
+      "topics": [
+        "egiptoarrak"
+      ]
+    },
+    {
+      "id": "stilearte:https://www.stilearte.it/maschera-funeraria-oro-koroshishta-macedonia/",
+      "title": "Aprono la tomba ed esce luce. Una lamina d’oro al posto del volto di un guerriero di 2.600 anni fa",
+      "summary": "Vicino al lago di Ohrid, nella necropoli arcaica di Rasnica, una lamina d’oro decorata copriva il volto di un personaggio di rango elevato. Il reperto, databile alla metà del VI secolo a.C., fornisce nuovi elementi sulle credenze funerarie delle aristocrazie balcaniche e…",
+      "url": "https://www.stilearte.it/maschera-funeraria-oro-koroshishta-macedonia/",
+      "image": null,
+      "publishedAt": "2026-12-18T08:06:21.000Z",
+      "source": {
+        "id": "stilearte",
+        "name": "Stile Arte — Archeologia"
+      },
+      "lang": "it",
+      "region": "europe",
+      "topics": []
+    },
+    {
       "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006668?dgcid=rss_sd_all",
       "title": "Interpersonal violence and cranial manipulation among Late Mesolithic foragers at Drigge, northeastern Germany",
       "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Francesc Marginedas, Antonio Rodríguez-Hidalgo, Palmira Saladié, Cosimo Posth, Thomas Terberger",
@@ -8693,231 +8909,6 @@
       "lang": "it",
       "region": "europe",
       "topics": []
-    },
-    {
-      "id": "stilearte:https://www.stilearte.it/anfiteatro-romano-augustoritum-limoges-scavi/",
-      "title": "Lavori in giardino portano alla luce l’anfiteatro romano di Augustoritum. Le gallerie accoglievano 25.000 spettatori. La storia del luogo, gli scavi in corso. Le differenze con il teatro",
-      "summary": "IMPERO ROMANO – A cinquant’anni dalle prime indagini, i lavori nel Jardin d’Orsay riportano alla luce strutture murarie eccezionalmente conservate dell’edificio per spettacoli costruito nella Gallia romana.A soli 50 centimetri dal piano attuale riaffiorano gallerie, corridoi e…",
-      "url": "https://www.stilearte.it/anfiteatro-romano-augustoritum-limoges-scavi/",
-      "image": null,
-      "publishedAt": "2026-12-17T06:03:39.000Z",
-      "source": {
-        "id": "stilearte",
-        "name": "Stile Arte — Archeologia"
-      },
-      "lang": "it",
-      "region": "europe",
-      "topics": [
-        "erromatarrak"
-      ]
-    },
-    {
-      "id": "current-archaeology:https://the-past.com/ancient-egypt/158/feature/the-death-of-cleopatra-vii/",
-      "title": "The death of Cleopatra VII",
-      "summary": "Amandine Marshall explores the creation of a myth and asks: is it fantasy or ancient propaganda? Source",
-      "url": "https://the-past.com/ancient-egypt/158/feature/the-death-of-cleopatra-vii/",
-      "image": null,
-      "publishedAt": "2026-12-17T06:00:08.000Z",
-      "source": {
-        "id": "current-archaeology",
-        "name": "Current Archaeology (UK)"
-      },
-      "lang": "en",
-      "region": "europe",
-      "topics": []
-    },
-    {
-      "id": "sciencedaily-arch:https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
-      "title": "Ancient cave walls have been hiding human DNA for thousands of years",
-      "summary": "Scientists have discovered that cave walls can preserve ancient human DNA for thousands of years, revealing invisible traces of prehistoric people. The breakthrough could unlock long-lost secrets about our ancestors and potentially reveal the identities of the artists behind…",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
-      "image": null,
-      "publishedAt": "2026-12-17T02:04:31.000Z",
-      "source": {
-        "id": "sciencedaily-arch",
-        "name": "ScienceDaily — Archaeology"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "prehistoria",
-        "aurkikuntza"
-      ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/descubren-120-nuevos-versos-de-la-epopeya-de-erra-el-poema-mesopotamico-contemporaneo-de-la-iliada-y-cambian-por-completo-el-sentido-de-la-historia",
-      "title": "Descubren 120 nuevos versos de la Epopeya de Erra, el poema mesopotámico contemporáneo de la Ilíada, y cambian por completo el sentido de la historia",
-      "summary": "Un equipo de la Universidad de Múnich y la Universidad de Bagdad ha reconstruido unos 120 versos desconocidos de la Epopeya de Erra, una de las grandes obras literarias de Mesopotamia. Los nuevos pasajes muestran que fue Marduk, el dios de Babilonia, quien ordenó arrasar su…",
-      "url": "https://www.labrujulaverde.com/2026/12/descubren-120-nuevos-versos-de-la-epopeya-de-erra-el-poema-mesopotamico-contemporaneo-de-la-iliada-y-cambian-por-completo-el-sentido-de-la-historia",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/Enrique-Jimenez_ID348173.webp",
-      "publishedAt": "2026-12-16T16:48:40.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "world",
-      "topics": [
-        "ekialde-hurbila",
-        "amerika",
-        "aurkikuntza"
-      ]
-    },
-    {
-      "id": "current-archaeology:https://the-past.com/ancient-egypt/158/feature/hilary-wilson-on-cosmetic-spoons/",
-      "title": "Hilary Wilson on… Cosmetic spoons",
-      "summary": "Not merely practical objects for daily use, many of the spoons for cosmetics and unguents were works of art. Source",
-      "url": "https://the-past.com/ancient-egypt/158/feature/hilary-wilson-on-cosmetic-spoons/",
-      "image": null,
-      "publishedAt": "2026-12-16T15:00:30.000Z",
-      "source": {
-        "id": "current-archaeology",
-        "name": "Current Archaeology (UK)"
-      },
-      "lang": "en",
-      "region": "europe",
-      "topics": []
-    },
-    {
-      "id": "live-science-arch:https://www.livescience.com/animals/dinosaurs/the-rottweiler-in-the-raptor-world-newly-identified-fossils-reveal-dinosaur-species-that-was-more-powerful-than-velociraptor",
-      "title": "'The Rottweiler in the raptor world': Newly identified fossils reveal dinosaur species that was more powerful than Velociraptor",
-      "summary": "Newly identified fossils belonging to Atrociraptor marshalli reveal that the dinosaur was a bulky and muscular raptor that would have been more powerful than its relative Velociraptor.",
-      "url": "https://www.livescience.com/animals/dinosaurs/the-rottweiler-in-the-raptor-world-newly-identified-fossils-reveal-dinosaur-species-that-was-more-powerful-than-velociraptor",
-      "image": "https://cdn.mos.cms.futurecdn.net/pSP7GfkFZMthD56EVcWWbF-1920-80.jpg",
-      "publishedAt": "2026-12-16T15:00:00.000Z",
-      "source": {
-        "id": "live-science-arch",
-        "name": "Live Science"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": []
-    },
-    {
-      "id": "plos-one-arch:https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364592",
-      "title": "Misleading claims in the marketing of diabetes-related Ayush products: A content analysis of advertisements across print and digital media in India",
-      "summary": "by Amity Das, Anubha Yadav, Shweta Singh, Arushi Saroch, Bidhan Mahajon, Galib Ruknuddin Background India is home to one of the largest populations of people living with diabetes in the South East Asia Region (SEAR), advertisements promoting misleading claims of diabetes…",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364592",
-      "image": null,
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "source": {
-        "id": "plos-one-arch",
-        "name": "PLOS ONE — Archaeology"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "ekialde-hurbila",
-        "asia"
-      ]
-    },
-    {
-      "id": "plos-one-arch:https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364350",
-      "title": "A lightweight real-time person detection framework for crowded library scenes with dense occlusion",
-      "summary": "by Yi Li, Xiaoyang Wang, Wei Yan, Keying Song Real-time visual perception in crowded indoor environments is essential for smart monitoring systems, but it remains challenging under dense human occlusion and limited computational resources. This study develops a lightweight…",
-      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364350",
-      "image": null,
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "source": {
-        "id": "plos-one-arch",
-        "name": "PLOS ONE — Archaeology"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "egiptoarrak",
-        "greziarrak"
-      ]
-    },
-    {
-      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006127?dgcid=rss_sd_all",
-      "title": "Quantitative analysis and functional reassessment of Neolithic bone harpoon points from the Yeoseodo Site, Korea",
-      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Daehoon Jang",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006127?dgcid=rss_sd_all",
-      "image": null,
-      "publishedAt": "2026-12-16T12:40:02.631Z",
-      "source": {
-        "id": "jas-reports",
-        "name": "Journal of Archaeological Science: Reports"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "prehistoria",
-        "asia"
-      ]
-    },
-    {
-      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006656?dgcid=rss_sd_all",
-      "title": "Human frequentation of the Vía Seca site in Cueva Palomera, Ojo Guareña (Burgos, Spain) during Late Prehistory",
-      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Ana Isabel Ortega-Martínez, Miguel Ángel Martín-Merino, Marco Vidal-Cordasco, Ethel Allué, Alberto San Miguel-Uriarte, Ignacio Ruiz-Vélez",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006656?dgcid=rss_sd_all",
-      "image": null,
-      "publishedAt": "2026-12-16T12:40:02.630Z",
-      "source": {
-        "id": "jas-reports",
-        "name": "Journal of Archaeological Science: Reports"
-      },
-      "lang": "en",
-      "region": "iberia",
-      "topics": [
-        "prehistoria"
-      ]
-    },
-    {
-      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X2600653X?dgcid=rss_sd_all",
-      "title": "Beyond fragments: subsistence signals from Early Iron Age faunal remains in northeastern South Africa",
-      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Emanuele Grotto Maffiotti, Sarah Sandron, Cynthianne Spiteri, Beatrice Demarchi, Alex Schoeman",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X2600653X?dgcid=rss_sd_all",
-      "image": null,
-      "publishedAt": "2026-12-16T12:40:02.630Z",
-      "source": {
-        "id": "jas-reports",
-        "name": "Journal of Archaeological Science: Reports"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "prehistoria"
-      ]
-    },
-    {
-      "id": "live-science-arch:https://www.livescience.com/archaeology/ancient-egyptians/3-600-year-old-tomb-of-ancient-egyptian-governor-discovered-in-luxor-along-with-4-organ-jars-and-a-rare-washing-stool",
-      "title": "3,600-year-old tomb of ancient Egyptian governor discovered in Luxor, along with 4 'organ' jars and a rare washing stool",
-      "summary": "Archaeologists have discovered the tomb of an ancient Egyptian governor who lived about 3,600 years ago in Luxor.",
-      "url": "https://www.livescience.com/archaeology/ancient-egyptians/3-600-year-old-tomb-of-ancient-egyptian-governor-discovered-in-luxor-along-with-4-organ-jars-and-a-rare-washing-stool",
-      "image": "https://cdn.mos.cms.futurecdn.net/WMpX8bGtyK7h7uvRmMBcE-1920-80.jpg",
-      "publishedAt": "2026-12-16T12:00:00.000Z",
-      "source": {
-        "id": "live-science-arch",
-        "name": "Live Science"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "egiptoarrak",
-        "aurkikuntza"
-      ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/una-de-las-primeras-ciudades-del-mundo-ya-separaba-en-almacenes-los-liquidos-de-los-alimentos-solidos-y-exportaba-grandes-cantidades-de-pescado-al-resto-de-mesopotamia",
-      "title": "Una de las primeras ciudades del mundo ya separaba en almacenes los líquidos de los alimentos sólidos y exportaba grandes cantidades de pescado al resto de Mesopotamia",
-      "summary": "La Universidad Sapienza de Roma cierra su novena campaña en Nigin, una ciudad sumeria del sur de Irak. Dos habitaciones llenas de cerámica apuntan a almacenes distintos para líquidos y comida sólida hace unos 5.000 años, y una tablilla anota cantidades de pescado en una de las…",
-      "url": "https://www.labrujulaverde.com/2026/12/una-de-las-primeras-ciudades-del-mundo-ya-separaba-en-almacenes-los-liquidos-de-los-alimentos-solidos-y-exportaba-grandes-cantidades-de-pescado-al-resto-de-mesopotamia",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/Fig_01.webp",
-      "publishedAt": "2026-12-16T11:54:17.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "basque",
-      "topics": [
-        "erromatarrak",
-        "iberiarrak",
-        "ekialde-hurbila",
-        "amerika"
-      ]
     }
   ]
 }
