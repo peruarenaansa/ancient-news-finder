@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:42:37.250Z",
+  "generatedAt": "2026-12-23T07:31:01.758Z",
   "count": 500,
   "sources": [
     {
@@ -10,7 +10,7 @@
       "kind": "news",
       "ok": false,
       "error": "Status code 406",
-      "elapsedMs": 5525
+      "elapsedMs": 5474
     },
     {
       "id": "naiz",
@@ -20,10 +20,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 30,
-      "kept": 1,
-      "droppedOffTopic": 29,
+      "kept": 0,
+      "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 856
+      "elapsedMs": 640
     },
     {
       "id": "argia-kultura",
@@ -36,7 +36,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 3937
+      "elapsedMs": 1029
     },
     {
       "id": "eitb-kultura",
@@ -62,7 +62,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 2666
+      "elapsedMs": 2671
     },
     {
       "id": "aranzadi-bsky",
@@ -75,7 +75,7 @@
       "kept": 5,
       "droppedOffTopic": 25,
       "droppedModern": 0,
-      "elapsedMs": 2615
+      "elapsedMs": 2786
     },
     {
       "id": "vianako-printzea",
@@ -88,7 +88,7 @@
       "kept": 1,
       "droppedOffTopic": 3,
       "droppedModern": 11,
-      "elapsedMs": 1119
+      "elapsedMs": 1241
     },
     {
       "id": "labrujulaverde",
@@ -101,7 +101,7 @@
       "kept": 17,
       "droppedOffTopic": 2,
       "droppedModern": 1,
-      "elapsedMs": 1075
+      "elapsedMs": 1096
     },
     {
       "id": "desperta-ferro",
@@ -114,7 +114,7 @@
       "kept": 4,
       "droppedOffTopic": 3,
       "droppedModern": 5,
-      "elapsedMs": 1163
+      "elapsedMs": 966
     },
     {
       "id": "elpais-cultura",
@@ -127,7 +127,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 1456
+      "elapsedMs": 1478
     },
     {
       "id": "lemonde-sciences",
@@ -137,10 +137,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 20,
-      "kept": 0,
-      "droppedOffTopic": 20,
+      "kept": 1,
+      "droppedOffTopic": 19,
       "droppedModern": 0,
-      "elapsedMs": 901
+      "elapsedMs": 893
     },
     {
       "id": "lemonde-archeo",
@@ -150,10 +150,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 20,
-      "kept": 9,
-      "droppedOffTopic": 8,
+      "kept": 10,
+      "droppedOffTopic": 7,
       "droppedModern": 3,
-      "elapsedMs": 1219
+      "elapsedMs": 1360
     },
     {
       "id": "sciencesetavenir-archeo",
@@ -163,10 +163,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 15,
-      "kept": 7,
+      "kept": 6,
       "droppedOffTopic": 8,
-      "droppedModern": 0,
-      "elapsedMs": 1236
+      "droppedModern": 1,
+      "elapsedMs": 1335
     },
     {
       "id": "inrap-bsky",
@@ -177,9 +177,9 @@
       "ok": true,
       "fetched": 25,
       "kept": 4,
-      "droppedOffTopic": 17,
-      "droppedModern": 4,
-      "elapsedMs": 2616
+      "droppedOffTopic": 16,
+      "droppedModern": 5,
+      "elapsedMs": 2723
     },
     {
       "id": "sudouest-culture",
@@ -192,7 +192,7 @@
       "kept": 0,
       "droppedOffTopic": 20,
       "droppedModern": 0,
-      "elapsedMs": 1224
+      "elapsedMs": 1548
     },
     {
       "id": "corriere-cultura",
@@ -205,7 +205,7 @@
       "kept": 1,
       "droppedOffTopic": 29,
       "droppedModern": 0,
-      "elapsedMs": 1981
+      "elapsedMs": 1708
     },
     {
       "id": "archeologiaviva",
@@ -218,7 +218,7 @@
       "kept": 2,
       "droppedOffTopic": 0,
       "droppedModern": 8,
-      "elapsedMs": 2027
+      "elapsedMs": 2136
     },
     {
       "id": "stilearte",
@@ -228,10 +228,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 10,
-      "kept": 8,
+      "kept": 7,
       "droppedOffTopic": 1,
-      "droppedModern": 1,
-      "elapsedMs": 2065
+      "droppedModern": 2,
+      "elapsedMs": 2201
     },
     {
       "id": "live-science-arch",
@@ -241,10 +241,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 30,
-      "kept": 4,
-      "droppedOffTopic": 26,
+      "kept": 3,
+      "droppedOffTopic": 27,
       "droppedModern": 0,
-      "elapsedMs": 2520
+      "elapsedMs": 2542
     },
     {
       "id": "bbc-history",
@@ -257,7 +257,7 @@
       "kept": 0,
       "droppedOffTopic": 10,
       "droppedModern": 0,
-      "elapsedMs": 1582
+      "elapsedMs": 1568
     },
     {
       "id": "sciencedaily-arch",
@@ -270,7 +270,7 @@
       "kept": 16,
       "droppedOffTopic": 13,
       "droppedModern": 1,
-      "elapsedMs": 1795
+      "elapsedMs": 1694
     },
     {
       "id": "ancient-origins",
@@ -283,7 +283,7 @@
       "kept": 3,
       "droppedOffTopic": 5,
       "droppedModern": 2,
-      "elapsedMs": 1724
+      "elapsedMs": 1699
     },
     {
       "id": "guardian-arch",
@@ -293,10 +293,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 20,
-      "kept": 6,
+      "kept": 7,
       "droppedOffTopic": 8,
-      "droppedModern": 6,
-      "elapsedMs": 2006
+      "droppedModern": 5,
+      "elapsedMs": 2165
     },
     {
       "id": "current-archaeology",
@@ -309,7 +309,7 @@
       "kept": 21,
       "droppedOffTopic": 4,
       "droppedModern": 5,
-      "elapsedMs": 1694
+      "elapsedMs": 1637
     },
     {
       "id": "jas-reports",
@@ -322,7 +322,7 @@
       "kept": 10,
       "droppedOffTopic": 0,
       "droppedModern": 20,
-      "elapsedMs": 1774
+      "elapsedMs": 1725
     },
     {
       "id": "plos-one-arch",
@@ -332,10 +332,10 @@
       "kind": "research",
       "ok": true,
       "fetched": 30,
-      "kept": 0,
-      "droppedOffTopic": 30,
+      "kept": 1,
+      "droppedOffTopic": 29,
       "droppedModern": 0,
-      "elapsedMs": 1884
+      "elapsedMs": 1764
     },
     {
       "id": "pnas-arch",
@@ -346,9 +346,9 @@
       "ok": true,
       "fetched": 30,
       "kept": 17,
-      "droppedOffTopic": 7,
-      "droppedModern": 6,
-      "elapsedMs": 2475
+      "droppedOffTopic": 8,
+      "droppedModern": 5,
+      "elapsedMs": 2295
     },
     {
       "id": "sciencedirect-jas",
@@ -361,7 +361,7 @@
       "kept": 2,
       "droppedOffTopic": 2,
       "droppedModern": 9,
-      "elapsedMs": 1915
+      "elapsedMs": 1743
     },
     {
       "id": "spal-us",
@@ -374,7 +374,7 @@
       "kept": 8,
       "droppedOffTopic": 1,
       "droppedModern": 5,
-      "elapsedMs": 2708
+      "elapsedMs": 2591
     },
     {
       "id": "complutum-ucm",
@@ -387,7 +387,7 @@
       "kept": 17,
       "droppedOffTopic": 2,
       "droppedModern": 11,
-      "elapsedMs": 3736
+      "elapsedMs": 3666
     },
     {
       "id": "archeoarte",
@@ -400,7 +400,7 @@
       "kept": 3,
       "droppedOffTopic": 0,
       "droppedModern": 6,
-      "elapsedMs": 2542
+      "elapsedMs": 2531
     },
     {
       "id": "cypsela",
@@ -410,7 +410,7 @@
       "kind": "research",
       "ok": false,
       "error": "Status code 403",
-      "elapsedMs": 7242
+      "elapsedMs": 7300
     },
     {
       "id": "cambridge-antiquity",
@@ -420,10 +420,10 @@
       "kind": "openalex",
       "ok": true,
       "fetched": 30,
-      "kept": 22,
+      "kept": 21,
       "droppedOffTopic": 2,
-      "droppedModern": 6,
-      "elapsedMs": 2338
+      "droppedModern": 7,
+      "elapsedMs": 2325
     },
     {
       "id": "cambridge-caj",
@@ -436,7 +436,7 @@
       "kept": 17,
       "droppedOffTopic": 7,
       "droppedModern": 6,
-      "elapsedMs": 2354
+      "elapsedMs": 2585
     },
     {
       "id": "cambridge-ejarc",
@@ -449,7 +449,7 @@
       "kept": 14,
       "droppedOffTopic": 6,
       "droppedModern": 10,
-      "elapsedMs": 2323
+      "elapsedMs": 2353
     },
     {
       "id": "aquitania-persee",
@@ -462,7 +462,7 @@
       "kept": 10,
       "droppedOffTopic": 0,
       "droppedModern": 0,
-      "elapsedMs": 4500
+      "elapsedMs": 3366
     },
     {
       "id": "cuadernos-arq-unav",
@@ -475,7 +475,7 @@
       "kept": 20,
       "droppedOffTopic": 1,
       "droppedModern": 9,
-      "elapsedMs": 3440
+      "elapsedMs": 3461
     },
     {
       "id": "veleia-ehu",
@@ -488,7 +488,7 @@
       "kept": 25,
       "droppedOffTopic": 2,
       "droppedModern": 2,
-      "elapsedMs": 3717
+      "elapsedMs": 3443
     },
     {
       "id": "flv-navarra",
@@ -501,7 +501,7 @@
       "kept": 18,
       "droppedOffTopic": 2,
       "droppedModern": 10,
-      "elapsedMs": 2713
+      "elapsedMs": 2625
     },
     {
       "id": "munibe-aa",
@@ -514,7 +514,7 @@
       "kept": 18,
       "droppedOffTopic": 4,
       "droppedModern": 8,
-      "elapsedMs": 2767
+      "elapsedMs": 2929
     },
     {
       "id": "trabajos-prehistoria",
@@ -527,7 +527,7 @@
       "kept": 18,
       "droppedOffTopic": 3,
       "droppedModern": 9,
-      "elapsedMs": 2863
+      "elapsedMs": 2797
     },
     {
       "id": "openalex-archaeology",
@@ -540,7 +540,7 @@
       "kept": 18,
       "droppedOffTopic": 7,
       "droppedModern": 5,
-      "elapsedMs": 2888
+      "elapsedMs": 2703
     }
   ],
   "items": [
@@ -8529,6 +8529,161 @@
       "topics": []
     },
     {
+      "id": "sciencedirect-jas:https://www.sciencedirect.com/science/article/pii/S0305440326002682?dgcid=rss_sd_all",
+      "title": "Waste or tool? Combined use-wear analysis of Mesolithic knapped stone and shell tools in Asturias (northern Iberia)",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science, Volume 197 Author(s): Jorge Calvo-Gómez, David Cuenca-Solana, Diego Herrero-Alonso, Natividad Fuertes-Prieto, Igor Gutiérrez-Zugasti",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305440326002682?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-23T07:30:56.194Z",
+      "source": {
+        "id": "sciencedirect-jas",
+        "name": "Journal of Archaeological Science (ScienceDirect)"
+      },
+      "lang": "en",
+      "region": "iberia",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006292?dgcid=rss_sd_all",
+      "title": "Female mobility and the earliest evidence of millet consumption in the Bronze Age Kazakh steppe: a multiproxy case study",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Giedre Motuzaite Matuzeviciute, Margaux L.C. Depaermentier, Christophe Snoeck, Aidyn Zhuniskhanov, Paula Doumani Dupuy",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006292?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-23T07:30:56.152Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006644?dgcid=rss_sd_all",
+      "title": "Amelogenin peptide analysis sheds light on gender roles in prehistoric Italy: Evidence from armed females in the Copper Age necropolis of Celletta dei Passeri (Forlì)",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Teresa Nicolosi, Sara Silvestrini, Sara Bernardini, Antonino Vazzana, Gianluca Quarta, Lucio Calcagnile, Rita Sorrentino, Maria Giovanna Belcastro, Federico Lugli, Monica…",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006644?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-23T07:30:56.150Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "europe",
+      "topics": [
+        "prehistoria",
+        "egiptoarrak"
+      ]
+    },
+    {
+      "id": "lemonde-sciences:https://www.lemonde.fr/international/video/2026/12/22/egypte-a-la-decouverte-d-une-tombe-liee-a-la-famille-de-ramses-ii_6824520_3210.html",
+      "title": "Egypte : à la découverte d’une tombe liée à la famille de Ramsès II",
+      "summary": "La mise au jour a eu lieu à Saqqara, l’un des sites archéologiques les plus importants du pays, situé dans le gouvernorat de Gizeh, à environ 30 kilomètres au sud de la capitale.",
+      "url": "https://www.lemonde.fr/international/video/2026/12/22/egypte-a-la-decouverte-d-une-tombe-liee-a-la-famille-de-ramses-ii_6824520_3210.html",
+      "image": "https://img.lemde.fr/2026/12/21/343/0/3200/1600/644/322/60/0/ed1d660_ftp-1-ldvvcwy967vi-afp-e36n8ud.jpg",
+      "publishedAt": "2026-12-22T15:01:20.000Z",
+      "source": {
+        "id": "lemonde-sciences",
+        "name": "Le Monde — Sciences"
+      },
+      "lang": "fr",
+      "region": "europe",
+      "topics": [
+        "egiptoarrak",
+        "aurkikuntza"
+      ]
+    },
+    {
+      "id": "plos-one-arch:https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364672",
+      "title": "Rapid detection and differentiation of Listeria species in ready-to-eat foods using multiplex PCR-high resolution melting analysis",
+      "summary": "by Nutnicha Moryadee, Theerarak Srinulgray, Ngamphol Soonthornworasiri, Mongkol Vesaratchavest, Piengchan Sonthayanon Listeria monocytogenes is a major foodborne pathogen associated with severe illness and high mortality, necessitating rapid and reliable detection methods for…",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364672",
+      "image": null,
+      "publishedAt": "2026-12-22T14:00:00.000Z",
+      "source": {
+        "id": "plos-one-arch",
+        "name": "PLOS ONE — Archaeology"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "ekialde-hurbila"
+      ]
+    },
+    {
+      "id": "guardian-arch:https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+      "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+      "summary": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials…",
+      "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+      "image": "https://i.guim.co.uk/img/media/be1e6ba8d13b0b40faf4cf271f049846ff15de4e/430_0_2387_1909/master/2387.jpg?width=140&quality=85&auto=format&fit=max&s=7821f014e4d5e11cf92c4ed55f2317c4",
+      "publishedAt": "2026-12-22T11:19:18.000Z",
+      "source": {
+        "id": "guardian-arch",
+        "name": "The Guardian — Archaeology"
+      },
+      "lang": "en",
+      "region": "europe",
+      "topics": [
+        "aurkikuntza"
+      ]
+    },
+    {
+      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/hawking-creia-que-las-leyes-de-la-fisica-impiden-viajar-al-pasado-un-fisico-mexicano-propone-que-el-universo-primitivo-pudo-crear-maquinas-del-tiempo-que-se-borraban-solas",
+      "title": "Hawking creía que las leyes de la física impiden viajar al pasado: un físico mexicano propone que el universo primitivo pudo crear máquinas del tiempo que se borraban solas",
+      "summary": "Un físico de la Universidad de Guadalajara, en México, ha descrito sobre el papel cómo un cilindro giratorio de los primeros tiempos del cosmos habría permitido viajar al pasado antes de convertirse en una cuerda cósmica, un filamento finísimo que nadie ha observado todavía.",
+      "url": "https://www.labrujulaverde.com/2026/12/hawking-creia-que-las-leyes-de-la-fisica-impiden-viajar-al-pasado-un-fisico-mexicano-propone-que-el-universo-primitivo-pudo-crear-maquinas-del-tiempo-que-se-borraban-solas",
+      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/lossy-page1-1280px-Simulation_of_large_scale_structure_eso1438b.tiff.webp",
+      "publishedAt": "2026-12-22T10:43:40.000Z",
+      "source": {
+        "id": "labrujulaverde",
+        "name": "La Brújula Verde"
+      },
+      "lang": "es",
+      "region": "world",
+      "topics": []
+    },
+    {
+      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/cazadores-de-mamuts-y-cazadores-de-bisontes-dos-culturas-de-la-edad-de-hielo-que-se-creian-sucesivas-pudieron-convivir-en-america",
+      "title": "Cazadores de mamuts y cazadores de bisontes: dos culturas de la Edad de Hielo que se creían sucesivas pudieron convivir en América",
+      "summary": "Un yacimiento de Wyoming ha proporcionado puntas de lanza Clovis y Folsom sobre un mismo suelo enterrado hace unos 12.900 años. Los manuales las presentan como dos etapas consecutivas de la prehistoria norteamericana, pero sus descubridores creen que se usaron a la vez. Otros…",
+      "url": "https://www.labrujulaverde.com/2026/12/cazadores-de-mamuts-y-cazadores-de-bisontes-dos-culturas-de-la-edad-de-hielo-que-se-creian-sucesivas-pudieron-convivir-en-america",
+      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/urn-cambridge.org-labrujulaverde.com-id-binary-alt-20261207205125-07245-optimisedImage-png-S0002731626102558_fig2.jpg.webp",
+      "publishedAt": "2026-12-22T09:37:09.000Z",
+      "source": {
+        "id": "labrujulaverde",
+        "name": "La Brújula Verde"
+      },
+      "lang": "es",
+      "region": "world",
+      "topics": [
+        "prehistoria",
+        "aurkikuntza"
+      ]
+    },
+    {
+      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/hallan-en-toulouse-un-hueso-de-hace-mas-de-2000-anos-con-un-nombre-grabado-en-la-lengua-de-los-iberos",
+      "title": "Hallan en Toulouse un hueso de hace más de 2.000 años con un nombre grabado en la lengua de los íberos",
+      "summary": "Una excavación en Toulouse ha recuperado un hueso con siete signos ibéricos que probablemente indicaban el nombre de su dueño. Solo se conocen otros tres huesos con inscripciones ibéricas, todos del nordeste de España.",
+      "url": "https://www.labrujulaverde.com/2026/12/hallan-en-toulouse-un-hueso-de-hace-mas-de-2000-anos-con-un-nombre-grabado-en-la-lengua-de-los-iberos",
+      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/939138875_1486803103658670_6114289281598776221_n.webp",
+      "publishedAt": "2026-12-22T08:48:19.000Z",
+      "source": {
+        "id": "labrujulaverde",
+        "name": "La Brújula Verde"
+      },
+      "lang": "es",
+      "region": "iberia",
+      "topics": [
+        "iberiarrak",
+        "aurkikuntza"
+      ]
+    },
+    {
       "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006814?dgcid=rss_sd_all",
       "title": "Diagenesis and isotopic integrity of soluble organic matter in archaeological otoliths: Implications for trophic reconstruction in late Neolithic Dicentrarchus labrax from the Molène Archipelago",
       "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): S. Kolodzey, Y. Pailler, P. Stéphan, G. Schaal, P. Grønkjær",
@@ -8755,159 +8910,6 @@
       "region": "europe",
       "topics": [
         "ekialde-hurbila"
-      ]
-    },
-    {
-      "id": "cambridge-antiquity:https://openalex.org/W7253612541",
-      "title": "Julie Lund. 2026. Time and temporality in the Viking Age: an archaeology of reuse, remembering and relations to the past in the past in Scandinavia, 750–1050 CE. Leiden: Sidestone; 978-94-6426-439-5 paperback €30 OpenAccess https://doi.org/10.59641/t2w8q9r0s1",
-      "summary": "Julie Lund. 2026. Time and temporality in the Viking Age: an archaeology of reuse, remembering and relations to the past in the past in Scandinavia, 750–1050 CE. Leiden: Sidestone; 978-94-6426-439-5 paperback €30 OpenAccess https://doi.org/10.59641/t2w8q9r0s1",
-      "url": "https://doi.org/10.15184/aqy.2026.10504",
-      "image": null,
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "source": {
-        "id": "cambridge-antiquity",
-        "name": "Antiquity (Cambridge)"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "erdi-aroa"
-      ]
-    },
-    {
-      "id": "vianako-printzea:https://revistas.navarra.es/index.php/PV/article/view/4373",
-      "title": "[Los trabajos y los días] 2025eko euskarazko literatura Nafarroan",
-      "summary": "",
-      "url": "https://revistas.navarra.es/index.php/PV/article/view/4373",
-      "image": null,
-      "publishedAt": "2026-12-20T23:00:00.000Z",
-      "source": {
-        "id": "vianako-printzea",
-        "name": "Príncipe de Viana (Vianako Printzea)"
-      },
-      "lang": "es",
-      "region": "basque",
-      "topics": []
-    },
-    {
-      "id": "inrap-bsky:https://bsky.app/profile/inrap.fr/post/3n54h2qctqd22",
-      "title": "",
-      "summary": "[Retour sur 2026✨] Dans l’Orne, un vaste domaine aristocratique de l’âge du Bronze Revivre la fouille 👉 https://www.inrap.fr/dans-l-orne-un-vaste-domaine-aristocratique-de-l-age-du-bronze-20554",
-      "url": "https://bsky.app/profile/inrap.fr/post/3n54h2qctqd22",
-      "image": null,
-      "publishedAt": "2026-12-20T16:30:00.000Z",
-      "source": {
-        "id": "inrap-bsky",
-        "name": "Inrap (Bluesky)"
-      },
-      "lang": "fr",
-      "region": "europe",
-      "topics": [
-        "prehistoria"
-      ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/adopciones-rehenes-y-novias-de-12-anos-la-arqueologia-descubre-que-los-ninos-se-desplazaban-solos-en-la-edad-del-hierro-la-antiguedad-y-la-edad-media",
-      "title": "Adopciones, rehenes y novias de 12 años: la arqueología descubre que los niños también se desplazaban solos en la Edad del Hierro, la Antigüedad y la Edad Media",
-      "summary": "Un equipo de la Universidad de Kiel reúne adopciones, rehenes, aprendices y novias menores de edad, desde Mesopotamia hasta la Edad Media, para defender que los niños también se desplazaban por su cuenta. En un enorme túmulo de la Edad del Hierro, los dientes de siete de nueve…",
-      "url": "https://www.labrujulaverde.com/2026/12/adopciones-rehenes-y-novias-de-12-anos-la-arqueologia-descubre-que-los-ninos-se-desplazaban-solos-en-la-edad-del-hierro-la-antiguedad-y-la-edad-media",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/1280px-The_babylonian_Marriage_Market_highlighting_the_Gaze.webp",
-      "publishedAt": "2026-12-20T15:41:21.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "world",
-      "topics": [
-        "erdi-aroa",
-        "ekialde-hurbila",
-        "aurkikuntza"
-      ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/la-sequia-revela-cimientos-de-edificios-ocultos-en-sarmizegetusa-la-capital-romana-de-dacia",
-      "title": "La sequía revela cimientos de edificios ocultos en Sarmizegetusa, la capital romana de Dacia",
-      "summary": "Un vuelo rutinario de dron en pleno verano seco permitió ver desde el aire los cimientos de edificios romanos enterrados en Sarmizegetusa, la antigua capital de Dacia. Dos mediciones posteriores, hechas sobre el terreno, confirmaron buena parte de lo que mostraban las…",
-      "url": "https://www.labrujulaverde.com/2026/12/la-sequia-revela-cimientos-de-edificios-ocultos-en-sarmizegetusa-la-capital-romana-de-dacia",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/1280px-UlpiaTraianaSarmizegetusa.webp",
-      "publishedAt": "2026-12-20T11:28:40.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "world",
-      "topics": [
-        "erromatarrak"
-      ]
-    },
-    {
-      "id": "stilearte:https://www.stilearte.it/setttimio-severo-forte-romano-pirenei-clodio-albino/",
-      "title": "Orribile vendetta. Settimio Severo scatenò la caccia ai nemici dopo la guerra civile: sui Pirenei scoperto il forte romano dove si concentravano soldati, prigionieri e forse le ricchezze confiscate",
-      "summary": "Francia, ai piedi dei Pirenei, un accampamento militare rimasto nascosto nella trama archeologica di un’antica città romana rivela una possibile operazione speciale dell’imperatore contro i sostenitori di Clodio Albino. Soltanto 2,8 ettari, sei caserme e un quartier generale…",
-      "url": "https://www.stilearte.it/setttimio-severo-forte-romano-pirenei-clodio-albino/",
-      "image": null,
-      "publishedAt": "2026-12-20T06:47:20.000Z",
-      "source": {
-        "id": "stilearte",
-        "name": "Stile Arte — Archeologia"
-      },
-      "lang": "it",
-      "region": "europe",
-      "topics": [
-        "erromatarrak"
-      ]
-    },
-    {
-      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006656?dgcid=rss_sd_all",
-      "title": "Human frequentation of the Vía Seca site in Cueva Palomera, Ojo Guareña (Burgos, Spain) during Late Prehistory",
-      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Ana Isabel Ortega-Martínez, Miguel Ángel Martín-Merino, Marco Vidal-Cordasco, Ethel Allué, Alberto San Miguel-Uriarte, Ignacio Ruiz-Vélez",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006656?dgcid=rss_sd_all",
-      "image": null,
-      "publishedAt": "2026-12-20T06:47:06.358Z",
-      "source": {
-        "id": "jas-reports",
-        "name": "Journal of Archaeological Science: Reports"
-      },
-      "lang": "en",
-      "region": "iberia",
-      "topics": [
-        "prehistoria"
-      ]
-    },
-    {
-      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X2600653X?dgcid=rss_sd_all",
-      "title": "Beyond fragments: subsistence signals from Early Iron Age faunal remains in northeastern South Africa",
-      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Emanuele Grotto Maffiotti, Sarah Sandron, Cynthianne Spiteri, Beatrice Demarchi, Alex Schoeman",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X2600653X?dgcid=rss_sd_all",
-      "image": null,
-      "publishedAt": "2026-12-20T06:47:06.358Z",
-      "source": {
-        "id": "jas-reports",
-        "name": "Journal of Archaeological Science: Reports"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "prehistoria"
-      ]
-    },
-    {
-      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006735?dgcid=rss_sd_all",
-      "title": "Use-wear and geochemical analysis of obsidian from the Early Neolithic site at Olszanica, Southern Poland",
-      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Dagmara H. Werra, Katsunori Takase, Richard E. Hughes, Sarunas Milisauskas",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006735?dgcid=rss_sd_all",
-      "image": null,
-      "publishedAt": "2026-12-20T06:47:06.357Z",
-      "source": {
-        "id": "jas-reports",
-        "name": "Journal of Archaeological Science: Reports"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "prehistoria"
       ]
     }
   ]
