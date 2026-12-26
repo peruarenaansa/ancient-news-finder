@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T07:51:14.943Z",
+  "generatedAt": "2026-12-26T07:31:57.592Z",
   "count": 500,
   "sources": [
     {
@@ -10,7 +10,7 @@
       "kind": "news",
       "ok": false,
       "error": "Status code 406",
-      "elapsedMs": 5678
+      "elapsedMs": 4837
     },
     {
       "id": "naiz",
@@ -23,7 +23,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 809
+      "elapsedMs": 524
     },
     {
       "id": "argia-kultura",
@@ -36,7 +36,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 3932
+      "elapsedMs": 691
     },
     {
       "id": "eitb-kultura",
@@ -49,7 +49,7 @@
       "kept": 0,
       "droppedOffTopic": 19,
       "droppedModern": 0,
-      "elapsedMs": 679
+      "elapsedMs": 525
     },
     {
       "id": "berria-bsky",
@@ -62,7 +62,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 2738
+      "elapsedMs": 1989
     },
     {
       "id": "aranzadi-bsky",
@@ -75,7 +75,7 @@
       "kept": 6,
       "droppedOffTopic": 24,
       "droppedModern": 0,
-      "elapsedMs": 2786
+      "elapsedMs": 1980
     },
     {
       "id": "vianako-printzea",
@@ -85,7 +85,7 @@
       "kind": "research",
       "ok": false,
       "error": "Request timed out after 15000ms",
-      "elapsedMs": 49527
+      "elapsedMs": 49528
     },
     {
       "id": "labrujulaverde",
@@ -93,12 +93,9 @@
       "lang": "es",
       "region": "world",
       "kind": "news",
-      "ok": true,
-      "fetched": 20,
-      "kept": 19,
-      "droppedOffTopic": 1,
-      "droppedModern": 0,
-      "elapsedMs": 1021
+      "ok": false,
+      "error": "Status code 415",
+      "elapsedMs": 5083
     },
     {
       "id": "desperta-ferro",
@@ -111,7 +108,7 @@
       "kept": 4,
       "droppedOffTopic": 3,
       "droppedModern": 5,
-      "elapsedMs": 1006
+      "elapsedMs": 730
     },
     {
       "id": "elpais-cultura",
@@ -124,7 +121,7 @@
       "kept": 1,
       "droppedOffTopic": 29,
       "droppedModern": 0,
-      "elapsedMs": 1407
+      "elapsedMs": 450
     },
     {
       "id": "lemonde-sciences",
@@ -137,7 +134,7 @@
       "kept": 1,
       "droppedOffTopic": 19,
       "droppedModern": 0,
-      "elapsedMs": 840
+      "elapsedMs": 455
     },
     {
       "id": "lemonde-archeo",
@@ -150,7 +147,7 @@
       "kept": 10,
       "droppedOffTopic": 7,
       "droppedModern": 3,
-      "elapsedMs": 1386
+      "elapsedMs": 557
     },
     {
       "id": "sciencesetavenir-archeo",
@@ -159,11 +156,11 @@
       "region": "europe",
       "kind": "news",
       "ok": true,
-      "fetched": 13,
-      "kept": 6,
+      "fetched": 12,
+      "kept": 5,
       "droppedOffTopic": 6,
       "droppedModern": 1,
-      "elapsedMs": 1196
+      "elapsedMs": 522
     },
     {
       "id": "inrap-bsky",
@@ -176,7 +173,7 @@
       "kept": 4,
       "droppedOffTopic": 14,
       "droppedModern": 7,
-      "elapsedMs": 2816
+      "elapsedMs": 2038
     },
     {
       "id": "sudouest-culture",
@@ -186,10 +183,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 20,
-      "kept": 2,
-      "droppedOffTopic": 18,
+      "kept": 0,
+      "droppedOffTopic": 20,
       "droppedModern": 0,
-      "elapsedMs": 1294
+      "elapsedMs": 891
     },
     {
       "id": "corriere-cultura",
@@ -202,7 +199,7 @@
       "kept": 1,
       "droppedOffTopic": 29,
       "droppedModern": 0,
-      "elapsedMs": 1786
+      "elapsedMs": 1387
     },
     {
       "id": "archeologiaviva",
@@ -215,7 +212,7 @@
       "kept": 2,
       "droppedOffTopic": 0,
       "droppedModern": 8,
-      "elapsedMs": 2839
+      "elapsedMs": 1575
     },
     {
       "id": "stilearte",
@@ -228,7 +225,7 @@
       "kept": 6,
       "droppedOffTopic": 1,
       "droppedModern": 3,
-      "elapsedMs": 2058
+      "elapsedMs": 1650
     },
     {
       "id": "live-science-arch",
@@ -241,7 +238,7 @@
       "kept": 2,
       "droppedOffTopic": 28,
       "droppedModern": 0,
-      "elapsedMs": 2626
+      "elapsedMs": 1824
     },
     {
       "id": "bbc-history",
@@ -254,7 +251,7 @@
       "kept": 0,
       "droppedOffTopic": 10,
       "droppedModern": 0,
-      "elapsedMs": 1617
+      "elapsedMs": 1038
     },
     {
       "id": "sciencedaily-arch",
@@ -267,7 +264,7 @@
       "kept": 16,
       "droppedOffTopic": 13,
       "droppedModern": 1,
-      "elapsedMs": 1758
+      "elapsedMs": 1129
     },
     {
       "id": "ancient-origins",
@@ -280,7 +277,7 @@
       "kept": 3,
       "droppedOffTopic": 5,
       "droppedModern": 2,
-      "elapsedMs": 1736
+      "elapsedMs": 1139
     },
     {
       "id": "guardian-arch",
@@ -293,7 +290,7 @@
       "kept": 8,
       "droppedOffTopic": 7,
       "droppedModern": 5,
-      "elapsedMs": 2011
+      "elapsedMs": 1335
     },
     {
       "id": "current-archaeology",
@@ -306,7 +303,7 @@
       "kept": 21,
       "droppedOffTopic": 4,
       "droppedModern": 5,
-      "elapsedMs": 1816
+      "elapsedMs": 1095
     },
     {
       "id": "jas-reports",
@@ -319,7 +316,7 @@
       "kept": 10,
       "droppedOffTopic": 0,
       "droppedModern": 20,
-      "elapsedMs": 1812
+      "elapsedMs": 1133
     },
     {
       "id": "plos-one-arch",
@@ -332,7 +329,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 2052
+      "elapsedMs": 1210
     },
     {
       "id": "pnas-arch",
@@ -345,7 +342,7 @@
       "kept": 17,
       "droppedOffTopic": 8,
       "droppedModern": 5,
-      "elapsedMs": 2486
+      "elapsedMs": 1798
     },
     {
       "id": "sciencedirect-jas",
@@ -354,11 +351,11 @@
       "region": "world",
       "kind": "research",
       "ok": true,
-      "fetched": 15,
-      "kept": 3,
+      "fetched": 17,
+      "kept": 4,
       "droppedOffTopic": 2,
-      "droppedModern": 10,
-      "elapsedMs": 1983
+      "droppedModern": 11,
+      "elapsedMs": 1186
     },
     {
       "id": "spal-us",
@@ -371,7 +368,7 @@
       "kept": 8,
       "droppedOffTopic": 1,
       "droppedModern": 5,
-      "elapsedMs": 2967
+      "elapsedMs": 2470
     },
     {
       "id": "complutum-ucm",
@@ -384,7 +381,7 @@
       "kept": 17,
       "droppedOffTopic": 2,
       "droppedModern": 11,
-      "elapsedMs": 3959
+      "elapsedMs": 3051
     },
     {
       "id": "archeoarte",
@@ -397,7 +394,7 @@
       "kept": 3,
       "droppedOffTopic": 0,
       "droppedModern": 6,
-      "elapsedMs": 2693
+      "elapsedMs": 1679
     },
     {
       "id": "cypsela",
@@ -407,7 +404,7 @@
       "kind": "research",
       "ok": false,
       "error": "Status code 403",
-      "elapsedMs": 7455
+      "elapsedMs": 6680
     },
     {
       "id": "cambridge-antiquity",
@@ -420,7 +417,7 @@
       "kept": 21,
       "droppedOffTopic": 3,
       "droppedModern": 6,
-      "elapsedMs": 2933
+      "elapsedMs": 1673
     },
     {
       "id": "cambridge-caj",
@@ -433,7 +430,7 @@
       "kept": 17,
       "droppedOffTopic": 7,
       "droppedModern": 6,
-      "elapsedMs": 2704
+      "elapsedMs": 1854
     },
     {
       "id": "cambridge-ejarc",
@@ -446,7 +443,7 @@
       "kept": 14,
       "droppedOffTopic": 6,
       "droppedModern": 10,
-      "elapsedMs": 2648
+      "elapsedMs": 1570
     },
     {
       "id": "aquitania-persee",
@@ -459,7 +456,7 @@
       "kept": 10,
       "droppedOffTopic": 0,
       "droppedModern": 0,
-      "elapsedMs": 3609
+      "elapsedMs": 2413
     },
     {
       "id": "cuadernos-arq-unav",
@@ -472,7 +469,7 @@
       "kept": 20,
       "droppedOffTopic": 1,
       "droppedModern": 9,
-      "elapsedMs": 4100
+      "elapsedMs": 2855
     },
     {
       "id": "veleia-ehu",
@@ -485,7 +482,7 @@
       "kept": 25,
       "droppedOffTopic": 2,
       "droppedModern": 2,
-      "elapsedMs": 3888
+      "elapsedMs": 8141
     },
     {
       "id": "flv-navarra",
@@ -498,7 +495,7 @@
       "kept": 19,
       "droppedOffTopic": 1,
       "droppedModern": 10,
-      "elapsedMs": 4146
+      "elapsedMs": 1992
     },
     {
       "id": "munibe-aa",
@@ -511,7 +508,7 @@
       "kept": 18,
       "droppedOffTopic": 4,
       "droppedModern": 8,
-      "elapsedMs": 2838
+      "elapsedMs": 1980
     },
     {
       "id": "trabajos-prehistoria",
@@ -524,7 +521,7 @@
       "kept": 18,
       "droppedOffTopic": 3,
       "droppedModern": 9,
-      "elapsedMs": 2921
+      "elapsedMs": 2088
     },
     {
       "id": "openalex-archaeology",
@@ -537,7 +534,7 @@
       "kept": 18,
       "droppedOffTopic": 7,
       "droppedModern": 5,
-      "elapsedMs": 2803
+      "elapsedMs": 2023
     }
   ],
   "items": [
@@ -8479,6 +8476,93 @@
       ]
     },
     {
+      "id": "sciencedirect-jas:https://www.sciencedirect.com/science/article/pii/S0305440326002682?dgcid=rss_sd_all",
+      "title": "Waste or tool? Combined use-wear analysis of Mesolithic knapped stone and shell tools in Asturias (northern Iberia)",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science, Volume 197 Author(s): Jorge Calvo-Gómez, David Cuenca-Solana, Diego Herrero-Alonso, Natividad Fuertes-Prieto, Igor Gutiérrez-Zugasti",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305440326002682?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-26T07:31:09.283Z",
+      "source": {
+        "id": "sciencedirect-jas",
+        "name": "Journal of Archaeological Science (ScienceDirect)"
+      },
+      "lang": "en",
+      "region": "iberia",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "sciencedirect-jas:https://www.sciencedirect.com/science/article/pii/S0305440326002797?dgcid=rss_sd_all",
+      "title": "Wind, orientation, and design in early iron age Greek architecture: A fluid-dynamics approach",
+      "summary": "Publication date: February 2027 Source: Journal of Archaeological Science, Volume 198 Author(s): Alessandro Pierattini, Dimitrios Konstantinos Fytanidis, Gianluca Blois, Mitsugu Hasegawa",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305440326002797?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-26T07:31:09.281Z",
+      "source": {
+        "id": "sciencedirect-jas",
+        "name": "Journal of Archaeological Science (ScienceDirect)"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria",
+        "greziarrak"
+      ]
+    },
+    {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006292?dgcid=rss_sd_all",
+      "title": "Female mobility and the earliest evidence of millet consumption in the Bronze Age Kazakh steppe: a multiproxy case study",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Giedre Motuzaite Matuzeviciute, Margaux L.C. Depaermentier, Christophe Snoeck, Aidyn Zhuniskhanov, Paula Doumani Dupuy",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006292?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-26T07:31:09.199Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006814?dgcid=rss_sd_all",
+      "title": "Diagenesis and isotopic integrity of soluble organic matter in archaeological otoliths: Implications for trophic reconstruction in late Neolithic Dicentrarchus labrax from the Molène Archipelago",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): S. Kolodzey, Y. Pailler, P. Stéphan, G. Schaal, P. Grønkjær",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006814?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-26T07:31:09.197Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006644?dgcid=rss_sd_all",
+      "title": "Amelogenin peptide analysis sheds light on gender roles in prehistoric Italy: Evidence from armed females in the Copper Age necropolis of Celletta dei Passeri (Forlì)",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Teresa Nicolosi, Sara Silvestrini, Sara Bernardini, Antonino Vazzana, Gianluca Quarta, Lucio Calcagnile, Rita Sorrentino, Maria Giovanna Belcastro, Federico Lugli, Monica…",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006644?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-26T07:31:09.197Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "europe",
+      "topics": [
+        "prehistoria",
+        "egiptoarrak"
+      ]
+    },
+    {
       "id": "sciencedirect-jas:https://www.sciencedirect.com/science/article/pii/S0305440326002657?dgcid=rss_sd_all",
       "title": "Seals and seal hunting in the Southeastern Baltic during the Late Neolithic and Bronze Age: A multi-method study of Phocidae remains from Poland and Estonia",
       "summary": "Publication date: February 2027 Source: Journal of Archaeological Science, Volume 198 Author(s): Nina Kowalik, Lembi Lõugas, Sylwia Pospuła, Joanna Religa-Sobczyk, Natalia Sawka-Gądek, Chris Mark, Chizu Kato, Olgierd Felczak, Danuta Król, Piotr Wojtal",
@@ -8829,87 +8913,6 @@
         "greziarrak",
         "aurkikuntza"
       ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/asi-era-el-ultimo-antepasado-comun-de-humanos-arboles-y-setas-no-tenia-boca-pero-comia",
-      "title": "Así era el último antepasado común de humanos, árboles y setas: no tenía boca pero comía",
-      "summary": "Un equipo dirigido desde Praga identifica en un microbio de agua dulce las proteínas que refuerzan el surco con el que captura bacterias. El último antepasado común de todos los seres vivos con células complejas habría comido con un surco parecido.",
-      "url": "https://www.labrujulaverde.com/2026/12/asi-era-el-ultimo-antepasado-comun-de-humanos-arboles-y-setas-no-tenia-boca-pero-comia",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/sciadv.aee0340-f5.webp",
-      "publishedAt": "2026-12-23T17:33:46.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "world",
-      "topics": []
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/en-una-cueva-polaca-se-han-encontrado-lascas-talladas-por-los-antepasados-de-los-neandertales-que-todavia-encajan-entre-si",
-      "title": "En una cueva polaca se han encontrado lascas talladas por los antepasados de los neandertales que todavía encajan entre sí",
-      "summary": "Arqueólogos de la Universidad de Breslavia han encontrado, junto a una cantera abandonada, útiles de piedra que atribuyen a los antepasados de los neandertales. Algunos fragmentos aún encajan entre sí.",
-      "url": "https://www.labrujulaverde.com/2026/12/en-una-cueva-polaca-se-han-encontrado-lascas-talladas-por-los-antepasados-de-los-neandertales-que-todavia-encajan-entre-si",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/Ryc_3-1065x1600-1.webp",
-      "publishedAt": "2026-12-23T12:04:06.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "world",
-      "topics": []
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/limpiaban-un-pozo-romano-junto-a-un-templo-etrusco-en-el-lago-de-bolsena-y-descubrieron-que-debajo-hay-una-estructura-mayor-y-mas-antigua",
-      "title": "Limpiaban un pozo romano junto a un templo etrusco en el Lago de Bolsena y descubrieron que debajo hay una estructura mayor y más antigua",
-      "summary": "La limpieza del santuario de Monte Landro, asomado al lago italiano de Bolsena, ha sacado a la luz una construcción que había pasado inadvertida desde que empezaron las excavaciones. Los arqueólogos no saben todavía cuándo se hizo ni para qué servía.",
-      "url": "https://www.labrujulaverde.com/2026/12/limpiaban-un-pozo-romano-junto-a-un-templo-etrusco-en-el-lago-de-bolsena-y-descubrieron-que-debajo-hay-una-estructura-mayor-y-mas-antigua",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/monte-landro-labrujulaverde.com_.webp",
-      "publishedAt": "2026-12-23T10:48:05.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "europe",
-      "topics": [
-        "erromatarrak",
-        "aurkikuntza"
-      ]
-    },
-    {
-      "id": "aranzadi-bsky:https://bsky.app/profile/aranzadi.bsky.social/post/3n5degdopfs2q",
-      "title": "",
-      "summary": "⛰️ Izarraitz, igarobide bat baino gehiago. Duela 3.800 urte inguruko okupazio egonkorraren aztarnak aurkitu ditu Aranzadik Asurtzu 4 aztarnategian (Azpeitia). 🎙️ Izaro Quevedo arkeologoa aurkikuntzetaz mintzatu da Euskalerria Irratian.",
-      "url": "https://bsky.app/profile/aranzadi.bsky.social/post/3n5degdopfs2q",
-      "image": null,
-      "publishedAt": "2026-12-23T10:31:00.000Z",
-      "source": {
-        "id": "aranzadi-bsky",
-        "name": "Aranzadi (Bluesky)"
-      },
-      "lang": "eu",
-      "region": "basque",
-      "topics": [
-        "iberiarrak",
-        "aurkikuntza"
-      ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/los-huesos-que-se-tomaron-por-restos-de-dragones-por-que-murieron-tantos-osos-de-las-cavernas-en-las-mismas-cuevas-de-toda-europa",
-      "title": "Los huesos que se tomaron por restos de dragones: ¿por qué murieron tantos osos de las cavernas en las mismas cuevas de toda Europa?",
-      "summary": "Hay cuevas europeas que guardan los huesos de decenas o cientos de osos de las cavernas. Una investigación sobre tres yacimientos del norte de España, entre ellos la Sima de los Huesos de Atapuerca, concluye que no todos llegaron allí de la misma manera: unos cayeron por un pozo…",
-      "url": "https://www.labrujulaverde.com/2026/12/los-huesos-que-se-tomaron-por-restos-de-dragones-por-que-murieron-tantos-osos-de-las-cavernas-en-las-mismas-cuevas-de-toda-europa",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/1280px-Cave_bears_by_Knight.webp",
-      "publishedAt": "2026-12-23T09:11:39.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "iberia",
-      "topics": []
     }
   ]
 }
