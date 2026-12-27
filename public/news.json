@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T07:31:57.592Z",
+  "generatedAt": "2026-12-27T07:30:47.386Z",
   "count": 500,
   "sources": [
     {
@@ -10,7 +10,7 @@
       "kind": "news",
       "ok": false,
       "error": "Status code 406",
-      "elapsedMs": 4837
+      "elapsedMs": 5727
     },
     {
       "id": "naiz",
@@ -23,7 +23,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 524
+      "elapsedMs": 724
     },
     {
       "id": "argia-kultura",
@@ -36,7 +36,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 691
+      "elapsedMs": 1356
     },
     {
       "id": "eitb-kultura",
@@ -49,7 +49,7 @@
       "kept": 0,
       "droppedOffTopic": 19,
       "droppedModern": 0,
-      "elapsedMs": 525
+      "elapsedMs": 865
     },
     {
       "id": "berria-bsky",
@@ -62,7 +62,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 1989
+      "elapsedMs": 3092
     },
     {
       "id": "aranzadi-bsky",
@@ -75,7 +75,7 @@
       "kept": 6,
       "droppedOffTopic": 24,
       "droppedModern": 0,
-      "elapsedMs": 1980
+      "elapsedMs": 3029
     },
     {
       "id": "vianako-printzea",
@@ -85,7 +85,7 @@
       "kind": "research",
       "ok": false,
       "error": "Request timed out after 15000ms",
-      "elapsedMs": 49528
+      "elapsedMs": 49524
     },
     {
       "id": "labrujulaverde",
@@ -93,9 +93,12 @@
       "lang": "es",
       "region": "world",
       "kind": "news",
-      "ok": false,
-      "error": "Status code 415",
-      "elapsedMs": 5083
+      "ok": true,
+      "fetched": 20,
+      "kept": 19,
+      "droppedOffTopic": 1,
+      "droppedModern": 0,
+      "elapsedMs": 1059
     },
     {
       "id": "desperta-ferro",
@@ -108,7 +111,7 @@
       "kept": 4,
       "droppedOffTopic": 3,
       "droppedModern": 5,
-      "elapsedMs": 730
+      "elapsedMs": 1118
     },
     {
       "id": "elpais-cultura",
@@ -121,7 +124,7 @@
       "kept": 1,
       "droppedOffTopic": 29,
       "droppedModern": 0,
-      "elapsedMs": 450
+      "elapsedMs": 1780
     },
     {
       "id": "lemonde-sciences",
@@ -134,7 +137,7 @@
       "kept": 1,
       "droppedOffTopic": 19,
       "droppedModern": 0,
-      "elapsedMs": 455
+      "elapsedMs": 916
     },
     {
       "id": "lemonde-archeo",
@@ -147,7 +150,7 @@
       "kept": 10,
       "droppedOffTopic": 7,
       "droppedModern": 3,
-      "elapsedMs": 557
+      "elapsedMs": 919
     },
     {
       "id": "sciencesetavenir-archeo",
@@ -156,11 +159,11 @@
       "region": "europe",
       "kind": "news",
       "ok": true,
-      "fetched": 12,
+      "fetched": 11,
       "kept": 5,
-      "droppedOffTopic": 6,
+      "droppedOffTopic": 5,
       "droppedModern": 1,
-      "elapsedMs": 522
+      "elapsedMs": 1226
     },
     {
       "id": "inrap-bsky",
@@ -169,11 +172,11 @@
       "region": "europe",
       "kind": "news",
       "ok": true,
-      "fetched": 25,
+      "fetched": 26,
       "kept": 4,
       "droppedOffTopic": 14,
-      "droppedModern": 7,
-      "elapsedMs": 2038
+      "droppedModern": 8,
+      "elapsedMs": 3062
     },
     {
       "id": "sudouest-culture",
@@ -186,7 +189,7 @@
       "kept": 0,
       "droppedOffTopic": 20,
       "droppedModern": 0,
-      "elapsedMs": 891
+      "elapsedMs": 1332
     },
     {
       "id": "corriere-cultura",
@@ -199,7 +202,7 @@
       "kept": 1,
       "droppedOffTopic": 29,
       "droppedModern": 0,
-      "elapsedMs": 1387
+      "elapsedMs": 1836
     },
     {
       "id": "archeologiaviva",
@@ -212,7 +215,7 @@
       "kept": 2,
       "droppedOffTopic": 0,
       "droppedModern": 8,
-      "elapsedMs": 1575
+      "elapsedMs": 2408
     },
     {
       "id": "stilearte",
@@ -222,10 +225,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 10,
-      "kept": 6,
-      "droppedOffTopic": 1,
-      "droppedModern": 3,
-      "elapsedMs": 1650
+      "kept": 8,
+      "droppedOffTopic": 0,
+      "droppedModern": 2,
+      "elapsedMs": 2561
     },
     {
       "id": "live-science-arch",
@@ -238,7 +241,7 @@
       "kept": 2,
       "droppedOffTopic": 28,
       "droppedModern": 0,
-      "elapsedMs": 1824
+      "elapsedMs": 2790
     },
     {
       "id": "bbc-history",
@@ -251,7 +254,7 @@
       "kept": 0,
       "droppedOffTopic": 10,
       "droppedModern": 0,
-      "elapsedMs": 1038
+      "elapsedMs": 1659
     },
     {
       "id": "sciencedaily-arch",
@@ -261,10 +264,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 30,
-      "kept": 16,
-      "droppedOffTopic": 13,
+      "kept": 15,
+      "droppedOffTopic": 14,
       "droppedModern": 1,
-      "elapsedMs": 1129
+      "elapsedMs": 1771
     },
     {
       "id": "ancient-origins",
@@ -277,7 +280,7 @@
       "kept": 3,
       "droppedOffTopic": 5,
       "droppedModern": 2,
-      "elapsedMs": 1139
+      "elapsedMs": 1809
     },
     {
       "id": "guardian-arch",
@@ -290,7 +293,7 @@
       "kept": 8,
       "droppedOffTopic": 7,
       "droppedModern": 5,
-      "elapsedMs": 1335
+      "elapsedMs": 2070
     },
     {
       "id": "current-archaeology",
@@ -303,7 +306,7 @@
       "kept": 21,
       "droppedOffTopic": 4,
       "droppedModern": 5,
-      "elapsedMs": 1095
+      "elapsedMs": 1783
     },
     {
       "id": "jas-reports",
@@ -313,10 +316,10 @@
       "kind": "research",
       "ok": true,
       "fetched": 30,
-      "kept": 10,
+      "kept": 9,
       "droppedOffTopic": 0,
-      "droppedModern": 20,
-      "elapsedMs": 1133
+      "droppedModern": 21,
+      "elapsedMs": 1813
     },
     {
       "id": "plos-one-arch",
@@ -329,7 +332,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 1210
+      "elapsedMs": 1939
     },
     {
       "id": "pnas-arch",
@@ -342,7 +345,7 @@
       "kept": 17,
       "droppedOffTopic": 8,
       "droppedModern": 5,
-      "elapsedMs": 1798
+      "elapsedMs": 2733
     },
     {
       "id": "sciencedirect-jas",
@@ -355,7 +358,7 @@
       "kept": 4,
       "droppedOffTopic": 2,
       "droppedModern": 11,
-      "elapsedMs": 1186
+      "elapsedMs": 1820
     },
     {
       "id": "spal-us",
@@ -368,7 +371,7 @@
       "kept": 8,
       "droppedOffTopic": 1,
       "droppedModern": 5,
-      "elapsedMs": 2470
+      "elapsedMs": 3043
     },
     {
       "id": "complutum-ucm",
@@ -381,7 +384,7 @@
       "kept": 17,
       "droppedOffTopic": 2,
       "droppedModern": 11,
-      "elapsedMs": 3051
+      "elapsedMs": 3991
     },
     {
       "id": "archeoarte",
@@ -394,7 +397,7 @@
       "kept": 3,
       "droppedOffTopic": 0,
       "droppedModern": 6,
-      "elapsedMs": 1679
+      "elapsedMs": 2803
     },
     {
       "id": "cypsela",
@@ -404,7 +407,7 @@
       "kind": "research",
       "ok": false,
       "error": "Status code 403",
-      "elapsedMs": 6680
+      "elapsedMs": 7995
     },
     {
       "id": "cambridge-antiquity",
@@ -417,7 +420,7 @@
       "kept": 21,
       "droppedOffTopic": 3,
       "droppedModern": 6,
-      "elapsedMs": 1673
+      "elapsedMs": 2970
     },
     {
       "id": "cambridge-caj",
@@ -430,7 +433,7 @@
       "kept": 17,
       "droppedOffTopic": 7,
       "droppedModern": 6,
-      "elapsedMs": 1854
+      "elapsedMs": 2639
     },
     {
       "id": "cambridge-ejarc",
@@ -443,7 +446,7 @@
       "kept": 14,
       "droppedOffTopic": 6,
       "droppedModern": 10,
-      "elapsedMs": 1570
+      "elapsedMs": 3094
     },
     {
       "id": "aquitania-persee",
@@ -456,7 +459,7 @@
       "kept": 10,
       "droppedOffTopic": 0,
       "droppedModern": 0,
-      "elapsedMs": 2413
+      "elapsedMs": 3412
     },
     {
       "id": "cuadernos-arq-unav",
@@ -469,7 +472,7 @@
       "kept": 20,
       "droppedOffTopic": 1,
       "droppedModern": 9,
-      "elapsedMs": 2855
+      "elapsedMs": 3960
     },
     {
       "id": "veleia-ehu",
@@ -482,7 +485,7 @@
       "kept": 25,
       "droppedOffTopic": 2,
       "droppedModern": 2,
-      "elapsedMs": 8141
+      "elapsedMs": 3968
     },
     {
       "id": "flv-navarra",
@@ -495,7 +498,7 @@
       "kept": 19,
       "droppedOffTopic": 1,
       "droppedModern": 10,
-      "elapsedMs": 1992
+      "elapsedMs": 3311
     },
     {
       "id": "munibe-aa",
@@ -508,7 +511,7 @@
       "kept": 18,
       "droppedOffTopic": 4,
       "droppedModern": 8,
-      "elapsedMs": 1980
+      "elapsedMs": 3213
     },
     {
       "id": "trabajos-prehistoria",
@@ -521,7 +524,7 @@
       "kept": 18,
       "droppedOffTopic": 3,
       "droppedModern": 9,
-      "elapsedMs": 2088
+      "elapsedMs": 3252
     },
     {
       "id": "openalex-archaeology",
@@ -534,7 +537,7 @@
       "kept": 18,
       "droppedOffTopic": 7,
       "droppedModern": 5,
-      "elapsedMs": 2023
+      "elapsedMs": 3277
     }
   ],
   "items": [
@@ -8476,6 +8479,92 @@
       ]
     },
     {
+      "id": "live-science-arch:https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
+      "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
+      "summary": "Archaeological treasures discovered in 2026 include the largest Viking Age hoards in Denmark, Norway and Finland.",
+      "url": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
+      "image": "https://cdn.mos.cms.futurecdn.net/zLBvbVLV4vKFLuYk94FM2U-1920-80.png",
+      "publishedAt": "2026-12-26T18:00:00.000Z",
+      "source": {
+        "id": "live-science-arch",
+        "name": "Live Science"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "erdi-aroa",
+        "aurkikuntza"
+      ]
+    },
+    {
+      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/un-horno-de-hace-mas-de-4000-anos-una-capilla-del-emperador-claudio-y-un-posible-edificio-de-la-iglesia-encontrados-en-el-mismo-yacimiento-de-dendera-en-egipto",
+      "title": "Un horno de hace más de 4.000 años, una capilla del emperador Claudio y un posible edificio de la Iglesia, encontrados en el mismo yacimiento de Dendera en Egipto",
+      "summary": "Una misión de la Universidad Ain Shams ha descubierto en Dendera, en el sur de Egipto, varias habitaciones con restos de color en las paredes. Podrían haber formado parte de las dependencias del obispado que tuvo la ciudad cuando el país ya era cristiano.",
+      "url": "https://www.labrujulaverde.com/2026/12/un-horno-de-hace-mas-de-4000-anos-una-capilla-del-emperador-claudio-y-un-posible-edificio-de-la-iglesia-encontrados-en-el-mismo-yacimiento-de-dendera-en-egipto",
+      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/981975592_1608121998016007_8806795212978775538_n.webp",
+      "publishedAt": "2026-12-26T17:11:19.000Z",
+      "source": {
+        "id": "labrujulaverde",
+        "name": "La Brújula Verde"
+      },
+      "lang": "es",
+      "region": "world",
+      "topics": [
+        "egiptoarrak"
+      ]
+    },
+    {
+      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/265-losas-grabadas-en-tres-tumbas-gigantes-de-hace-casi-4000-anos-en-georgia-arte-sagrado-o-marcas-de-albanil",
+      "title": "265 losas grabadas en tres tumbas gigantes de hace casi 4.000 años en Georgia, ¿arte sagrado o marcas de albañil?",
+      "summary": "Un estudio recupera los grabados de los kurganes de Zurtaketi, en el sur de Georgia, a partir de fotografías de los años sesenta. Las pocas piedras que llegaron a un museo parecen haberse perdido, y su significado sigue en discusión.",
+      "url": "https://www.labrujulaverde.com/2026/12/265-losas-grabadas-en-tres-tumbas-gigantes-de-hace-casi-4000-anos-en-georgia-arte-sagrado-o-marcas-de-albanil",
+      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/Zurtaketi-kurgans-labrujulaverde.com_.webp",
+      "publishedAt": "2026-12-26T11:21:33.000Z",
+      "source": {
+        "id": "labrujulaverde",
+        "name": "La Brújula Verde"
+      },
+      "lang": "es",
+      "region": "world",
+      "topics": [
+        "museoak"
+      ]
+    },
+    {
+      "id": "stilearte:https://www.stilearte.it/montegrotto-scoperta-chiesa-medievale/",
+      "title": "Scoperta | Montegrotto Terme (Pd), riaffiora una chiesa medievale: potrebbe risalire al X secolo",
+      "summary": "PADOVA – Una chiesa medievale, un possibile cimitero e strutture archeologiche ancora tutte da indagare. È quanto è emerso a Montegrotto Terme, secondo le testimonianze di un’associazione attiva nella sorveglianza archeologica. nell’area dell’Hotel Terme Neroniane, dove i lavori…",
+      "url": "https://www.stilearte.it/montegrotto-scoperta-chiesa-medievale/",
+      "image": null,
+      "publishedAt": "2026-12-26T10:45:01.000Z",
+      "source": {
+        "id": "stilearte",
+        "name": "Stile Arte — Archeologia"
+      },
+      "lang": "it",
+      "region": "europe",
+      "topics": [
+        "erdi-aroa"
+      ]
+    },
+    {
+      "id": "stilearte:https://www.stilearte.it/musti-tunisia-capitolium-iscrizione-geta-settimio-severo/",
+      "title": "Famiglia ideale con delitto. L’iscrizione monumentale di un tempio romano restituisce il nome cancellato di Geta, il figlio assassinato di Settimio Severo. Perché fu ucciso dal fratello Caracalla e cancellato dalla memoria.",
+      "summary": "Una dedica a Giove, Giunone e Minerva, composta fra il 210 e il 211 d.C., conferma l’esistenza del Capitolium di Musti e conserva le tracce di una violenta operazione politica: la cancellazione del nome di Geta, voluta dopo la sua uccisione dal fratello Caracalla. La…",
+      "url": "https://www.stilearte.it/musti-tunisia-capitolium-iscrizione-geta-settimio-severo/",
+      "image": null,
+      "publishedAt": "2026-12-26T07:52:02.000Z",
+      "source": {
+        "id": "stilearte",
+        "name": "Stile Arte — Archeologia"
+      },
+      "lang": "it",
+      "region": "europe",
+      "topics": [
+        "erromatarrak"
+      ]
+    },
+    {
       "id": "sciencedirect-jas:https://www.sciencedirect.com/science/article/pii/S0305440326002682?dgcid=rss_sd_all",
       "title": "Waste or tool? Combined use-wear analysis of Mesolithic knapped stone and shell tools in Asturias (northern Iberia)",
       "summary": "Publication date: January 2027 Source: Journal of Archaeological Science, Volume 197 Author(s): Jorge Calvo-Gómez, David Cuenca-Solana, Diego Herrero-Alonso, Natividad Fuertes-Prieto, Igor Gutiérrez-Zugasti",
@@ -8825,93 +8914,6 @@
       "region": "world",
       "topics": [
         "prehistoria"
-      ]
-    },
-    {
-      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006656?dgcid=rss_sd_all",
-      "title": "Human frequentation of the Vía Seca site in Cueva Palomera, Ojo Guareña (Burgos, Spain) during Late Prehistory",
-      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Ana Isabel Ortega-Martínez, Miguel Ángel Martín-Merino, Marco Vidal-Cordasco, Ethel Allué, Alberto San Miguel-Uriarte, Ignacio Ruiz-Vélez",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006656?dgcid=rss_sd_all",
-      "image": null,
-      "publishedAt": "2026-12-24T07:37:55.054Z",
-      "source": {
-        "id": "jas-reports",
-        "name": "Journal of Archaeological Science: Reports"
-      },
-      "lang": "en",
-      "region": "iberia",
-      "topics": [
-        "prehistoria"
-      ]
-    },
-    {
-      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X2600653X?dgcid=rss_sd_all",
-      "title": "Beyond fragments: subsistence signals from Early Iron Age faunal remains in northeastern South Africa",
-      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Emanuele Grotto Maffiotti, Sarah Sandron, Cynthianne Spiteri, Beatrice Demarchi, Alex Schoeman",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X2600653X?dgcid=rss_sd_all",
-      "image": null,
-      "publishedAt": "2026-12-24T07:37:55.054Z",
-      "source": {
-        "id": "jas-reports",
-        "name": "Journal of Archaeological Science: Reports"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "prehistoria"
-      ]
-    },
-    {
-      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006735?dgcid=rss_sd_all",
-      "title": "Use-wear and geochemical analysis of obsidian from the Early Neolithic site at Olszanica, Southern Poland",
-      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Dagmara H. Werra, Katsunori Takase, Richard E. Hughes, Sarunas Milisauskas",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006735?dgcid=rss_sd_all",
-      "image": null,
-      "publishedAt": "2026-12-24T07:37:55.053Z",
-      "source": {
-        "id": "jas-reports",
-        "name": "Journal of Archaeological Science: Reports"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "prehistoria"
-      ]
-    },
-    {
-      "id": "live-science-arch:https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
-      "title": "'Absolutely spectacular' 3,200-year-old tomb of Ramesses II's son found in Egypt",
-      "summary": "The 3,200-year-old tomb of an Egyptian prince has been discovered in Egypt. He is regarded by some as the world's \"first archaeologist\" for his interest in restoring historical remains.",
-      "url": "https://www.livescience.com/archaeology/ancient-egyptians/absolutely-spectacular-3-200-year-old-tomb-of-ramesses-iis-son-found-in-egypt",
-      "image": "https://cdn.mos.cms.futurecdn.net/6cWEgoCiWVdjnHkjFHtNSS-1920-80.png",
-      "publishedAt": "2026-12-23T19:17:32.000Z",
-      "source": {
-        "id": "live-science-arch",
-        "name": "Live Science"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "egiptoarrak",
-        "aurkikuntza"
-      ]
-    },
-    {
-      "id": "guardian-arch:https://www.theguardian.com/world/video/2026/dec/23/remarkable-mosaic-uncovered-at-site-of-school-where-aristotle-taught-alexander-the-great-video",
-      "title": "Remarkable mosaic uncovered at site of school where Aristotle taught Alexander the Great – video",
-      "summary": "Greek archaeologists have discovered a vast mosaic in northern Greece, described by officials as one of the finest surviving artworks of the classical era. The 150 sq metre floor was found at Mieza, near modern-day Naousa, and once adorned a 4th-century BC banquet hall where…",
-      "url": "https://www.theguardian.com/world/video/2026/dec/23/remarkable-mosaic-uncovered-at-site-of-school-where-aristotle-taught-alexander-the-great-video",
-      "image": "https://i.guim.co.uk/img/media/c0f2e348687d6a5da5d7752fd240d450ec3e253e/285_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=2b40439e35453b9e83ee13678bf49fcb",
-      "publishedAt": "2026-12-23T18:16:09.000Z",
-      "source": {
-        "id": "guardian-arch",
-        "name": "The Guardian — Archaeology"
-      },
-      "lang": "en",
-      "region": "europe",
-      "topics": [
-        "greziarrak",
-        "aurkikuntza"
       ]
     }
   ]
