@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:11:07.889Z",
+  "generatedAt": "2026-12-31T08:13:13.081Z",
   "count": 500,
   "sources": [
     {
@@ -10,7 +10,7 @@
       "kind": "news",
       "ok": false,
       "error": "Status code 406",
-      "elapsedMs": 5762
+      "elapsedMs": 5626
     },
     {
       "id": "naiz",
@@ -23,7 +23,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 762
+      "elapsedMs": 651
     },
     {
       "id": "argia-kultura",
@@ -36,7 +36,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 919
+      "elapsedMs": 968
     },
     {
       "id": "eitb-kultura",
@@ -49,7 +49,7 @@
       "kept": 0,
       "droppedOffTopic": 19,
       "droppedModern": 0,
-      "elapsedMs": 698
+      "elapsedMs": 805
     },
     {
       "id": "berria-bsky",
@@ -62,7 +62,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 2809
+      "elapsedMs": 2747
     },
     {
       "id": "aranzadi-bsky",
@@ -72,10 +72,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 30,
-      "kept": 6,
-      "droppedOffTopic": 24,
+      "kept": 5,
+      "droppedOffTopic": 25,
       "droppedModern": 0,
-      "elapsedMs": 2858
+      "elapsedMs": 2697
     },
     {
       "id": "vianako-printzea",
@@ -85,7 +85,7 @@
       "kind": "research",
       "ok": false,
       "error": "Request timed out after 15000ms",
-      "elapsedMs": 49527
+      "elapsedMs": 49528
     },
     {
       "id": "labrujulaverde",
@@ -98,7 +98,7 @@
       "kept": 19,
       "droppedOffTopic": 0,
       "droppedModern": 1,
-      "elapsedMs": 980
+      "elapsedMs": 840
     },
     {
       "id": "desperta-ferro",
@@ -111,7 +111,7 @@
       "kept": 4,
       "droppedOffTopic": 3,
       "droppedModern": 5,
-      "elapsedMs": 1056
+      "elapsedMs": 1008
     },
     {
       "id": "elpais-cultura",
@@ -124,7 +124,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 2365
+      "elapsedMs": 1584
     },
     {
       "id": "lemonde-sciences",
@@ -134,10 +134,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 20,
-      "kept": 3,
-      "droppedOffTopic": 16,
+      "kept": 2,
+      "droppedOffTopic": 17,
       "droppedModern": 1,
-      "elapsedMs": 813
+      "elapsedMs": 741
     },
     {
       "id": "lemonde-archeo",
@@ -150,7 +150,7 @@
       "kept": 10,
       "droppedOffTopic": 6,
       "droppedModern": 4,
-      "elapsedMs": 1740
+      "elapsedMs": 1779
     },
     {
       "id": "sciencesetavenir-archeo",
@@ -163,7 +163,7 @@
       "kept": 5,
       "droppedOffTopic": 6,
       "droppedModern": 1,
-      "elapsedMs": 988
+      "elapsedMs": 1042
     },
     {
       "id": "inrap-bsky",
@@ -174,9 +174,9 @@
       "ok": true,
       "fetched": 26,
       "kept": 4,
-      "droppedOffTopic": 11,
-      "droppedModern": 11,
-      "elapsedMs": 2870
+      "droppedOffTopic": 10,
+      "droppedModern": 12,
+      "elapsedMs": 2739
     },
     {
       "id": "sudouest-culture",
@@ -187,9 +187,9 @@
       "ok": true,
       "fetched": 20,
       "kept": 0,
-      "droppedOffTopic": 20,
-      "droppedModern": 0,
-      "elapsedMs": 1215
+      "droppedOffTopic": 19,
+      "droppedModern": 1,
+      "elapsedMs": 1998
     },
     {
       "id": "corriere-cultura",
@@ -202,7 +202,7 @@
       "kept": 1,
       "droppedOffTopic": 29,
       "droppedModern": 0,
-      "elapsedMs": 1596
+      "elapsedMs": 1685
     },
     {
       "id": "archeologiaviva",
@@ -215,7 +215,7 @@
       "kept": 1,
       "droppedOffTopic": 0,
       "droppedModern": 9,
-      "elapsedMs": 1941
+      "elapsedMs": 1930
     },
     {
       "id": "stilearte",
@@ -228,7 +228,7 @@
       "kept": 9,
       "droppedOffTopic": 0,
       "droppedModern": 1,
-      "elapsedMs": 2077
+      "elapsedMs": 2214
     },
     {
       "id": "live-science-arch",
@@ -241,7 +241,7 @@
       "kept": 2,
       "droppedOffTopic": 28,
       "droppedModern": 0,
-      "elapsedMs": 2767
+      "elapsedMs": 2612
     },
     {
       "id": "bbc-history",
@@ -254,7 +254,7 @@
       "kept": 1,
       "droppedOffTopic": 9,
       "droppedModern": 0,
-      "elapsedMs": 1557
+      "elapsedMs": 1561
     },
     {
       "id": "sciencedaily-arch",
@@ -267,7 +267,7 @@
       "kept": 15,
       "droppedOffTopic": 14,
       "droppedModern": 1,
-      "elapsedMs": 1654
+      "elapsedMs": 1839
     },
     {
       "id": "ancient-origins",
@@ -280,7 +280,7 @@
       "kept": 3,
       "droppedOffTopic": 5,
       "droppedModern": 2,
-      "elapsedMs": 1740
+      "elapsedMs": 1686
     },
     {
       "id": "guardian-arch",
@@ -293,7 +293,7 @@
       "kept": 9,
       "droppedOffTopic": 7,
       "droppedModern": 4,
-      "elapsedMs": 1859
+      "elapsedMs": 1970
     },
     {
       "id": "current-archaeology",
@@ -306,7 +306,7 @@
       "kept": 21,
       "droppedOffTopic": 4,
       "droppedModern": 5,
-      "elapsedMs": 1668
+      "elapsedMs": 1714
     },
     {
       "id": "jas-reports",
@@ -319,7 +319,7 @@
       "kept": 8,
       "droppedOffTopic": 0,
       "droppedModern": 22,
-      "elapsedMs": 1603
+      "elapsedMs": 1707
     },
     {
       "id": "plos-one-arch",
@@ -332,7 +332,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 1895
+      "elapsedMs": 1872
     },
     {
       "id": "pnas-arch",
@@ -345,7 +345,7 @@
       "kept": 17,
       "droppedOffTopic": 8,
       "droppedModern": 5,
-      "elapsedMs": 2323
+      "elapsedMs": 2431
     },
     {
       "id": "sciencedirect-jas",
@@ -354,11 +354,11 @@
       "region": "world",
       "kind": "research",
       "ok": true,
-      "fetched": 17,
+      "fetched": 18,
       "kept": 4,
       "droppedOffTopic": 2,
-      "droppedModern": 11,
-      "elapsedMs": 1654
+      "droppedModern": 12,
+      "elapsedMs": 1826
     },
     {
       "id": "spal-us",
@@ -371,7 +371,7 @@
       "kept": 8,
       "droppedOffTopic": 1,
       "droppedModern": 5,
-      "elapsedMs": 2863
+      "elapsedMs": 2743
     },
     {
       "id": "complutum-ucm",
@@ -384,7 +384,7 @@
       "kept": 17,
       "droppedOffTopic": 2,
       "droppedModern": 11,
-      "elapsedMs": 3875
+      "elapsedMs": 3897
     },
     {
       "id": "archeoarte",
@@ -397,7 +397,7 @@
       "kept": 3,
       "droppedOffTopic": 0,
       "droppedModern": 6,
-      "elapsedMs": 2665
+      "elapsedMs": 2587
     },
     {
       "id": "cypsela",
@@ -407,7 +407,7 @@
       "kind": "research",
       "ok": false,
       "error": "Status code 403",
-      "elapsedMs": 7626
+      "elapsedMs": 7424
     },
     {
       "id": "cambridge-antiquity",
@@ -418,9 +418,9 @@
       "ok": true,
       "fetched": 30,
       "kept": 21,
-      "droppedOffTopic": 3,
-      "droppedModern": 6,
-      "elapsedMs": 2562
+      "droppedOffTopic": 4,
+      "droppedModern": 5,
+      "elapsedMs": 2362
     },
     {
       "id": "cambridge-caj",
@@ -433,7 +433,7 @@
       "kept": 17,
       "droppedOffTopic": 7,
       "droppedModern": 6,
-      "elapsedMs": 2587
+      "elapsedMs": 2444
     },
     {
       "id": "cambridge-ejarc",
@@ -446,7 +446,7 @@
       "kept": 14,
       "droppedOffTopic": 6,
       "droppedModern": 10,
-      "elapsedMs": 2568
+      "elapsedMs": 2421
     },
     {
       "id": "aquitania-persee",
@@ -459,7 +459,7 @@
       "kept": 10,
       "droppedOffTopic": 0,
       "droppedModern": 0,
-      "elapsedMs": 3709
+      "elapsedMs": 3364
     },
     {
       "id": "cuadernos-arq-unav",
@@ -472,7 +472,7 @@
       "kept": 20,
       "droppedOffTopic": 1,
       "droppedModern": 9,
-      "elapsedMs": 4488
+      "elapsedMs": 4249
     },
     {
       "id": "veleia-ehu",
@@ -485,7 +485,7 @@
       "kept": 25,
       "droppedOffTopic": 2,
       "droppedModern": 2,
-      "elapsedMs": 3786
+      "elapsedMs": 3880
     },
     {
       "id": "flv-navarra",
@@ -498,7 +498,7 @@
       "kept": 19,
       "droppedOffTopic": 1,
       "droppedModern": 10,
-      "elapsedMs": 2853
+      "elapsedMs": 3012
     },
     {
       "id": "munibe-aa",
@@ -511,7 +511,7 @@
       "kept": 18,
       "droppedOffTopic": 4,
       "droppedModern": 8,
-      "elapsedMs": 2963
+      "elapsedMs": 2894
     },
     {
       "id": "trabajos-prehistoria",
@@ -524,7 +524,7 @@
       "kept": 18,
       "droppedOffTopic": 3,
       "droppedModern": 9,
-      "elapsedMs": 2697
+      "elapsedMs": 2652
     },
     {
       "id": "openalex-archaeology",
@@ -537,7 +537,7 @@
       "kept": 17,
       "droppedOffTopic": 7,
       "droppedModern": 6,
-      "elapsedMs": 2928
+      "elapsedMs": 2769
     }
   ],
   "items": [
@@ -8277,6 +8277,111 @@
       "topics": []
     },
     {
+      "id": "sciencedirect-jas:https://www.sciencedirect.com/science/article/pii/S0305440326002682?dgcid=rss_sd_all",
+      "title": "Waste or tool? Combined use-wear analysis of Mesolithic knapped stone and shell tools in Asturias (northern Iberia)",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science, Volume 197 Author(s): Jorge Calvo-Gómez, David Cuenca-Solana, Diego Herrero-Alonso, Natividad Fuertes-Prieto, Igor Gutiérrez-Zugasti",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305440326002682?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-31T08:12:25.404Z",
+      "source": {
+        "id": "sciencedirect-jas",
+        "name": "Journal of Archaeological Science (ScienceDirect)"
+      },
+      "lang": "en",
+      "region": "iberia",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "sciencedirect-jas:https://www.sciencedirect.com/science/article/pii/S0305440326002797?dgcid=rss_sd_all",
+      "title": "Wind, orientation, and design in early iron age Greek architecture: A fluid-dynamics approach",
+      "summary": "Publication date: February 2027 Source: Journal of Archaeological Science, Volume 198 Author(s): Alessandro Pierattini, Dimitrios Konstantinos Fytanidis, Gianluca Blois, Mitsugu Hasegawa",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0305440326002797?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-31T08:12:25.403Z",
+      "source": {
+        "id": "sciencedirect-jas",
+        "name": "Journal of Archaeological Science (ScienceDirect)"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria",
+        "greziarrak"
+      ]
+    },
+    {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006814?dgcid=rss_sd_all",
+      "title": "Diagenesis and isotopic integrity of soluble organic matter in archaeological otoliths: Implications for trophic reconstruction in late Neolithic Dicentrarchus labrax from the Molène Archipelago",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): S. Kolodzey, Y. Pailler, P. Stéphan, G. Schaal, P. Grønkjær",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006814?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-31T08:12:25.260Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006644?dgcid=rss_sd_all",
+      "title": "Amelogenin peptide analysis sheds light on gender roles in prehistoric Italy: Evidence from armed females in the Copper Age necropolis of Celletta dei Passeri (Forlì)",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Teresa Nicolosi, Sara Silvestrini, Sara Bernardini, Antonino Vazzana, Gianluca Quarta, Lucio Calcagnile, Rita Sorrentino, Maria Giovanna Belcastro, Federico Lugli, Monica…",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006644?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-31T08:12:25.260Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "europe",
+      "topics": [
+        "prehistoria",
+        "egiptoarrak"
+      ]
+    },
+    {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006826?dgcid=rss_sd_all",
+      "title": "Food and drink production at Mycenaean Iklaina: archaeobotanical evidence for cereal processing and beverage production from a Late Bronze Age destruction deposit",
+      "summary": "Publication date: February 2027 Source: Journal of Archaeological Science: Reports, Volume 78 Author(s): Symeon Gkinoudis, Kyriaki Tsirtsi, Michael B. Cosmopoulos, Evi Margaritis",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006826?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2026-12-31T08:12:25.259Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria",
+        "greziarrak"
+      ]
+    },
+    {
+      "id": "stilearte:https://www.stilearte.it/tesoro-monete-romane-foresta-romania-alba/",
+      "title": "Trova due tesori d’argento nella foresta: oltre 260 monete romane, l’elefantino di Cesare, una fibula e un lingotto nascosti a pochi metri di distanza. La ricostruzione del contesto. La storia del luogo",
+      "summary": "Un cercatore autorizzato con metal detector, uscito per verificare il funzionamento del proprio apparecchio, individua due depositi antichi in una foresta della contea di Alba, in Transilvania. Il ritrovamento comprende monete romane repubblicane e imperiali, emissioni di…",
+      "url": "https://www.stilearte.it/tesoro-monete-romane-foresta-romania-alba/",
+      "image": null,
+      "publishedAt": "2026-12-31T07:21:30.000Z",
+      "source": {
+        "id": "stilearte",
+        "name": "Stile Arte — Archeologia"
+      },
+      "lang": "it",
+      "region": "europe",
+      "topics": [
+        "erromatarrak"
+      ]
+    },
+    {
       "id": "openalex-archaeology:https://openalex.org/W7119053681",
       "title": "TAXONOMIC DOCUMENTATION OF SPIDER FAUNA (ARANEAE) FROM YEDASI–RAMALING WILDLIFE SANCTUARY, OSMANABAD DISTRICT, MAHARASHTRA, INDIA",
       "summary": "TAXONOMIC DOCUMENTATION OF SPIDER FAUNA (ARANEAE) FROM YEDASI–RAMALING WILDLIFE SANCTUARY, OSMANABAD DISTRICT, MAHARASHTRA, INDIA",
@@ -8309,6 +8414,72 @@
       "topics": [
         "asia"
       ]
+    },
+    {
+      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/el-rubicon-el-rio-que-cruzo-julio-cesar-y-cambio-roma-para-siempre-nunca-encontrado-aunque-oficialmente-uno-lleva-ese-nombre",
+      "title": "El Rubicón, el río que cruzó Julio César y cambió Roma para siempre, nunca ha sido encontrado aunque oficialmente uno lleva ese nombre",
+      "summary": "El río que lleva el nombre de Rubicón es hoy un curso de agua modesto y contaminado de la Romaña italiana, pero en enero del 49 a. C. cruzarlo con soldados armados equivalía a declarar la guerra a Roma. Dos mil años después, tres ríos reclaman ser el verdadero y la…",
+      "url": "https://www.labrujulaverde.com/2026/12/el-rubicon-el-rio-que-cruzo-julio-cesar-y-cambio-roma-para-siempre-nunca-encontrado-aunque-oficialmente-uno-lleva-ese-nombre",
+      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/Eugene_Yvon_Cesar_1875.webp",
+      "publishedAt": "2026-12-30T18:24:36.000Z",
+      "source": {
+        "id": "labrujulaverde",
+        "name": "La Brújula Verde"
+      },
+      "lang": "es",
+      "region": "europe",
+      "topics": [
+        "erromatarrak"
+      ]
+    },
+    {
+      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/la-iglesia-bizantina-levantada-ante-la-cueva-de-lot-se-decoro-con-paneles-de-marmol-de-las-canteras-que-abastecian-a-constantinopla-se-enviaban-a-medio-hacer-y-el-taller-de-destino-los-ajustaba-a-las",
+      "title": "La iglesia bizantina levantada ante la cueva de Lot se decoró con paneles de mármol de las canteras que abastecían a Constantinopla: se enviaban a medio hacer y el taller de destino los ajustaba a las medidas de cada templo",
+      "summary": "Un análisis de 33 piezas halladas en Jordania rastrea el origen del mármol de dos templos bizantinos, uno de ellos construido ante la cueva donde los cristianos situaban el refugio de Lot. Todo salió de dos canteras anatolias, aunque cada una trabajaba a su manera.",
+      "url": "https://www.labrujulaverde.com/2026/12/la-iglesia-bizantina-levantada-ante-la-cueva-de-lot-se-decoro-con-paneles-de-marmol-de-las-canteras-que-abastecian-a-constantinopla-se-enviaban-a-medio-hacer-y-el-taller-de-destino-los-ajustaba-a-las",
+      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/1280px-Sanctuary_of_Lot_02.webp",
+      "publishedAt": "2026-12-30T14:14:02.000Z",
+      "source": {
+        "id": "labrujulaverde",
+        "name": "La Brújula Verde"
+      },
+      "lang": "es",
+      "region": "world",
+      "topics": [
+        "ekialde-hurbila"
+      ]
+    },
+    {
+      "id": "stilearte:https://www.stilearte.it/tenea-tempio-arcaico-due-porte-culti-ctoni-oracoli/",
+      "title": "In Grecia riemerge un tempio arcaico con due ingressi, uno doppio con colonna fuori centro e uno laterale: tipo rarissimo, legato ai culti dell’oltretomba e agli oracoli. A chi era dedicato il santuario di Tenea?",
+      "summary": "Un tempio con due porte non è un tempio come gli altri. Nell’architettura sacra greca l’ingresso è di solito uno solo, frontale, e segna il percorso del fedele verso la cella e la statua del dio. Quando le porte diventano due, e per di più una è doppia e l’altra si apre sul…",
+      "url": "https://www.stilearte.it/tenea-tempio-arcaico-due-porte-culti-ctoni-oracoli/",
+      "image": null,
+      "publishedAt": "2026-12-30T10:28:47.000Z",
+      "source": {
+        "id": "stilearte",
+        "name": "Stile Arte — Archeologia"
+      },
+      "lang": "it",
+      "region": "europe",
+      "topics": [
+        "greziarrak"
+      ]
+    },
+    {
+      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/dos-raros-relieves-con-duelos-de-guerreros-iberos-de-hace-mas-de-2000-anos-hallados-en-un-barrio-de-talleres-de-la-edad-del-hierro-que-la-sequia-dejo-a-la-vista-en-un-embalse-de-cordoba",
+      "title": "Dos raros relieves con duelos de guerreros de hace más de 2.000 años, hallados en un barrio de talleres de la Edad del Hierro que la sequía dejó a la vista en un embalse de Córdoba",
+      "summary": "Un estudio de la Universidad de Granada publicado en la revista Antiquity analiza dos bloques de cerámica con guerreros enfrentados, hallados entre hornos, molinos y fraguas en un poblado que hoy cubre en parte el embalse de Sierra Boyera. Nadie sabe todavía para qué servían.",
+      "url": "https://www.labrujulaverde.com/2026/12/dos-raros-relieves-con-duelos-de-guerreros-iberos-de-hace-mas-de-2000-anos-hallados-en-un-barrio-de-talleres-de-la-edad-del-hierro-que-la-sequia-dejo-a-la-vista-en-un-embalse-de-cordoba",
+      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/urn-cambridge.org-id-binary-alt-20261224085449-88211-optimisedImage-png-S0003598X26105018_labrujulaverde.com-fig6-copia.jpg.webp",
+      "publishedAt": "2026-12-30T09:18:30.000Z",
+      "source": {
+        "id": "labrujulaverde",
+        "name": "La Brújula Verde"
+      },
+      "lang": "es",
+      "region": "world",
+      "topics": []
     },
     {
       "id": "sciencedirect-jas:https://www.sciencedirect.com/science/article/pii/S0305440326002657?dgcid=rss_sd_all",
@@ -8619,6 +8790,25 @@
       ]
     },
     {
+      "id": "cambridge-antiquity:https://openalex.org/W7255030658",
+      "title": "Clay warriors at Sierra Boyera: production and combat imagery in southern Iberia",
+      "summary": "Excavations at Sierra Boyera (Belmez, Córdoba) have revealed a Late Iron Age (fourth–second centuries BC) productive quarter with milling, pottery production and ironworking. Two third- to second-century BC ceramic prisms recovered from the site provide rare evidence linking…",
+      "url": "https://doi.org/10.15184/aqy.2026.10501",
+      "image": null,
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "source": {
+        "id": "cambridge-antiquity",
+        "name": "Antiquity (Cambridge)"
+      },
+      "lang": "en",
+      "region": "iberia",
+      "topics": [
+        "prehistoria",
+        "iberiarrak",
+        "aurkikuntza"
+      ]
+    },
+    {
       "id": "stilearte:https://www.stilearte.it/mast-museo-archeologico-storico-treviglio/",
       "title": "Apre il MAST, il nuovo museo archeologico: tombe di duemila anni fa, monete celtiche e affreschi nascosti. Ecco cosa è conservato",
       "summary": "Il volto di una Sibilla rimasta nascosta per secoli sotto strati di calce, una tomba di oltre duemila anni con una moneta celtica e oggetti romani, anfore che raccontano gli antichi commerci con il Mediterraneo. Sono alcune delle testimonianze che si potranno scoprire al MAST –…",
@@ -8739,194 +8929,6 @@
       "region": "europe",
       "topics": [
         "erromatarrak"
-      ]
-    },
-    {
-      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006656?dgcid=rss_sd_all",
-      "title": "Human frequentation of the Vía Seca site in Cueva Palomera, Ojo Guareña (Burgos, Spain) during Late Prehistory",
-      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Ana Isabel Ortega-Martínez, Miguel Ángel Martín-Merino, Marco Vidal-Cordasco, Ethel Allué, Alberto San Miguel-Uriarte, Ignacio Ruiz-Vélez",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006656?dgcid=rss_sd_all",
-      "image": null,
-      "publishedAt": "2026-12-28T08:29:27.416Z",
-      "source": {
-        "id": "jas-reports",
-        "name": "Journal of Archaeological Science: Reports"
-      },
-      "lang": "en",
-      "region": "iberia",
-      "topics": [
-        "prehistoria"
-      ]
-    },
-    {
-      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X2600653X?dgcid=rss_sd_all",
-      "title": "Beyond fragments: subsistence signals from Early Iron Age faunal remains in northeastern South Africa",
-      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Emanuele Grotto Maffiotti, Sarah Sandron, Cynthianne Spiteri, Beatrice Demarchi, Alex Schoeman",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X2600653X?dgcid=rss_sd_all",
-      "image": null,
-      "publishedAt": "2026-12-28T08:29:27.416Z",
-      "source": {
-        "id": "jas-reports",
-        "name": "Journal of Archaeological Science: Reports"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "prehistoria"
-      ]
-    },
-    {
-      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006735?dgcid=rss_sd_all",
-      "title": "Use-wear and geochemical analysis of obsidian from the Early Neolithic site at Olszanica, Southern Poland",
-      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Dagmara H. Werra, Katsunori Takase, Richard E. Hughes, Sarunas Milisauskas",
-      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006735?dgcid=rss_sd_all",
-      "image": null,
-      "publishedAt": "2026-12-28T08:29:27.414Z",
-      "source": {
-        "id": "jas-reports",
-        "name": "Journal of Archaeological Science: Reports"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "prehistoria"
-      ]
-    },
-    {
-      "id": "live-science-arch:https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress",
-      "title": "10 most astonishing artifacts of 2026 — from Neanderthal crystal tools to an ancient Egyptian dress",
-      "summary": "These are the top 10 artifacts that our readers found most astonishing in 2026.",
-      "url": "https://www.livescience.com/archaeology/10-most-astonishing-artifacts-of-2026-from-neanderthal-crystal-tools-to-an-ancient-egyptian-dress",
-      "image": "https://cdn.mos.cms.futurecdn.net/GvdpWRfwcMbTQPLUBYKJ7J-1920-80.png",
-      "publishedAt": "2026-12-27T16:05:00.000Z",
-      "source": {
-        "id": "live-science-arch",
-        "name": "Live Science"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "egiptoarrak"
-      ]
-    },
-    {
-      "id": "lemonde-sciences:https://www.lemonde.fr/sciences/article/2026/12/27/comment-les-chercheurs-parviennent-a-dater-l-histoire-du-vivant-avec-l-adn_6825890_1650684.html",
-      "title": "Comment les chercheurs parviennent à dater l’histoire du vivant avec l’ADN",
-      "summary": "Les études utilisant le concept d’horloge moléculaire pour dater l’apparition de grandes lignées du vivant, des chauves-souris aux crocodiles, se multiplient, car les fossiles ne peuvent pas tout dire.",
-      "url": "https://www.lemonde.fr/sciences/article/2026/12/27/comment-les-chercheurs-parviennent-a-dater-l-histoire-du-vivant-avec-l-adn_6825890_1650684.html",
-      "image": "https://img.lemde.fr/2026/12/21/816/0/4896/2448/644/322/60/0/b362ddb_upload-1-me1ertc25tb2-afp-20100205-par3039697-v3002-highres.jpg",
-      "publishedAt": "2026-12-27T16:00:07.000Z",
-      "source": {
-        "id": "lemonde-sciences",
-        "name": "Le Monde — Sciences"
-      },
-      "lang": "fr",
-      "region": "europe",
-      "topics": [
-        "amerika"
-      ]
-    },
-    {
-      "id": "sciencedaily-arch:https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
-      "title": "Archaeologists uncover a 3,800-year-old burial mystery on Spain’s coast",
-      "summary": "Ancient tombs discovered in southern Spain reveal that massive communal burial monuments remained in use far longer than previously understood. Researchers suspect these structures may have even been built during the Bronze Age, potentially rewriting part of Iberia’s prehistoric…",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261215010446.htm",
-      "image": null,
-      "publishedAt": "2026-12-27T15:36:54.000Z",
-      "source": {
-        "id": "sciencedaily-arch",
-        "name": "ScienceDaily — Archaeology"
-      },
-      "lang": "en",
-      "region": "iberia",
-      "topics": [
-        "prehistoria",
-        "aurkikuntza"
-      ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/hallan-sobre-el-cerro-que-domina-la-alhambra-restos-de-un-posible-palacio-nazari-que-recuerda-al-de-los-leones",
-      "title": "Hallan sobre el cerro que domina la Alhambra restos de un posible palacio nazarí que recuerda al de los Leones",
-      "summary": "Las excavaciones en el Cerro del Sol, por encima del Generalife, sacan a la luz pavimentos, muros y un jardín hundido que pudieron pertenecer a una finca de la familia real de Granada.",
-      "url": "https://www.labrujulaverde.com/2026/12/hallan-sobre-el-cerro-que-domina-la-alhambra-restos-de-un-posible-palacio-nazari-que-recuerda-al-de-los-leones",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/1797946488540ALpalacio2dn.webp",
-      "publishedAt": "2026-12-27T12:42:10.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "world",
-      "topics": [
-        "amerika",
-        "aurkikuntza"
-      ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/la-ciudad-de-herculano-estaba-llena-de-estatuas-inscripciones-y-altares-de-un-mismo-hombre-ademas-de-una-urna-con-un-dedo-el-enigma-de-marco-nonio-balbo",
-      "title": "La ciudad de Herculano estaba llena de estatuas, inscripciones y altares de un mismo hombre, además de una urna con un dedo: el enigma de Marco Nonio Balbo",
-      "summary": "Al menos diez estatuas, once inscripciones, un altar funerario frente al mar y una urna con cenizas y un hueso de un dedo. Herculano, la ciudad que el Vesubio sepultó en el año 79, dedicó a un senador de la época de Augusto unos honores que no tienen igual en ninguna otra ciudad…",
-      "url": "https://www.labrujulaverde.com/2026/12/la-ciudad-de-herculano-estaba-llena-de-estatuas-inscripciones-y-altares-de-un-mismo-hombre-ademas-de-una-urna-con-un-dedo-el-enigma-de-marco-nonio-balbo",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/1280px-Ercolano_-_panoramio.webp",
-      "publishedAt": "2026-12-27T11:33:50.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "world",
-      "topics": []
-    },
-    {
-      "id": "live-science-arch:https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
-      "title": "10 of the most lavish treasures archaeologists and amateurs found in 2026",
-      "summary": "Archaeological treasures discovered in 2026 include the largest Viking Age hoards in Denmark, Norway and Finland.",
-      "url": "https://www.livescience.com/archaeology/10-of-the-most-lavish-treasures-archaeologists-and-amateurs-found-in-2026",
-      "image": "https://cdn.mos.cms.futurecdn.net/zLBvbVLV4vKFLuYk94FM2U-1920-80.png",
-      "publishedAt": "2026-12-26T18:00:00.000Z",
-      "source": {
-        "id": "live-science-arch",
-        "name": "Live Science"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "erdi-aroa",
-        "aurkikuntza"
-      ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/un-horno-de-hace-mas-de-4000-anos-una-capilla-del-emperador-claudio-y-un-posible-edificio-de-la-iglesia-encontrados-en-el-mismo-yacimiento-de-dendera-en-egipto",
-      "title": "Un horno de hace más de 4.000 años, una capilla del emperador Claudio y un posible edificio de la Iglesia, encontrados en el mismo yacimiento de Dendera en Egipto",
-      "summary": "Una misión de la Universidad Ain Shams ha descubierto en Dendera, en el sur de Egipto, varias habitaciones con restos de color en las paredes. Podrían haber formado parte de las dependencias del obispado que tuvo la ciudad cuando el país ya era cristiano.",
-      "url": "https://www.labrujulaverde.com/2026/12/un-horno-de-hace-mas-de-4000-anos-una-capilla-del-emperador-claudio-y-un-posible-edificio-de-la-iglesia-encontrados-en-el-mismo-yacimiento-de-dendera-en-egipto",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/981975592_1608121998016007_8806795212978775538_n.webp",
-      "publishedAt": "2026-12-26T17:11:19.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "world",
-      "topics": [
-        "egiptoarrak"
-      ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/265-losas-grabadas-en-tres-tumbas-gigantes-de-hace-casi-4000-anos-en-georgia-arte-sagrado-o-marcas-de-albanil",
-      "title": "265 losas grabadas en tres tumbas gigantes de hace casi 4.000 años en Georgia, ¿arte sagrado o marcas de albañil?",
-      "summary": "Un estudio recupera los grabados de los kurganes de Zurtaketi, en el sur de Georgia, a partir de fotografías de los años sesenta. Las pocas piedras que llegaron a un museo parecen haberse perdido, y su significado sigue en discusión.",
-      "url": "https://www.labrujulaverde.com/2026/12/265-losas-grabadas-en-tres-tumbas-gigantes-de-hace-casi-4000-anos-en-georgia-arte-sagrado-o-marcas-de-albanil",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/Zurtaketi-kurgans-labrujulaverde.com_.webp",
-      "publishedAt": "2026-12-26T11:21:33.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "world",
-      "topics": [
-        "museoak"
       ]
     }
   ]
