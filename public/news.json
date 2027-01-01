@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:13:13.081Z",
+  "generatedAt": "2027-01-01T08:40:47.297Z",
   "count": 500,
   "sources": [
     {
@@ -10,7 +10,7 @@
       "kind": "news",
       "ok": false,
       "error": "Status code 406",
-      "elapsedMs": 5626
+      "elapsedMs": 5651
     },
     {
       "id": "naiz",
@@ -23,7 +23,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 651
+      "elapsedMs": 734
     },
     {
       "id": "argia-kultura",
@@ -36,7 +36,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 968
+      "elapsedMs": 1122
     },
     {
       "id": "eitb-kultura",
@@ -49,7 +49,7 @@
       "kept": 0,
       "droppedOffTopic": 19,
       "droppedModern": 0,
-      "elapsedMs": 805
+      "elapsedMs": 905
     },
     {
       "id": "berria-bsky",
@@ -62,7 +62,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 2747
+      "elapsedMs": 2737
     },
     {
       "id": "aranzadi-bsky",
@@ -75,7 +75,7 @@
       "kept": 5,
       "droppedOffTopic": 25,
       "droppedModern": 0,
-      "elapsedMs": 2697
+      "elapsedMs": 2717
     },
     {
       "id": "vianako-printzea",
@@ -85,7 +85,7 @@
       "kind": "research",
       "ok": false,
       "error": "Request timed out after 15000ms",
-      "elapsedMs": 49528
+      "elapsedMs": 49521
     },
     {
       "id": "labrujulaverde",
@@ -98,7 +98,7 @@
       "kept": 19,
       "droppedOffTopic": 0,
       "droppedModern": 1,
-      "elapsedMs": 840
+      "elapsedMs": 1454
     },
     {
       "id": "desperta-ferro",
@@ -111,7 +111,7 @@
       "kept": 4,
       "droppedOffTopic": 3,
       "droppedModern": 5,
-      "elapsedMs": 1008
+      "elapsedMs": 1076
     },
     {
       "id": "elpais-cultura",
@@ -124,7 +124,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 1584
+      "elapsedMs": 2203
     },
     {
       "id": "lemonde-sciences",
@@ -137,7 +137,7 @@
       "kept": 2,
       "droppedOffTopic": 17,
       "droppedModern": 1,
-      "elapsedMs": 741
+      "elapsedMs": 862
     },
     {
       "id": "lemonde-archeo",
@@ -150,7 +150,7 @@
       "kept": 10,
       "droppedOffTopic": 6,
       "droppedModern": 4,
-      "elapsedMs": 1779
+      "elapsedMs": 858
     },
     {
       "id": "sciencesetavenir-archeo",
@@ -163,7 +163,7 @@
       "kept": 5,
       "droppedOffTopic": 6,
       "droppedModern": 1,
-      "elapsedMs": 1042
+      "elapsedMs": 1085
     },
     {
       "id": "inrap-bsky",
@@ -172,11 +172,11 @@
       "region": "europe",
       "kind": "news",
       "ok": true,
-      "fetched": 26,
+      "fetched": 27,
       "kept": 4,
       "droppedOffTopic": 10,
-      "droppedModern": 12,
-      "elapsedMs": 2739
+      "droppedModern": 13,
+      "elapsedMs": 2713
     },
     {
       "id": "sudouest-culture",
@@ -186,10 +186,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 20,
-      "kept": 0,
+      "kept": 1,
       "droppedOffTopic": 19,
-      "droppedModern": 1,
-      "elapsedMs": 1998
+      "droppedModern": 0,
+      "elapsedMs": 1108
     },
     {
       "id": "corriere-cultura",
@@ -202,7 +202,7 @@
       "kept": 1,
       "droppedOffTopic": 29,
       "droppedModern": 0,
-      "elapsedMs": 1685
+      "elapsedMs": 1927
     },
     {
       "id": "archeologiaviva",
@@ -215,7 +215,7 @@
       "kept": 1,
       "droppedOffTopic": 0,
       "droppedModern": 9,
-      "elapsedMs": 1930
+      "elapsedMs": 1772
     },
     {
       "id": "stilearte",
@@ -228,7 +228,7 @@
       "kept": 9,
       "droppedOffTopic": 0,
       "droppedModern": 1,
-      "elapsedMs": 2214
+      "elapsedMs": 1944
     },
     {
       "id": "live-science-arch",
@@ -238,10 +238,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 30,
-      "kept": 2,
-      "droppedOffTopic": 28,
+      "kept": 1,
+      "droppedOffTopic": 29,
       "droppedModern": 0,
-      "elapsedMs": 2612
+      "elapsedMs": 2604
     },
     {
       "id": "bbc-history",
@@ -251,10 +251,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 10,
-      "kept": 1,
-      "droppedOffTopic": 9,
+      "kept": 0,
+      "droppedOffTopic": 10,
       "droppedModern": 0,
-      "elapsedMs": 1561
+      "elapsedMs": 1553
     },
     {
       "id": "sciencedaily-arch",
@@ -267,7 +267,7 @@
       "kept": 15,
       "droppedOffTopic": 14,
       "droppedModern": 1,
-      "elapsedMs": 1839
+      "elapsedMs": 1615
     },
     {
       "id": "ancient-origins",
@@ -280,7 +280,7 @@
       "kept": 3,
       "droppedOffTopic": 5,
       "droppedModern": 2,
-      "elapsedMs": 1686
+      "elapsedMs": 1561
     },
     {
       "id": "guardian-arch",
@@ -293,7 +293,7 @@
       "kept": 9,
       "droppedOffTopic": 7,
       "droppedModern": 4,
-      "elapsedMs": 1970
+      "elapsedMs": 1855
     },
     {
       "id": "current-archaeology",
@@ -306,7 +306,7 @@
       "kept": 21,
       "droppedOffTopic": 4,
       "droppedModern": 5,
-      "elapsedMs": 1714
+      "elapsedMs": 1601
     },
     {
       "id": "jas-reports",
@@ -319,7 +319,7 @@
       "kept": 8,
       "droppedOffTopic": 0,
       "droppedModern": 22,
-      "elapsedMs": 1707
+      "elapsedMs": 1624
     },
     {
       "id": "plos-one-arch",
@@ -332,7 +332,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 1872
+      "elapsedMs": 1766
     },
     {
       "id": "pnas-arch",
@@ -345,7 +345,7 @@
       "kept": 17,
       "droppedOffTopic": 8,
       "droppedModern": 5,
-      "elapsedMs": 2431
+      "elapsedMs": 2236
     },
     {
       "id": "sciencedirect-jas",
@@ -358,7 +358,7 @@
       "kept": 4,
       "droppedOffTopic": 2,
       "droppedModern": 12,
-      "elapsedMs": 1826
+      "elapsedMs": 1702
     },
     {
       "id": "spal-us",
@@ -371,7 +371,7 @@
       "kept": 8,
       "droppedOffTopic": 1,
       "droppedModern": 5,
-      "elapsedMs": 2743
+      "elapsedMs": 2858
     },
     {
       "id": "complutum-ucm",
@@ -384,7 +384,7 @@
       "kept": 17,
       "droppedOffTopic": 2,
       "droppedModern": 11,
-      "elapsedMs": 3897
+      "elapsedMs": 3834
     },
     {
       "id": "archeoarte",
@@ -397,7 +397,7 @@
       "kept": 3,
       "droppedOffTopic": 0,
       "droppedModern": 6,
-      "elapsedMs": 2587
+      "elapsedMs": 2568
     },
     {
       "id": "cypsela",
@@ -407,7 +407,7 @@
       "kind": "research",
       "ok": false,
       "error": "Status code 403",
-      "elapsedMs": 7424
+      "elapsedMs": 8241
     },
     {
       "id": "cambridge-antiquity",
@@ -420,7 +420,7 @@
       "kept": 21,
       "droppedOffTopic": 4,
       "droppedModern": 5,
-      "elapsedMs": 2362
+      "elapsedMs": 2451
     },
     {
       "id": "cambridge-caj",
@@ -433,7 +433,7 @@
       "kept": 17,
       "droppedOffTopic": 7,
       "droppedModern": 6,
-      "elapsedMs": 2444
+      "elapsedMs": 2513
     },
     {
       "id": "cambridge-ejarc",
@@ -446,7 +446,7 @@
       "kept": 14,
       "droppedOffTopic": 6,
       "droppedModern": 10,
-      "elapsedMs": 2421
+      "elapsedMs": 2369
     },
     {
       "id": "aquitania-persee",
@@ -459,7 +459,7 @@
       "kept": 10,
       "droppedOffTopic": 0,
       "droppedModern": 0,
-      "elapsedMs": 3364
+      "elapsedMs": 3221
     },
     {
       "id": "cuadernos-arq-unav",
@@ -472,7 +472,7 @@
       "kept": 20,
       "droppedOffTopic": 1,
       "droppedModern": 9,
-      "elapsedMs": 4249
+      "elapsedMs": 4219
     },
     {
       "id": "veleia-ehu",
@@ -485,7 +485,7 @@
       "kept": 25,
       "droppedOffTopic": 2,
       "droppedModern": 2,
-      "elapsedMs": 3880
+      "elapsedMs": 3846
     },
     {
       "id": "flv-navarra",
@@ -498,7 +498,7 @@
       "kept": 19,
       "droppedOffTopic": 1,
       "droppedModern": 10,
-      "elapsedMs": 3012
+      "elapsedMs": 2670
     },
     {
       "id": "munibe-aa",
@@ -511,7 +511,7 @@
       "kept": 18,
       "droppedOffTopic": 4,
       "droppedModern": 8,
-      "elapsedMs": 2894
+      "elapsedMs": 2830
     },
     {
       "id": "trabajos-prehistoria",
@@ -524,7 +524,7 @@
       "kept": 18,
       "droppedOffTopic": 3,
       "droppedModern": 9,
-      "elapsedMs": 2652
+      "elapsedMs": 2818
     },
     {
       "id": "openalex-archaeology",
@@ -537,7 +537,7 @@
       "kept": 17,
       "droppedOffTopic": 7,
       "droppedModern": 6,
-      "elapsedMs": 2769
+      "elapsedMs": 2780
     }
   ],
   "items": [
@@ -591,6 +591,21 @@
       "topics": [
         "erdi-aroa"
       ]
+    },
+    {
+      "id": "openalex-archaeology:https://openalex.org/W7234460189",
+      "title": "Use of machine learning for the interpretation of modern and ancient marginal marine clastic sediments",
+      "summary": "Use of machine learning for the interpretation of modern and ancient marginal marine clastic sediments",
+      "url": "https://livrepository.liverpool.ac.uk/3190126/1/201079164_Sep2024.pdf",
+      "image": null,
+      "publishedAt": "2028-01-01T00:00:00.000Z",
+      "source": {
+        "id": "openalex-archaeology",
+        "name": "OpenAlex — Arkeologia (mundua)"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": []
     },
     {
       "id": "openalex-archaeology:https://openalex.org/W7239873358",
@@ -2732,21 +2747,6 @@
         "amerika",
         "aurkikuntza"
       ]
-    },
-    {
-      "id": "sciencedaily-arch:https://www.sciencedaily.com/releases/2026/09/260930020329.htm",
-      "title": "97-million-year-old fossils reveal the earliest known animal “GPS”",
-      "summary": "Mysterious 97-million-year-old magnetic fossils may be the oldest evidence of an animal using Earth’s magnetic field like a built-in GPS. Their sophisticated magnetic structure could have helped an unknown ocean creature navigate thousands of kilometers with surprising precision.",
-      "url": "https://www.sciencedaily.com/releases/2026/09/260930020329.htm",
-      "image": null,
-      "publishedAt": "2026-10-02T11:54:34.000Z",
-      "source": {
-        "id": "sciencedaily-arch",
-        "name": "ScienceDaily — Archaeology"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": []
     },
     {
       "id": "cambridge-antiquity:https://openalex.org/W7214894123",
@@ -6616,90 +6616,6 @@
       ]
     },
     {
-      "id": "stilearte:https://www.stilearte.it/pietre-istoriate-ovodda-sardegna-incisioni-preistoriche/",
-      "title": "Sardegna, trova nel campo due enormi pietre incise. Ninfe millenarie? Capolavori antichi, cerchi e spirali, un fitto e armonioso insieme. Interviene la Soprintendenza: “Hanno migliaia d’anni”. Il significato",
-      "summary": "Vanni Sedda sta lavorando in un terreno di sua proprietà quando si trova davanti due grandi pietre istoriate. Sulle superfici compaiono cerchi concentrici, spirali, linee, semicerchi e segni a uncino. La Soprintendenza le ha recuperate: saranno restaurate e studiate a Sassari,…",
-      "url": "https://www.stilearte.it/pietre-istoriate-ovodda-sardegna-incisioni-preistoriche/",
-      "image": null,
-      "publishedAt": "2026-10-03T04:54:54.000Z",
-      "source": {
-        "id": "stilearte",
-        "name": "Stile Arte — Archeologia"
-      },
-      "lang": "it",
-      "region": "europe",
-      "topics": []
-    },
-    {
-      "id": "elpais-cultura:https://elpais.com/cultura/2026-10-02/nace-la-red-iberoamericana-de-lenguaje-claro-y-accesible-impulsada-por-la-rae.html",
-      "title": "Nace la Red Iberoamericana de Lenguaje Claro y Accesible, impulsada por la RAE",
-      "summary": "Con una comunidad de 900 millones de personas, el objetivo es promover el derecho de los ciudadanos a recibir una comunicación más transparente por parte de las instituciones",
-      "url": "https://elpais.com/cultura/2026-10-02/nace-la-red-iberoamericana-de-lenguaje-claro-y-accesible-impulsada-por-la-rae.html",
-      "image": "https://imagenes.elpais.com/resizer/v2/R4Q3X7HFONHTLDRUUSMQB55OYE.jpeg?auth=776615bef3b86e6d57dcb623763e5a68a8e119c71f7baf5a33cdd75826bb95d7",
-      "publishedAt": "2026-10-02T15:54:43.000Z",
-      "source": {
-        "id": "elpais-cultura",
-        "name": "El País — Cultura"
-      },
-      "lang": "es",
-      "region": "iberia",
-      "topics": [
-        "iberiarrak"
-      ]
-    },
-    {
-      "id": "sciencesetavenir-archeo:https://www.sciencesetavenir.fr/archeo-paleo/des-pieces-d-argent-temoignent-de-la-relation-privilegiee-entre-les-anglo-saxons-et-le-pape-au-moyen-age_195171?xtor=RSS-4",
-      "title": "Des pièces d’argent du Moyen Âge révèlent les liens entre le Pape et les Anglo-Saxons",
-      "summary": "Des pièces d’argent frappées en Angleterre prouvent que les pèlerins anglo-saxons avaient le droit d’utiliser leur propre monnaie à Rome, où la monnaie papale était sinon obligatoire.",
-      "url": "https://www.sciencesetavenir.fr/archeo-paleo/des-pieces-d-argent-temoignent-de-la-relation-privilegiee-entre-les-anglo-saxons-et-le-pape-au-moyen-age_195171?xtor=RSS-4",
-      "image": "https://www.sciencesetavenir.fr/assets/img/2026/10/02/cover-r4x3w1200-6abedcd7805b3-anglo-saxon-coins-schola-saxonum-palazzo-della-rovere-rome.jpg",
-      "publishedAt": "2026-10-02T11:10:53.000Z",
-      "source": {
-        "id": "sciencesetavenir-archeo",
-        "name": "Sciences et Avenir — Archéo & Paléo"
-      },
-      "lang": "fr",
-      "region": "europe",
-      "topics": [
-        "erdi-aroa"
-      ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/10/roma-abandono-el-limes-germano-hacia-el-260-pero-alguien-siguio-usando-el-lugar-descubren-un-pueblo-romano-con-un-templo-de-marte-bajo-un-bosque-en-alemania",
-      "title": "Roma abandonó el limes germano hacia el 260, pero alguien siguió usando el lugar: descubren un pueblo romano con un templo de Marte bajo un bosque en Alemania",
-      "summary": "A pocos centímetros del suelo del bosque, en las estribaciones orientales del Taunus, queda una parte de la frontera romana que apenas se había mirado. El fuerte de la Kapersburg, cerca de Rosbach vor der Höhe (Hesse, Alemania), es uno de los mejor conservados del limes germano,…",
-      "url": "https://www.labrujulaverde.com/2026/10/roma-abandono-el-limes-germano-hacia-el-260-pero-alguien-siguio-usando-el-lugar-descubren-un-pueblo-romano-con-un-templo-de-marte-bajo-un-bosque-en-alemania",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/10/dsc_4882.webp",
-      "publishedAt": "2026-10-02T10:42:35.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "europe",
-      "topics": [
-        "erromatarrak",
-        "aurkikuntza"
-      ]
-    },
-    {
-      "id": "guardian-arch:https://www.theguardian.com/global-development/2026/oct/02/row-erupts-over-cairo-mural-depicting-tutankhamun-and-nefertiti-with-dark-skin",
-      "title": "Row erupts over Cairo mural depicting Tutankhamun and Nefertiti with dark skin",
-      "summary": "Artwork created in Tahrir Square for Chinese president’s state visit to Egypt is painted over amid allegations it revived Afrocentric claims about pharaohs’ origins On the eve of the Chinese president Xi Jinping’s state visit to Cairo last month, the city authorities were busy…",
-      "url": "https://www.theguardian.com/global-development/2026/oct/02/row-erupts-over-cairo-mural-depicting-tutankhamun-and-nefertiti-with-dark-skin",
-      "image": "https://i.guim.co.uk/img/media/2e05ef0996ad329f4722da589aa6914a017e665d/801_256_1316_1053/master/1316.jpg?width=140&quality=85&auto=format&fit=max&s=bd2ab64b03f2e03c20eff6aae404cfdb",
-      "publishedAt": "2026-10-02T08:55:42.000Z",
-      "source": {
-        "id": "guardian-arch",
-        "name": "The Guardian — Archaeology"
-      },
-      "lang": "en",
-      "region": "europe",
-      "topics": [
-        "egiptoarrak"
-      ]
-    },
-    {
       "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26004931?dgcid=rss_sd_all",
       "title": "Pastures in transition: Variability of dental microwear in Middle Neolithic domestic ruminants in central and southern Germany",
       "summary": "Publication date: November 2026 Source: Journal of Archaeological Science: Reports, Volume 75 Author(s): Nadine Nolde",
@@ -8232,6 +8148,72 @@
       ]
     },
     {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006735?dgcid=rss_sd_all",
+      "title": "Use-wear and geochemical analysis of obsidian from the Early Neolithic site at Olszanica, Southern Poland",
+      "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Dagmara H. Werra, Katsunori Takase, Richard E. Hughes, Sarunas Milisauskas",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006735?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2027-01-01T08:39:59.399Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006905?dgcid=rss_sd_all",
+      "title": "Residential stability and social transformation at Iron Age Phum Snay: A strontium-isotope study of two mortuary populations, northwest Cambodia",
+      "summary": "Publication date: February 2027 Source: Journal of Archaeological Science: Reports, Volume 78 Author(s): Louise Shewan, Dougald O’Reilly, Kate Domett, Richard Armstrong, Tse Siang Lim, Nancy Beavan",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006905?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2027-01-01T08:39:59.398Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria"
+      ]
+    },
+    {
+      "id": "stilearte:https://www.stilearte.it/romani-pianura-padana-pollini-rivanazzano/",
+      "title": "La pianura padana al tempo dei Romani: nei pollini di Rivanazzano riaffiora il segreto di un’agricoltura sorprendente, tra Cannabis e distese rosse di papaveri. Lo studio",
+      "summary": "Una ricerca archeologica e botanica nell’Oltrepò pavese ricostruisce il paesaggio agricolo di una comunità romana attraverso i pollini conservati nei sedimenti.Un bacino artificiale, cereali, piante tessili e ambienti umidi raccontano un’economia rurale che continua a…",
+      "url": "https://www.stilearte.it/romani-pianura-padana-pollini-rivanazzano/",
+      "image": null,
+      "publishedAt": "2027-01-01T07:12:09.000Z",
+      "source": {
+        "id": "stilearte",
+        "name": "Stile Arte — Archeologia"
+      },
+      "lang": "it",
+      "region": "europe",
+      "topics": [
+        "erromatarrak"
+      ]
+    },
+    {
+      "id": "sudouest-culture:https://www.sudouest.fr/gironde/bordeaux/quand-les-prehistoriens-font-parler-l-adn-de-la-siberie-au-sud-ouest-les-surprenantes-connexions-des-chasseurs-cueilleurs-du-paleolithique-32007132.php",
+      "title": "Quand les préhistoriens font parler l’ADN : de la Sibérie au sud-ouest de la France, les surprenantes connexions des chasseurs-cueilleurs du paléolithique",
+      "summary": "Une étude internationale, codirigée par des préhistoriens du laboratoire Pacea de l’université de Bordeaux- CNRS, a analysé les génomes de chasseurs-cueilleurs ayant vécu entre 23 000 et 13 000 ans avant",
+      "url": "https://www.sudouest.fr/gironde/bordeaux/quand-les-prehistoriens-font-parler-l-adn-de-la-siberie-au-sud-ouest-les-surprenantes-connexions-des-chasseurs-cueilleurs-du-paleolithique-32007132.php",
+      "image": null,
+      "publishedAt": "2027-01-01T06:00:00.000Z",
+      "source": {
+        "id": "sudouest-culture",
+        "name": "Sud Ouest — Culture"
+      },
+      "lang": "fr",
+      "region": "europe",
+      "topics": []
+    },
+    {
       "id": "openalex-archaeology:https://openalex.org/W7131340849",
       "title": "Roshan Lama and children: Jackal and Crow, reported speech",
       "summary": "Roshan Lama and children: Jackal and Crow, reported speech",
@@ -8275,6 +8257,56 @@
       "lang": "en",
       "region": "world",
       "topics": []
+    },
+    {
+      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/roma-ignoro-durante-anos-a-los-piratas-de-la-reina-teuta-en-el-adriatico-cuando-por-fin-actuo-envio-una-flota-de-200-barcos-de-guerra-tan-grande-como-la-que-derroto-a-cartago",
+      "title": "Roma ignoró durante años a los piratas de la reina Teuta en el Adriático: cuando por fin actuó envió una flota de 200 barcos de guerra tan grande como la que derrotó a Cartago",
+      "summary": "En el año 229 a.C. la República romana cruzó por primera vez el Adriático con un ejército para castigar a los ilirios de la reina Teuta. Un historiador de Oxford sostiene que, además de proteger a los comerciantes, quería demostrar al mundo griego que era la nueva potencia naval.",
+      "url": "https://www.labrujulaverde.com/2026/12/roma-ignoro-durante-anos-a-los-piratas-de-la-reina-teuta-en-el-adriatico-cuando-por-fin-actuo-envio-una-flota-de-200-barcos-de-guerra-tan-grande-como-la-que-derroto-a-cartago",
+      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/The_story_of_the_greatest_nations14578958927-labrujulaverde.com_.webp",
+      "publishedAt": "2026-12-31T11:24:25.000Z",
+      "source": {
+        "id": "labrujulaverde",
+        "name": "La Brújula Verde"
+      },
+      "lang": "es",
+      "region": "world",
+      "topics": [
+        "erromatarrak",
+        "greziarrak"
+      ]
+    },
+    {
+      "id": "sciencedaily-arch:https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+      "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+      "summary": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the…",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+      "image": null,
+      "publishedAt": "2026-12-31T09:07:41.000Z",
+      "source": {
+        "id": "sciencedaily-arch",
+        "name": "ScienceDaily — Archaeology"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": []
+    },
+    {
+      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/bebian-cerveza-los-griegos-de-la-edad-del-bronce-hallan-la-primera-malta-de-epoca-micenica-a-pocos-kilometros-del-palacio-de-nestor",
+      "title": "¿Bebían cerveza los griegos de la Edad del Bronce? Hallan la primera malta de época micénica a pocos kilómetros del palacio de Néstor",
+      "summary": "Un incendio carbonizó en Iklaina, en el suroeste de Grecia, restos de uva prensada, cereal germinado y semillas de cilantro listas para usar. Es la primera vez que se identifica malta en un yacimiento micénico, aunque los investigadores todavía no pueden asegurar que sirviera…",
+      "url": "https://www.labrujulaverde.com/2026/12/bebian-cerveza-los-griegos-de-la-edad-del-bronce-hallan-la-primera-malta-de-epoca-micenica-a-pocos-kilometros-del-palacio-de-nestor",
+      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/general_view_of_cyclopean_complex_area.webp",
+      "publishedAt": "2026-12-31T08:56:13.000Z",
+      "source": {
+        "id": "labrujulaverde",
+        "name": "La Brújula Verde"
+      },
+      "lang": "es",
+      "region": "europe",
+      "topics": [
+        "greziarrak"
+      ]
     },
     {
       "id": "sciencedirect-jas:https://www.sciencedirect.com/science/article/pii/S0305440326002682?dgcid=rss_sd_all",
@@ -8894,41 +8926,6 @@
       "region": "world",
       "topics": [
         "aurkikuntza"
-      ]
-    },
-    {
-      "id": "sciencedaily-arch:https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
-      "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
-      "summary": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted.",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
-      "image": null,
-      "publishedAt": "2026-12-28T09:53:23.000Z",
-      "source": {
-        "id": "sciencedaily-arch",
-        "name": "ScienceDaily — Archaeology"
-      },
-      "lang": "en",
-      "region": "world",
-      "topics": [
-        "asia",
-        "aurkikuntza"
-      ]
-    },
-    {
-      "id": "stilearte:https://www.stilearte.it/ex-voto-anatomici-gallia-romana/",
-      "title": "Occhi, mani, piedi e bambini in fasce: nei santuari della Gallia romana i fedeli offrivano agli dèi immagini del proprio corpo. Quali gli arti più vulnerabili? Un nuovo studio nel mondo delle grazie pagane",
-      "summary": "Tra il I e il IV secolo d.C. migliaia di ex voto anatomici documentano le richieste di guarigione e i ringraziamenti dei pellegrini. Una pratica di origine mediterranea che assume forme particolari nelle tradizioni religiose delle popolazioni galliche. Un occhio in bronzo, una…",
-      "url": "https://www.stilearte.it/ex-voto-anatomici-gallia-romana/",
-      "image": null,
-      "publishedAt": "2026-12-28T09:20:34.000Z",
-      "source": {
-        "id": "stilearte",
-        "name": "Stile Arte — Archeologia"
-      },
-      "lang": "it",
-      "region": "europe",
-      "topics": [
-        "erromatarrak"
       ]
     }
   ]
