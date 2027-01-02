@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:40:47.297Z",
+  "generatedAt": "2027-01-02T08:00:44.731Z",
   "count": 500,
   "sources": [
     {
@@ -10,7 +10,7 @@
       "kind": "news",
       "ok": false,
       "error": "Status code 406",
-      "elapsedMs": 5651
+      "elapsedMs": 4828
     },
     {
       "id": "naiz",
@@ -23,7 +23,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 734
+      "elapsedMs": 888
     },
     {
       "id": "argia-kultura",
@@ -36,7 +36,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 1122
+      "elapsedMs": 1118
     },
     {
       "id": "eitb-kultura",
@@ -49,7 +49,7 @@
       "kept": 0,
       "droppedOffTopic": 19,
       "droppedModern": 0,
-      "elapsedMs": 905
+      "elapsedMs": 838
     },
     {
       "id": "berria-bsky",
@@ -62,7 +62,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 2737
+      "elapsedMs": 1795
     },
     {
       "id": "aranzadi-bsky",
@@ -75,7 +75,7 @@
       "kept": 5,
       "droppedOffTopic": 25,
       "droppedModern": 0,
-      "elapsedMs": 2717
+      "elapsedMs": 1818
     },
     {
       "id": "vianako-printzea",
@@ -85,7 +85,7 @@
       "kind": "research",
       "ok": false,
       "error": "Request timed out after 15000ms",
-      "elapsedMs": 49521
+      "elapsedMs": 49525
     },
     {
       "id": "labrujulaverde",
@@ -93,12 +93,9 @@
       "lang": "es",
       "region": "world",
       "kind": "news",
-      "ok": true,
-      "fetched": 20,
-      "kept": 19,
-      "droppedOffTopic": 0,
-      "droppedModern": 1,
-      "elapsedMs": 1454
+      "ok": false,
+      "error": "Status code 415",
+      "elapsedMs": 5262
     },
     {
       "id": "desperta-ferro",
@@ -111,7 +108,7 @@
       "kept": 4,
       "droppedOffTopic": 3,
       "droppedModern": 5,
-      "elapsedMs": 1076
+      "elapsedMs": 1060
     },
     {
       "id": "elpais-cultura",
@@ -124,7 +121,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 2203
+      "elapsedMs": 1449
     },
     {
       "id": "lemonde-sciences",
@@ -137,7 +134,7 @@
       "kept": 2,
       "droppedOffTopic": 17,
       "droppedModern": 1,
-      "elapsedMs": 862
+      "elapsedMs": 592
     },
     {
       "id": "lemonde-archeo",
@@ -150,7 +147,7 @@
       "kept": 10,
       "droppedOffTopic": 6,
       "droppedModern": 4,
-      "elapsedMs": 858
+      "elapsedMs": 1418
     },
     {
       "id": "sciencesetavenir-archeo",
@@ -163,7 +160,7 @@
       "kept": 5,
       "droppedOffTopic": 6,
       "droppedModern": 1,
-      "elapsedMs": 1085
+      "elapsedMs": 701
     },
     {
       "id": "inrap-bsky",
@@ -173,10 +170,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 27,
-      "kept": 4,
-      "droppedOffTopic": 10,
+      "kept": 3,
+      "droppedOffTopic": 11,
       "droppedModern": 13,
-      "elapsedMs": 2713
+      "elapsedMs": 1798
     },
     {
       "id": "sudouest-culture",
@@ -186,10 +183,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 20,
-      "kept": 1,
-      "droppedOffTopic": 19,
+      "kept": 0,
+      "droppedOffTopic": 20,
       "droppedModern": 0,
-      "elapsedMs": 1108
+      "elapsedMs": 666
     },
     {
       "id": "corriere-cultura",
@@ -202,7 +199,7 @@
       "kept": 1,
       "droppedOffTopic": 29,
       "droppedModern": 0,
-      "elapsedMs": 1927
+      "elapsedMs": 1590
     },
     {
       "id": "archeologiaviva",
@@ -215,7 +212,7 @@
       "kept": 1,
       "droppedOffTopic": 0,
       "droppedModern": 9,
-      "elapsedMs": 1772
+      "elapsedMs": 1368
     },
     {
       "id": "stilearte",
@@ -228,7 +225,7 @@
       "kept": 9,
       "droppedOffTopic": 0,
       "droppedModern": 1,
-      "elapsedMs": 1944
+      "elapsedMs": 1281
     },
     {
       "id": "live-science-arch",
@@ -238,10 +235,10 @@
       "kind": "news",
       "ok": true,
       "fetched": 30,
-      "kept": 1,
-      "droppedOffTopic": 29,
+      "kept": 0,
+      "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 2604
+      "elapsedMs": 1523
     },
     {
       "id": "bbc-history",
@@ -254,7 +251,7 @@
       "kept": 0,
       "droppedOffTopic": 10,
       "droppedModern": 0,
-      "elapsedMs": 1553
+      "elapsedMs": 918
     },
     {
       "id": "sciencedaily-arch",
@@ -267,7 +264,7 @@
       "kept": 15,
       "droppedOffTopic": 14,
       "droppedModern": 1,
-      "elapsedMs": 1615
+      "elapsedMs": 1052
     },
     {
       "id": "ancient-origins",
@@ -280,7 +277,7 @@
       "kept": 3,
       "droppedOffTopic": 5,
       "droppedModern": 2,
-      "elapsedMs": 1561
+      "elapsedMs": 1014
     },
     {
       "id": "guardian-arch",
@@ -293,7 +290,7 @@
       "kept": 9,
       "droppedOffTopic": 7,
       "droppedModern": 4,
-      "elapsedMs": 1855
+      "elapsedMs": 1257
     },
     {
       "id": "current-archaeology",
@@ -306,7 +303,7 @@
       "kept": 21,
       "droppedOffTopic": 4,
       "droppedModern": 5,
-      "elapsedMs": 1601
+      "elapsedMs": 975
     },
     {
       "id": "jas-reports",
@@ -316,10 +313,10 @@
       "kind": "research",
       "ok": true,
       "fetched": 30,
-      "kept": 8,
+      "kept": 9,
       "droppedOffTopic": 0,
-      "droppedModern": 22,
-      "elapsedMs": 1624
+      "droppedModern": 21,
+      "elapsedMs": 1018
     },
     {
       "id": "plos-one-arch",
@@ -332,7 +329,7 @@
       "kept": 0,
       "droppedOffTopic": 30,
       "droppedModern": 0,
-      "elapsedMs": 1766
+      "elapsedMs": 1102
     },
     {
       "id": "pnas-arch",
@@ -345,7 +342,7 @@
       "kept": 17,
       "droppedOffTopic": 8,
       "droppedModern": 5,
-      "elapsedMs": 2236
+      "elapsedMs": 1657
     },
     {
       "id": "sciencedirect-jas",
@@ -358,7 +355,7 @@
       "kept": 4,
       "droppedOffTopic": 2,
       "droppedModern": 12,
-      "elapsedMs": 1702
+      "elapsedMs": 950
     },
     {
       "id": "spal-us",
@@ -371,7 +368,7 @@
       "kept": 8,
       "droppedOffTopic": 1,
       "droppedModern": 5,
-      "elapsedMs": 2858
+      "elapsedMs": 1972
     },
     {
       "id": "complutum-ucm",
@@ -384,7 +381,7 @@
       "kept": 17,
       "droppedOffTopic": 2,
       "droppedModern": 11,
-      "elapsedMs": 3834
+      "elapsedMs": 2907
     },
     {
       "id": "archeoarte",
@@ -397,7 +394,7 @@
       "kept": 3,
       "droppedOffTopic": 0,
       "droppedModern": 6,
-      "elapsedMs": 2568
+      "elapsedMs": 1932
     },
     {
       "id": "cypsela",
@@ -407,7 +404,7 @@
       "kind": "research",
       "ok": false,
       "error": "Status code 403",
-      "elapsedMs": 8241
+      "elapsedMs": 5910
     },
     {
       "id": "cambridge-antiquity",
@@ -420,7 +417,7 @@
       "kept": 21,
       "droppedOffTopic": 4,
       "droppedModern": 5,
-      "elapsedMs": 2451
+      "elapsedMs": 1810
     },
     {
       "id": "cambridge-caj",
@@ -433,7 +430,7 @@
       "kept": 17,
       "droppedOffTopic": 7,
       "droppedModern": 6,
-      "elapsedMs": 2513
+      "elapsedMs": 2150
     },
     {
       "id": "cambridge-ejarc",
@@ -446,7 +443,7 @@
       "kept": 14,
       "droppedOffTopic": 6,
       "droppedModern": 10,
-      "elapsedMs": 2369
+      "elapsedMs": 1746
     },
     {
       "id": "aquitania-persee",
@@ -459,7 +456,7 @@
       "kept": 10,
       "droppedOffTopic": 0,
       "droppedModern": 0,
-      "elapsedMs": 3221
+      "elapsedMs": 2770
     },
     {
       "id": "cuadernos-arq-unav",
@@ -472,7 +469,7 @@
       "kept": 20,
       "droppedOffTopic": 1,
       "droppedModern": 9,
-      "elapsedMs": 4219
+      "elapsedMs": 3101
     },
     {
       "id": "veleia-ehu",
@@ -485,7 +482,7 @@
       "kept": 25,
       "droppedOffTopic": 2,
       "droppedModern": 2,
-      "elapsedMs": 3846
+      "elapsedMs": 3127
     },
     {
       "id": "flv-navarra",
@@ -498,7 +495,7 @@
       "kept": 19,
       "droppedOffTopic": 1,
       "droppedModern": 10,
-      "elapsedMs": 2670
+      "elapsedMs": 2515
     },
     {
       "id": "munibe-aa",
@@ -511,7 +508,7 @@
       "kept": 18,
       "droppedOffTopic": 4,
       "droppedModern": 8,
-      "elapsedMs": 2830
+      "elapsedMs": 2100
     },
     {
       "id": "trabajos-prehistoria",
@@ -524,7 +521,7 @@
       "kept": 18,
       "droppedOffTopic": 3,
       "droppedModern": 9,
-      "elapsedMs": 2818
+      "elapsedMs": 1784
     },
     {
       "id": "openalex-archaeology",
@@ -537,7 +534,7 @@
       "kept": 17,
       "droppedOffTopic": 7,
       "droppedModern": 6,
-      "elapsedMs": 2780
+      "elapsedMs": 1849
     }
   ],
   "items": [
@@ -8148,6 +8145,58 @@
       ]
     },
     {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006991?dgcid=rss_sd_all",
+      "title": "FTIR analysis of keratin thermal alteration offers new insights into the use of cattle horns from Neolithic mustatils in Arabia",
+      "summary": "Publication date: February 2027 Source: Journal of Archaeological Science: Reports, Volume 78 Author(s): Laura Strolin, Giulia Festa, Giovanni Romanelli, Hugh Thomas, Jane McMahon, Melissa Kennedy",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26006991?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2027-01-02T07:59:56.223Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "prehistoria",
+        "erromatarrak"
+      ]
+    },
+    {
+      "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26007054?dgcid=rss_sd_all",
+      "title": "Geometric morphometric analysis of Dama mesopotamica (fallow deer) astragali from Üçağızlı I and Üçağızlı II caves",
+      "summary": "Publication date: February 2027 Source: Journal of Archaeological Science: Reports, Volume 78 Author(s): Mustafa Kenan Agras, Derya Silibolatlaz, İsmail Baykara",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2352409X26007054?dgcid=rss_sd_all",
+      "image": null,
+      "publishedAt": "2027-01-02T07:59:56.222Z",
+      "source": {
+        "id": "jas-reports",
+        "name": "Journal of Archaeological Science: Reports"
+      },
+      "lang": "en",
+      "region": "world",
+      "topics": [
+        "ekialde-hurbila"
+      ]
+    },
+    {
+      "id": "stilearte:https://www.stilearte.it/mille-dadi-romani-osso-grand-vosgi/",
+      "title": "Oltre mille dadi romani in un piccolo edificio dei Vosgi. Alcuni non potevano nemmeno rotolare. Un casinò dell’epoca o un luogo di predizione sacra? Gli elementi raccolti",
+      "summary": "Un eccezionale deposito di dadi in osso, concentrato attorno a una costruzione dipinta di rosso e giallo, induce approfondimenti, in corso, sulle pratiche ludiche e religiose della Gallia romana.Gli esemplari senza numeri, le forme irregolari e una condotta d’acqua suggeriscono…",
+      "url": "https://www.stilearte.it/mille-dadi-romani-osso-grand-vosgi/",
+      "image": null,
+      "publishedAt": "2027-01-02T04:53:40.000Z",
+      "source": {
+        "id": "stilearte",
+        "name": "Stile Arte — Archeologia"
+      },
+      "lang": "it",
+      "region": "europe",
+      "topics": [
+        "erromatarrak"
+      ]
+    },
+    {
       "id": "jas-reports:https://www.sciencedirect.com/science/article/pii/S2352409X26006735?dgcid=rss_sd_all",
       "title": "Use-wear and geochemical analysis of obsidian from the Early Neolithic site at Olszanica, Southern Poland",
       "summary": "Publication date: January 2027 Source: Journal of Archaeological Science: Reports, Volume 77 Author(s): Dagmara H. Werra, Katsunori Takase, Richard E. Hughes, Sarunas Milisauskas",
@@ -8874,58 +8923,6 @@
       "topics": [
         "erromatarrak",
         "greziarrak"
-      ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/hallan-en-alemania-un-campamento-del-ejercito-romano-junto-a-un-poblado-celta-llegaron-a-encontrarse",
-      "title": "Hallan en Alemania un campamento del ejército romano junto a un poblado celta: ¿llegaron a encontrarse?",
-      "summary": "Los sondeos previos a la construcción de un barrio en Bad Schönborn, en el suroeste de Alemania, han sacado a la luz un poblado celta con grandes edificios y, justo al lado, un campamento militar romano del siglo I d.C. Es el primero de su tipo que se documenta en la región.",
-      "url": "https://www.labrujulaverde.com/2026/12/hallan-en-alemania-un-campamento-del-ejercito-romano-junto-a-un-poblado-celta-llegaron-a-encontrarse",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/csm_261228_BadSchoenborn_Keltensiedlung_01_08b5e18738.webp",
-      "publishedAt": "2026-12-28T11:52:34.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "europe",
-      "topics": [
-        "erromatarrak",
-        "amerika"
-      ]
-    },
-    {
-      "id": "bbc-history:https://www.historyextra.com/period/ancient-egypt/life-in-ancient-egypt/",
-      "title": "A 10-day week? The exhausting reality of daily life in ancient Egypt",
-      "summary": "How did ordinary people get through the days in the time of the pharaohs? The archaeological evidence is relatively scarce, but you can catch glimpses of non-elite life if you look carefully",
-      "url": "https://www.historyextra.com/period/ancient-egypt/life-in-ancient-egypt/",
-      "image": "https://images.production.immediate.co.uk/volatile/sites/7/2026/11/GettyImages-918992366-42b57ea-e1798110759460.jpg",
-      "publishedAt": "2026-12-28T11:16:02.000Z",
-      "source": {
-        "id": "bbc-history",
-        "name": "BBC History Extra"
-      },
-      "lang": "en",
-      "region": "europe",
-      "topics": [
-        "egiptoarrak"
-      ]
-    },
-    {
-      "id": "labrujulaverde:https://www.labrujulaverde.com/2026/12/descubren-tumulos-hasta-ahora-desconocidos-junto-al-mayor-monumento-prehistorico-de-escandinavia-donde-la-leyenda-dice-que-hay-un-rey-enterrado-entre-dos-caballos-blancos",
-      "title": "Descubren túmulos hasta ahora desconocidos junto al mayor monumento prehistórico de Escandinavia, donde la leyenda dice que hay un rey enterrado entre dos caballos blancos",
-      "summary": "Bajo un campo de labor situado al norte de Oslo quedan huellas circulares de túmulos que el arado hizo desaparecer. Un radar las ha detectado sin mover una palada de tierra, junto a un gigante de 1.500 años en el que nadie ha podido encontrar al rey de la leyenda.",
-      "url": "https://www.labrujulaverde.com/2026/12/descubren-tumulos-hasta-ahora-desconocidos-junto-al-mayor-monumento-prehistorico-de-escandinavia-donde-la-leyenda-dice-que-hay-un-rey-enterrado-entre-dos-caballos-blancos",
-      "image": "https://cdn.labrujulaverde.com/wp-content/uploads/2026/12/1280px-Raknehaugen_burial_mound.webp",
-      "publishedAt": "2026-12-28T10:19:42.000Z",
-      "source": {
-        "id": "labrujulaverde",
-        "name": "La Brújula Verde"
-      },
-      "lang": "es",
-      "region": "world",
-      "topics": [
-        "aurkikuntza"
       ]
     }
   ]
